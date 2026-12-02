@@ -34,10 +34,10 @@ export default function App() {
         <Cms />
         <Integrations />
         <Timeline />
-        <Investment />
-        <Maintenance />
         <Future />
         <Conditions />
+        <Investment />
+        <Maintenance />
         <Closing />
       </main>
 

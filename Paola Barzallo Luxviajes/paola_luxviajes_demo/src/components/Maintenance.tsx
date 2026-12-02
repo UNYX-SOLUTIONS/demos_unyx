@@ -38,30 +38,43 @@ export function Maintenance() {
               <Badge tone="outline">Opcional</Badge>
             </div>
 
-            <div className="mt-4 flex items-end justify-between gap-3 border-t border-white/10 pt-4">
-              <div>
-                <p className="text-[10px] font-bold uppercase tracking-wide text-slate-400">
-                  Sin IVA
-                </p>
-                <p className="font-display text-2xl font-bold text-white">
-                  {formatUSD(maintenance.monthlyWithoutIva)}
-                </p>
+            <div className="mt-4 border-t border-white/10 pt-4">
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="text-[10px] font-bold uppercase tracking-wide text-slate-500 line-through">
+                  {formatUSD(maintenance.listMonthlyWithoutIva)}
+                </span>
+                <span className="rounded-full bg-teal-400/15 px-2 py-0.5 text-[9px] font-bold uppercase tracking-wide text-teal-300">
+                  Cliente frecuente −20%
+                </span>
+                <span className="text-[10px] text-slate-400">
+                  ahorras {formatUSD(maintenance.discount)}
+                </span>
               </div>
-              <div>
-                <p className="text-[10px] font-bold uppercase tracking-wide text-slate-400">
-                  IVA 15%
-                </p>
-                <p className="text-lg font-semibold text-slate-200">
-                  {formatUSD(maintenance.iva)}
-                </p>
-              </div>
-              <div className="text-right">
-                <p className="text-[10px] font-bold uppercase tracking-wide text-teal-300">
-                  Total mensual
-                </p>
-                <p className="font-display text-3xl font-bold text-teal-300">
-                  {formatUSD(maintenance.monthlyWithIva)}
-                </p>
+              <div className="mt-3 flex items-end justify-between gap-3">
+                <div>
+                  <p className="text-[10px] font-bold uppercase tracking-wide text-slate-400">
+                    Sin IVA
+                  </p>
+                  <p className="font-display text-2xl font-bold text-white">
+                    {formatUSD(maintenance.monthlyWithoutIva)}
+                  </p>
+                </div>
+                <div>
+                  <p className="text-[10px] font-bold uppercase tracking-wide text-slate-400">
+                    IVA 15%
+                  </p>
+                  <p className="text-lg font-semibold text-slate-200">
+                    {formatUSD(maintenance.iva)}
+                  </p>
+                </div>
+                <div className="text-right">
+                  <p className="text-[10px] font-bold uppercase tracking-wide text-teal-300">
+                    Total mensual
+                  </p>
+                  <p className="font-display text-3xl font-bold text-teal-300">
+                    {formatUSD(maintenance.monthlyWithIva)}
+                  </p>
+                </div>
               </div>
             </div>
           </div>

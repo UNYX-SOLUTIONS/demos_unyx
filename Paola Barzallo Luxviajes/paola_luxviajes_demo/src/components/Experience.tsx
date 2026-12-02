@@ -43,8 +43,9 @@ export function Experience() {
           <div className="flex flex-col items-start gap-2 lg:items-end">
             <Badge tone="warm">Mockups conceptuales</Badge>
             <p className="max-w-xs text-[11px] leading-relaxed text-slate-600 lg:text-right">
-              Paleta provisional solo para ilustración. Las fotografías son de
-              muestra y no representan a Paola. No se diseña logotipo.
+              Paleta provisional solo para ilustración. Fotografías de Paola;
+              la identidad definitiva se ajustará a su marca. No se diseña
+              logotipo.
             </p>
           </div>
         </div>

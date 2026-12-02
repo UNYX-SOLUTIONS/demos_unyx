@@ -30,6 +30,13 @@ export function Vision() {
               {proposal.project.operation}
             </div>
           </div>
+
+          <div
+            className="mt-4 h-56 overflow-hidden rounded-2xl border border-slate-200 bg-sand-200 bg-cover bg-top sm:h-64"
+            style={{ backgroundImage: "url('/paola/retrato.jpg')" }}
+            role="img"
+            aria-label="Paola Barzallo"
+          />
         </div>
 
         <div className="grid gap-3 sm:grid-cols-2">

@@ -7,7 +7,6 @@ import {
 } from "lucide-react";
 
 import { proposal } from "@/data/proposal";
-import { formatUSD } from "@/lib/format";
 
 import { Badge, PrimaryLink, Stat } from "./ui";
 
@@ -52,14 +51,13 @@ export function Hero() {
           </h1>
 
           <p className="mt-5 max-w-xl text-base leading-relaxed text-slate-300 sm:text-lg">
-            Una propuesta de UNYX para convertir tu conocimiento en productos
-            digitales y asesorías personalizadas, con una operación autónoma e
-            independiente de Luxviajes.
+            Convertimos tu conocimiento en productos digitales y asesorías, con
+            una plataforma propia e independiente de Luxviajes.
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <PrimaryLink href="#inversion" className="px-5 py-3">
-              Ver propuesta económica
+              Ver inversión
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </PrimaryLink>
             <PrimaryLink href="#vision" variant="dark" className="px-5 py-3">
@@ -68,12 +66,6 @@ export function Hero() {
           </div>
 
           <div className="mt-10 grid gap-3 sm:grid-cols-3">
-            <Stat
-              tone="dark"
-              label="Inversión total"
-              value={formatUSD(proposal.pricing.total)}
-              hint="IVA incluido"
-            />
             <Stat
               tone="dark"
               label="Plazo estimado"
@@ -86,12 +78,16 @@ export function Hero() {
               value="9 rubros"
               hint="una sola plataforma"
             />
+            <Stat
+              tone="dark"
+              label="Plataforma"
+              value="100% tuya"
+              hint="sin licencia mensual"
+            />
           </div>
 
           <p className="mt-5 text-[11px] leading-relaxed text-slate-400">
-            Valores en USD con IVA del 15% diferenciado. Los mockups de esta
-            página son conceptuales; la identidad definitiva será entregada por
-            Paola.
+            Mockups conceptuales; la identidad definitiva la entrega Paola.
           </p>
         </div>
 
@@ -128,14 +124,19 @@ export function Hero() {
                   seguridad.
                 </p>
 
-                <div className="mockup-grain noise-edge relative mt-5 h-44 overflow-hidden rounded-2xl sm:h-52">
-                  <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_20%,rgba(255,255,255,0.35),transparent_35%)]" />
+                <div className="relative mt-5 h-44 overflow-hidden rounded-2xl sm:h-52">
+                  <div
+                    className="absolute inset-0 bg-cover bg-center"
+                    style={{ backgroundImage: "url('/paola/miami.jpg')" }}
+                    aria-hidden="true"
+                  />
+                  <div
+                    className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent"
+                    aria-hidden="true"
+                  />
                   <div className="absolute bottom-3 left-3 right-3 flex items-end justify-between gap-3">
-                    <span className="rounded-full bg-black/35 px-2.5 py-1 text-[9px] font-semibold uppercase tracking-wide text-white backdrop-blur">
-                      Fotografía de muestra
-                    </span>
-                    <span className="rounded-full bg-white/90 px-2.5 py-1 text-[9px] font-bold uppercase tracking-wide text-clay-600">
-                      No es Paola
+                    <span className="rounded-full bg-black/40 px-2.5 py-1 text-[9px] font-semibold uppercase tracking-wide text-white backdrop-blur">
+                      Paola · Guía de Miami
                     </span>
                   </div>
                 </div>

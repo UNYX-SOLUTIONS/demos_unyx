@@ -1,4 +1,4 @@
-import { CheckCircle2, Info, ReceiptText } from "lucide-react";
+import { CheckCircle2, Info, Percent, ReceiptText, Sparkles } from "lucide-react";
 
 import { proposal } from "@/data/proposal";
 import { formatPercent, formatUSD } from "@/lib/format";
@@ -18,39 +18,44 @@ export function Investment() {
           <div>
             <Eyebrow>La inversión</Eyebrow>
             <h2 className="mt-3 max-w-[16ch] font-display text-3xl font-bold leading-[1.06] tracking-tight text-slate-950 sm:text-4xl lg:text-[2.85rem]">
-              Tu inversión
+              Tu inversión final
             </h2>
             <p className="mt-4 max-w-xl text-sm leading-relaxed text-slate-600 sm:text-base">
-              Un pago único por el alcance descrito. Los valores se presentan en
-              USD con dos decimales y el IVA del {formatPercent(pricing.ivaRate * 100)} se
-              muestra por separado.
+              Precio de lista con un 20% de descuento por ser cliente frecuente.
+              Un pago único por los nueve rubros.
             </p>
           </div>
-          <Badge tone="blue">Pago único · Sin licencia mensual obligatoria</Badge>
+          <Badge tone="teal">
+            <Sparkles className="h-3 w-3" aria-hidden="true" />
+            Cliente frecuente · 20% OFF
+          </Badge>
         </div>
 
         <div className="mt-10 grid gap-3 sm:grid-cols-3">
           <div className="rounded-2xl border border-slate-200 bg-paper p-5">
             <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-slate-500">
-              Implementación
+              Precio de lista
             </p>
-            <p className="mt-2 font-display text-2xl font-bold text-slate-950">
-              {formatUSD(pricing.subtotal)}
+            <p className="mt-2 font-display text-2xl font-bold text-slate-400 line-through">
+              {formatUSD(pricing.listSubtotal)}
             </p>
             <p className="mt-1 text-[11px] text-slate-500">Valor sin IVA</p>
           </div>
-          <div className="rounded-2xl border border-slate-200 bg-paper p-5">
-            <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-slate-500">
-              IVA {formatPercent(pricing.ivaRate * 100)}
+          <div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-5">
+            <p className="flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-[0.18em] text-emerald-700">
+              <Percent className="h-3 w-3" aria-hidden="true" />
+              Descuento cliente frecuente
             </p>
-            <p className="mt-2 font-display text-2xl font-bold text-slate-950">
-              {formatUSD(pricing.iva)}
+            <p className="mt-2 font-display text-2xl font-bold text-emerald-700">
+              −{formatUSD(pricing.discount)}
             </p>
-            <p className="mt-1 text-[11px] text-slate-500">Impuesto diferenciado</p>
+            <p className="mt-1 text-[11px] text-emerald-800/80">
+              −{formatPercent(pricing.discountRate * 100)} sobre el precio de lista
+            </p>
           </div>
           <div className="rounded-2xl border border-ink bg-ink p-5 text-white">
             <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-teal-300">
-              Inversión total
+              Total con IVA
             </p>
             <p className="mt-2 font-display text-3xl font-bold">
               {formatUSD(pricing.total)}
@@ -64,12 +69,12 @@ export function Investment() {
             <div className="flex items-center gap-2 border-b border-slate-200 bg-slate-50 px-5 py-3.5">
               <ReceiptText className="h-4 w-4 text-slate-500" aria-hidden="true" />
               <h3 className="font-display text-sm font-bold text-slate-900">
-                Detalle de implementación
+                Desglose de la propuesta
               </h3>
             </div>
             <table className="w-full border-collapse text-left">
               <caption className="sr-only">
-                Detalle de los nueve rubros de implementación, subtotal, IVA y
+                Detalle de los nueve rubros con precio de lista, descuento, IVA y
                 total
               </caption>
               <thead>
@@ -78,7 +83,7 @@ export function Investment() {
                     Concepto
                   </th>
                   <th scope="col" className="px-4 py-3 text-right sm:px-5">
-                    Valor sin IVA
+                    Precio de lista
                   </th>
                 </tr>
               </thead>
@@ -97,12 +102,29 @@ export function Investment() {
                   </tr>
                 ))}
               </tbody>
-              <tfoot className="bg-slate-50">
-                <tr className="border-t border-slate-200">
+              <tfoot>
+                <tr className="border-t border-slate-200 bg-slate-50">
                   <td className="px-4 py-3 text-sm font-bold text-slate-900 sm:px-5">
-                    Subtotal
+                    Precio de lista
                   </td>
                   <td className="px-4 py-3 text-right text-sm font-bold text-slate-900 sm:px-5">
+                    {formatUSD(pricing.listSubtotal)}
+                  </td>
+                </tr>
+                <tr className="bg-emerald-50">
+                  <td className="px-4 py-2 text-xs font-semibold text-emerald-800 sm:px-5">
+                    Descuento cliente frecuente (−
+                    {formatPercent(pricing.discountRate * 100)})
+                  </td>
+                  <td className="px-4 py-2 text-right text-xs font-bold text-emerald-700 sm:px-5">
+                    −{formatUSD(pricing.discount)}
+                  </td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-2 text-xs text-slate-600 sm:px-5">
+                    Subtotal con descuento
+                  </td>
+                  <td className="px-4 py-2 text-right text-xs font-semibold text-slate-800 sm:px-5">
                     {formatUSD(pricing.subtotal)}
                   </td>
                 </tr>
@@ -178,9 +200,8 @@ export function Investment() {
               <div className="flex items-start gap-2">
                 <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600" aria-hidden="true" />
                 <p className="text-[11px] leading-relaxed text-emerald-900">
-                  El desglose representa la distribución comercial del precio
-                  integral del proyecto. El plazo comienza con el anticipo y la
-                  disponibilidad de insumos y accesos.
+                  El descuento de cliente frecuente ya está aplicado. El plazo
+                  comienza con el anticipo y la disponibilidad de accesos.
                 </p>
               </div>
             </div>
@@ -188,8 +209,8 @@ export function Investment() {
         </div>
 
         <div className="mt-5 flex flex-wrap gap-2">
-          <Badge tone="teal">Suma de rubros: {formatUSD(pricing.subtotal)}</Badge>
-          <Badge tone="teal">IVA: {formatUSD(pricing.iva)}</Badge>
+          <Badge tone="teal">Precio de lista: {formatUSD(pricing.listSubtotal)}</Badge>
+          <Badge tone="teal">Descuento: −{formatUSD(pricing.discount)}</Badge>
           <Badge tone="teal">Total: {formatUSD(pricing.total)}</Badge>
           <Badge tone="neutral">Moneda: USD</Badge>
         </div>

@@ -14,6 +14,7 @@ export interface PricingItem {
   short: string;
   icon: IconKey;
   value: number;
+  image: string;
   summary: string;
   features: string[];
 }
@@ -53,7 +54,7 @@ export const proposal = {
     client: "Paola Barzallo",
     provider: "UNYX SOLUTIONS S.A.S.",
     objective:
-      "Consolidar la marca personal, vender guías digitales y monetizar asesorías con una plataforma propia y autónoma.",
+      "Consolidar tu marca, vender guías digitales y monetizar asesorías con una plataforma propia.",
     operation: "Operación independiente de Luxviajes",
     currency: "USD",
     date: "2 de diciembre de 2026",
@@ -64,34 +65,30 @@ export const proposal = {
     { href: "#experiencia", label: "Experiencia" },
     { href: "#modulos", label: "Módulos" },
     { href: "#flujos", label: "Flujos" },
-    { href: "#inversion", label: "Inversión" },
     { href: "#condiciones", label: "Condiciones" },
+    { href: "#inversion", label: "Inversión" },
   ],
 
   vision: {
     title: "Mucho más que una página web",
     subtitle:
-      "Una plataforma que reúne tu marca, tus productos digitales y tu agenda en un solo lugar, con autonomía para administrarla.",
+      "Tu marca, tus productos digitales y tu agenda en un solo lugar, con autonomía total.",
     items: [
       {
         title: "Marca personal",
-        detail:
-          "Un espacio propio para presentar tu trayectoria, servicios y contenido con una identidad editorial cuidada.",
+        detail: "Un espacio propio para tu trayectoria, servicios y contenido.",
       },
       {
         title: "Tienda digital",
-        detail:
-          "Catálogo de infoproductos en PDF con fichas, carrito y pago electrónico verificado.",
+        detail: "Guías en PDF con fichas, carrito y pago verificado.",
       },
       {
         title: "Agenda inteligente",
-        detail:
-          "Asesorías virtuales y presenciales con disponibilidad sincronizada y confirmación automática.",
+        detail: "Asesorías con disponibilidad sincronizada y confirmación automática.",
       },
       {
         title: "Autonomía administrativa",
-        detail:
-          "Un CMS para publicar productos, gestionar ventas, clientes, servicios y horarios sin depender de UNYX.",
+        detail: "Un CMS para publicar, vender y gestionar sin depender de UNYX.",
       },
     ],
   },
@@ -101,135 +98,117 @@ export const proposal = {
       concept: "Diseño y desarrollo de página web de marca personal",
       short: "Página de marca personal",
       icon: "globe",
-      value: 120,
-      summary:
-        "Diseño personalizado, adaptable y con SEO básico para presentar tu marca, trayectoria y servicios.",
+      value: 150,
+      image: "/paola/retrato.jpg",
+      summary: "Diseño editorial, adaptable y con SEO básico para tu marca.",
       features: [
-        "Diseño personalizado con tus referencias y colores",
-        "Interfaz adaptable a computadora, tablet y móvil",
-        "Secciones de presentación, servicios, asesorías y productos",
-        "Textos iniciales del prototipo sujetos a tu aprobación",
-        "Configuración SEO básica",
+        "Diseño a medida con tus referencias",
+        "Adaptable a computadora, tablet y móvil",
+        "Secciones de marca, servicios y productos",
       ],
     },
     {
       concept: "Tienda de infoproductos digitales",
       short: "Tienda de infoproductos",
       icon: "store",
-      value: 50,
-      summary:
-        "Catálogo de guías en PDF con carrito, pago electrónico y entrega por enlace seguro.",
+      value: 62.5,
+      image: "/paola/miami.jpg",
+      summary: "Catálogo de guías en PDF con carrito y pago electrónico.",
       features: [
         "Fichas con imagen, descripción y precio",
-        "Carrito y proceso de pago electrónico",
-        "Confirmación automática tras verificar el pago",
-        "Entrega al correo con enlace seguro de descarga",
-        "Control de vigencia y número de descargas",
+        "Carrito y pago electrónico",
+        "Entrega por enlace seguro",
       ],
     },
     {
       concept: "Registro y portal de clientes",
       short: "Portal de clientes",
       icon: "users",
-      value: 30,
-      summary:
-        "Cuenta simplificada para consultar compras, asesorías y estados desde un solo lugar.",
+      value: 37.5,
+      image: "/paola/orlando.jpg",
+      summary: "Cuenta para consultar compras, asesorías y estados.",
       features: [
-        "Navegación del catálogo sin registro previo",
-        "Creación de cuenta durante la primera compra",
-        "Verificación de correo y recuperación de acceso",
-        "Historial de compras y asesorías contratadas",
-        "Consulta de próximas asesorías y realizadas",
+        "Compra sin registro previo",
+        "Cuenta y recuperación de acceso",
+        "Historial de compras y asesorías",
       ],
     },
     {
       concept: "Sistema de asesorías y agendamiento",
       short: "Asesorías y agendamiento",
       icon: "calendar",
-      value: 75,
-      summary:
-        "Configuración de servicios, disponibilidad y reservas sin solapamientos.",
+      value: 93.75,
+      image: "/paola/capadocia.jpg",
+      summary: "Servicios, disponibilidad y reservas sin solapamientos.",
       features: [
-        "Tipo de asesoría, precio, duración y modalidad",
-        "Horarios recurrentes y excepciones por fecha",
-        "Una reserva por franja, sin solapamientos",
-        "Bloqueo temporal de la franja durante el pago",
-        "Cancelación y reagendamiento hasta 3 horas antes",
+        "Tipo, precio, duración y modalidad",
+        "Horarios y excepciones por fecha",
+        "Una reserva por franja",
       ],
     },
     {
       concept: "Panel administrativo CMS",
       short: "Panel administrativo",
       icon: "layout",
-      value: 50,
-      summary:
-        "Dashboard y gestión completa de contenidos, productos, servicios, clientes y agenda.",
+      value: 62.5,
+      image: "/paola/miami-lv.jpg",
+      summary: "Dashboard y gestión de contenidos, productos y agenda.",
       features: [
         "Resumen de ventas y reservas",
-        "Gestión de contenidos principales",
-        "Publicación de infoproductos, PDFs y precios",
-        "Configuración de horarios y fechas bloqueadas",
-        "Acceso administrativo protegido",
+        "Gestión de contenidos y productos",
+        "Horarios y fechas bloqueadas",
       ],
     },
     {
       concept: "Google Calendar y Google Meet",
       short: "Calendar y Meet",
       icon: "sync",
-      value: 30,
-      summary:
-        "Sincronización de agenda y generación de enlaces de videoconferencia para asesorías virtuales.",
+      value: 37.5,
+      image: "/paola/orlando.jpg",
+      summary: "Agenda sincronizada y enlaces de videoconferencia.",
       features: [
-        "Registro automático de asesorías confirmadas",
-        "Bloqueo de horarios ocupados en tu calendario",
-        "Generación de enlaces de Google Meet",
-        "Ubicación e instrucciones para asesorías presenciales",
-        "Actualización o cancelación de eventos",
+        "Registro automático de asesorías",
+        "Bloqueo de horarios ocupados",
+        "Enlaces de Google Meet",
       ],
     },
     {
       concept: "Correos electrónicos y recordatorios",
       short: "Correos y recordatorios",
       icon: "mail",
-      value: 25,
-      summary:
-        "Comunicaciones transaccionales para compras, confirmaciones, cambios y recordatorios.",
+      value: 31.25,
+      image: "/paola/miami.jpg",
+      summary: "Correos transaccionales para compras y asesorías.",
       features: [
-        "Creación de cuenta y recuperación de acceso",
-        "Compra y enlace de descarga",
-        "Confirmación de asesoría a cliente y a Paola",
-        "Enlace Meet o información presencial",
-        "Recordatorio 15 minutos antes de la asesoría",
+        "Cuenta, compra y descarga",
+        "Confirmación a cliente y a Paola",
+        "Recordatorio 15 minutos antes",
       ],
     },
     {
       concept: "Integración Datafast",
       short: "Integración Datafast",
       icon: "card",
-      value: 50,
-      summary:
-        "Integración técnica de pagos con tarjeta y verificación de transacciones desde el servidor.",
+      value: 62.5,
+      image: "/paola/miami-lv.jpg",
+      summary: "Pagos con tarjeta y verificación desde el servidor.",
       features: [
-        "Configuración de credenciales de prueba y producción",
-        "Verificación de transacciones desde el servidor",
-        "Registro de estados de pago",
-        "Activación de entrega o reserva tras validar el pago",
-        "Sin almacenamiento de datos completos de tarjeta",
+        "Credenciales de prueba y producción",
+        "Verificación de transacciones",
+        "Activación tras validar el pago",
       ],
     },
     {
       concept: "Despliegue, configuración y capacitación",
       short: "Despliegue y capacitación",
       icon: "rocket",
-      value: 20,
-      summary:
-        "Puesta en producción, configuración final y capacitación inicial para el uso del CMS.",
+      value: 25,
+      image: "/paola/capadocia.jpg",
+      summary: "Puesta en producción, configuración y capacitación del CMS.",
       features: [
-        "Verificación de compatibilidad del hosting",
-        "Despliegue y configuración de la plataforma",
-        "Capacitación inicial del CMS",
-        "Documentación básica de instalación y operación",
-        "Entrega de código fuente y accesos",
+        "Verificación del hosting",
+        "Despliegue y configuración",
+        "Capacitación y documentación",
       ],
     },
   ] satisfies PricingItem[],
@@ -335,6 +314,9 @@ export const proposal = {
   ] satisfies Week[],
 
   pricing: {
+    listSubtotal: 562.5,
+    discountRate: 0.2,
+    discount: 112.5,
     subtotal: 450,
     ivaRate: 0.15,
     iva: 67.5,
@@ -347,6 +329,9 @@ export const proposal = {
   },
 
   maintenance: {
+    listMonthlyWithoutIva: 18.75,
+    discountRate: 0.2,
+    discount: 3.75,
     monthlyWithoutIva: 15,
     iva: 2.25,
     monthlyWithIva: 17.25,
@@ -482,14 +467,12 @@ export const proposal = {
   ],
 
   summary: [
-    { indicator: "Implementación", value: "$450,00 + IVA" },
-    { indicator: "Total implementación", value: "$517,50" },
-    { indicator: "Mantenimiento opcional", value: "$15,00 + IVA mensuales" },
-    { indicator: "Total mantenimiento mensual", value: "$17,25" },
     { indicator: "Plazo estimado", value: "25 días laborables" },
     { indicator: "Garantía", value: "30 días" },
     { indicator: "Propiedad", value: "Paola Barzallo" },
     { indicator: "Licenciamiento obligatorio", value: "No aplica" },
+    { indicator: "Mantenimiento", value: "Opcional" },
+    { indicator: "Moneda", value: "USD con IVA del 15%" },
   ],
 } as const;
 

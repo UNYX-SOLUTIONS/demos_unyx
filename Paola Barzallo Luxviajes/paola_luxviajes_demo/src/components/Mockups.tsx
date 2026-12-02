@@ -101,9 +101,12 @@ export function BrandHomeMockup() {
               </span>
             </div>
           </div>
-          <div className="mockup-grain noise-edge relative h-28 overflow-hidden rounded-xl sm:h-32">
-            <span className="absolute bottom-1.5 left-1.5 rounded-full bg-black/35 px-1.5 py-0.5 text-[6px] font-semibold uppercase tracking-wide text-white">
-              Foto de muestra
+          <div
+            className="noise-edge relative h-28 overflow-hidden rounded-xl bg-slate-800 bg-cover bg-center sm:h-32"
+            style={{ backgroundImage: "url('/paola/miami.jpg')" }}
+          >
+            <span className="absolute bottom-1.5 left-1.5 rounded-full bg-black/40 px-1.5 py-0.5 text-[6px] font-semibold uppercase tracking-wide text-white">
+              Paola · Miami
             </span>
           </div>
         </div>
@@ -125,9 +128,9 @@ export function BrandHomeMockup() {
 
 export function StoreMockup() {
   const products = [
-    { title: "Guía de visas", tag: "PDF" },
-    { title: "Guía de viaje", tag: "PDF" },
-    { title: "Checklist", tag: "PDF" },
+    { title: "Guía de visas", tag: "PDF", image: "/paola/orlando.jpg" },
+    { title: "Guía de viaje", tag: "PDF", image: "/paola/miami.jpg" },
+    { title: "Checklist", tag: "PDF", image: "/paola/capadocia.jpg" },
   ];
 
   return (
@@ -148,15 +151,14 @@ export function StoreMockup() {
         </div>
 
         <div className="mt-3 grid grid-cols-3 gap-2">
-          {products.map((product, index) => (
+          {products.map((product) => (
             <div
               key={product.title}
               className="overflow-hidden rounded-lg border border-slate-200 bg-white"
             >
               <div
-                className={`relative h-12 ${
-                  index === 1 ? "mockup-sand" : "mockup-grain"
-                }`}
+                className="relative h-12 bg-slate-800 bg-cover bg-center"
+                style={{ backgroundImage: `url('${product.image}')` }}
               >
                 <span className="absolute right-1 top-1 rounded bg-white/90 px-1 py-0.5 text-[6px] font-bold text-clay-600">
                   {product.tag}
