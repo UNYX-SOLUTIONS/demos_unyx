@@ -1,0 +1,4 @@
+/apps/frontend/ @unyx/frontend-team
+/apps/backend/ @unyx/backend-team
+/packages/ @unyx/architecture-team
+/infrastructure/ @unyx/devops-team

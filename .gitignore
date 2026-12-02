@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Builds
+dist/
+**/dist/
+dist-ssr/
+**/dist-ssr/
+.turbo/
+**/.turbo/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Logs
+logs/
+**/logs/
+*.log
+
+# Customer / production data exports (do not publish)
+firestore_export/
+
+# Local / OS / editors
+*.local
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
