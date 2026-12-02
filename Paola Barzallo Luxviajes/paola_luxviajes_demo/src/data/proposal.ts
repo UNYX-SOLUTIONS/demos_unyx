@@ -111,7 +111,7 @@ export const proposal = {
       concept: "Tienda de infoproductos digitales",
       short: "Tienda de infoproductos",
       icon: "store",
-      value: 62.5,
+      value: 60,
       image: "/paola/miami.jpg",
       summary: "Catálogo de guías en PDF con carrito y pago electrónico.",
       features: [
@@ -124,7 +124,7 @@ export const proposal = {
       concept: "Registro y portal de clientes",
       short: "Portal de clientes",
       icon: "users",
-      value: 37.5,
+      value: 30,
       image: "/paola/orlando.jpg",
       summary: "Cuenta para consultar compras, asesorías y estados.",
       features: [
@@ -137,7 +137,7 @@ export const proposal = {
       concept: "Sistema de asesorías y agendamiento",
       short: "Asesorías y agendamiento",
       icon: "calendar",
-      value: 93.75,
+      value: 90,
       image: "/paola/capadocia.jpg",
       summary: "Servicios, disponibilidad y reservas sin solapamientos.",
       features: [
@@ -150,7 +150,7 @@ export const proposal = {
       concept: "Panel administrativo CMS",
       short: "Panel administrativo",
       icon: "layout",
-      value: 62.5,
+      value: 60,
       image: "/paola/miami-lv.jpg",
       summary: "Dashboard y gestión de contenidos, productos y agenda.",
       features: [
@@ -163,7 +163,7 @@ export const proposal = {
       concept: "Google Calendar y Google Meet",
       short: "Calendar y Meet",
       icon: "sync",
-      value: 37.5,
+      value: 40,
       image: "/paola/orlando.jpg",
       summary: "Agenda sincronizada y enlaces de videoconferencia.",
       features: [
@@ -176,7 +176,7 @@ export const proposal = {
       concept: "Correos electrónicos y recordatorios",
       short: "Correos y recordatorios",
       icon: "mail",
-      value: 31.25,
+      value: 30,
       image: "/paola/miami.jpg",
       summary: "Correos transaccionales para compras y asesorías.",
       features: [
@@ -189,7 +189,7 @@ export const proposal = {
       concept: "Integración Datafast",
       short: "Integración Datafast",
       icon: "card",
-      value: 62.5,
+      value: 60,
       image: "/paola/miami-lv.jpg",
       summary: "Pagos con tarjeta y verificación desde el servidor.",
       features: [
@@ -202,7 +202,7 @@ export const proposal = {
       concept: "Despliegue, configuración y capacitación",
       short: "Despliegue y capacitación",
       icon: "rocket",
-      value: 25,
+      value: 30,
       image: "/paola/capadocia.jpg",
       summary: "Puesta en producción, configuración y capacitación del CMS.",
       features: [
@@ -314,27 +314,27 @@ export const proposal = {
   ] satisfies Week[],
 
   pricing: {
-    listSubtotal: 562.5,
+    listSubtotal: 550,
     discountRate: 0.2,
-    discount: 112.5,
-    subtotal: 450,
+    discount: 110,
+    subtotal: 440,
     ivaRate: 0.15,
-    iva: 67.5,
-    total: 517.5,
+    iva: 66,
+    total: 506,
     installments: [
-      { milestone: "Anticipo e inicio", percentage: 50, withoutIva: 225, withIva: 258.75 },
-      { milestone: "Presentación funcional", percentage: 30, withoutIva: 135, withIva: 155.25 },
-      { milestone: "Entrega y producción", percentage: 20, withoutIva: 90, withIva: 103.5 },
+      { milestone: "Anticipo e inicio", percentage: 50, withoutIva: 220, withIva: 253 },
+      { milestone: "Presentación funcional", percentage: 30, withoutIva: 132, withIva: 152 },
+      { milestone: "Entrega y producción", percentage: 20, withoutIva: 88, withIva: 101 },
     ],
   },
 
   maintenance: {
-    listMonthlyWithoutIva: 18.75,
+    listMonthlyWithoutIva: 25,
     discountRate: 0.2,
-    discount: 3.75,
-    monthlyWithoutIva: 15,
-    iva: 2.25,
-    monthlyWithIva: 17.25,
+    discount: 5,
+    monthlyWithoutIva: 20,
+    iva: 3,
+    monthlyWithIva: 23,
     includes: [
       "Soporte remoto y actualizaciones de seguridad",
       "Revisión de respaldos y corrección de incidencias del alcance original",
