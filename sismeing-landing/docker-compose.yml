@@ -24,10 +24,6 @@ services:
 
       - "traefik.http.services.sismeing-landing.loadbalancer.server.port=80"
 
-      # Strip prefix so the app receives requests at /
-      - "traefik.http.middlewares.sismeing-landing-stripprefix.stripprefix.prefixes=/cotizaciones/v2"
-      - "traefik.http.routers.sismeing-landing.middlewares=sismeing-landing-stripprefix"
-
     healthcheck:
       test: ["CMD-SHELL", "wget -qO- http://127.0.0.1/ || exit 1"]
       interval: 15s

@@ -19,15 +19,20 @@ FROM nginx:alpine
 
 COPY --from=builder /app/out /usr/share/nginx/html
 
-# Nginx config for SPA routing under subpath
+# Nginx config for subpath serving
 RUN printf 'server {\n\
     listen 80;\n\
     server_name localhost;\n\
     root /usr/share/nginx/html;\n\
     index index.html;\n\
 \n\
-    location / {\n\
-        try_files $uri $uri/ $uri.html /index.html;\n\
+    location /cotizaciones/v2/ {\n\
+        alias /usr/share/nginx/html/;\n\
+        try_files $uri $uri/ /cotizaciones/v2/index.html;\n\
+    }\n\
+\n\
+    location /cotizaciones/v2 {\n\
+        return 301 /cotizaciones/v2/;\n\
     }\n\
 \n\
     # Cache static assets\n\
