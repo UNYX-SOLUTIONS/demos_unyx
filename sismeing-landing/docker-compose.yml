@@ -1,0 +1,41 @@
+# =========================================================
+# SISMEING 2.0 — Landing Comercial
+# Desplegado en www.sismeing.unyxsolutions.com/cotizaciones/v2
+# =========================================================
+
+services:
+  sismeing_landing:
+    build:
+      context: .
+
+    container_name: sismeing_landing
+    restart: unless-stopped
+
+    networks:
+      - traefik
+
+    labels:
+      - "traefik.enable=true"
+
+      - "traefik.http.routers.sismeing-landing.rule=Host(`sismeing.unyxsolutions.com`) && PathPrefix(`/cotizaciones/v2`)"
+      - "traefik.http.routers.sismeing-landing.entrypoints=websecure"
+      - "traefik.http.routers.sismeing-landing.tls=true"
+      - "traefik.http.routers.sismeing-landing.tls.certresolver=letsencrypt"
+
+      - "traefik.http.services.sismeing-landing.loadbalancer.server.port=80"
+
+      # Strip prefix so the app receives requests at /
+      - "traefik.http.middlewares.sismeing-landing-stripprefix.stripprefix.prefixes=/cotizaciones/v2"
+      - "traefik.http.routers.sismeing-landing.middlewares=sismeing-landing-stripprefix"
+
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1/ || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+
+networks:
+  traefik:
+    name: ${TRAEFIK_NETWORK:-traefik}
+    external: true

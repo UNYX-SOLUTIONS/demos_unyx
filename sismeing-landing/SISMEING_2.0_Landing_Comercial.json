@@ -1,0 +1,436 @@
+{
+  "project": {
+    "name": "SISMEING 2.0",
+    "type": "Landing comercial de propuesta y cotización",
+    "provider": "UNYX SOLUTIONS S.A.S.",
+    "client": "SISMEING",
+    "language": "es-EC",
+    "currency": "USD",
+    "objective": "Presentar la modernización integral del sistema de gestión de mantenimiento y climatización y facilitar la elección de una alternativa comercial."
+  },
+  "design": {
+    "concept": "Climatización inteligente, frescura, precisión y tecnología",
+    "palette": {
+      "background": "#FFFFFF",
+      "surface": "#F1F8FC",
+      "primary": "#075985",
+      "navy": "#082F49",
+      "accent": "#0EA5E9",
+      "ice": "#BAE6FD",
+      "text": "#163447",
+      "muted": "#526B7A"
+    },
+    "typography": {
+      "headings": "Manrope",
+      "body": "Inter"
+    },
+    "visual_direction": [
+      "Diseño premium, luminoso, amplio espacio en blanco y jerarquía editorial",
+      "Ondas sutiles que evoquen flujo de aire, degradados azul hielo y líneas técnicas",
+      "Fotografía de equipos HVAC, unidades exteriores y técnicos en campo; evitar imágenes genéricas de oficinas",
+      "Mockups conceptuales de móvil y dashboard web con datos ficticios claramente identificados",
+      "Iconografía lineal consistente, tarjetas discretas y bordes suaves",
+      "Evitar exceso de glassmorphism, animaciones invasivas y textos gigantes"
+    ],
+    "responsive": true,
+    "accessibility": "Contraste WCAG AA, navegación por teclado, foco visible, textos alternativos y respeto a reduced-motion",
+    "logos": "Usar logotipos oficiales de UNYX y SISMEING si se proporcionan; mientras tanto mostrar nombres tipográficos, sin inventar marcas."
+  },
+  "implementation": {
+    "stack": "Next.js, TypeScript, Tailwind CSS, Lucide icons",
+    "requirements": [
+      "Landing de una sola página, navegación por anclas y encabezado fijo",
+      "Diseño responsive para escritorio, tablet y móvil",
+      "Componentes reutilizables y contenido separado de presentación",
+      "Animaciones suaves de entrada y desplazamiento opcionales",
+      "Optimizar imágenes y rendimiento",
+      "Vista de impresión limpia para guardar como PDF",
+      "No exigir login ni construir backend para la cotización",
+      "No publicar ni enviar datos a servicios externos sin autorización"
+    ],
+    "cta_behavior": "Los botones de selección abren un resumen local de la alternativa. Habilitar envío por WhatsApp o correo únicamente cuando se configure un contacto real de UNYX. No simular envío exitoso.",
+    "contact": {
+      "whatsapp": null,
+      "email": null
+    }
+  },
+  "sections": [
+    {
+      "id": "hero",
+      "eyebrow": "Propuesta de modernización tecnológica",
+      "title": "SISMEING 2.0",
+      "subtitle": "Una nueva generación de gestión de servicios técnicos y climatización.",
+      "description": "Modernizamos el sistema que ha acompañado a SISMEING durante aproximadamente ocho años para ofrecer una experiencia más ágil, segura y conectada, desde el trabajo en campo hasta la gestión administrativa.",
+      "primary_cta": "Conocer la propuesta",
+      "primary_target": "#solucion",
+      "secondary_cta": "Ver inversión",
+      "secondary_target": "#inversion",
+      "visual": "Mockup móvil de reporte técnico junto a dashboard web sobre fondo blanco y azul hielo."
+    },
+    {
+      "id": "evolucion",
+      "title": "Evolucionamos junto a SISMEING",
+      "description": "Aprovechamos el conocimiento adquirido con el sistema existente para modernizar su arquitectura, mejorar la experiencia de uso y ampliar sus capacidades.",
+      "comparison": [
+        {
+          "current": "Aplicación Android de tecnología anterior",
+          "future": "Aplicación móvil moderna y adaptable"
+        },
+        {
+          "current": "Procesos administrativos dispersos",
+          "future": "Gestión centralizada desde la web"
+        },
+        {
+          "current": "Dependencia de archivos locales y procesos manuales",
+          "future": "Almacenamiento centralizado y automatización"
+        },
+        {
+          "current": "Limitaciones en seguimiento y reportes",
+          "future": "Trazabilidad, filtros y control operativo"
+        }
+      ]
+    },
+    {
+      "id": "solucion",
+      "title": "Una plataforma integral, conectada y segura",
+      "description": "Aplicación móvil para técnicos, plataforma web administrativa y servicios centralizados de información, fotografías, notificaciones y reportes.",
+      "architecture": [
+        "Aplicación móvil Flutter para Android",
+        "Plataforma web React/Next.js",
+        "API centralizada",
+        "Base de datos PostgreSQL",
+        "Almacenamiento seguro de evidencias",
+        "HTTPS, respaldos y correo transaccional"
+      ],
+      "note": "Arquitectura propuesta, sujeta a validación técnica. iOS no incluido en el alcance inicial."
+    },
+    {
+      "id": "funcionalidades",
+      "title": "Todo lo que necesita su operación",
+      "layout": "Tarjetas expandibles agrupadas por módulo",
+      "modules": [
+        {
+          "name": "Aplicación móvil",
+          "icon": "smartphone",
+          "features": [
+            "Rediseño visual y mejora de navegación",
+            "Nuevo reporte de visita técnica",
+            "Reportes de mantenimiento e instalación",
+            "Trabajo sin conexión y sincronización controlada",
+            "Fotografías independientes de la galería del dispositivo",
+            "Distribución y actualizaciones mediante Google Play, según configuración del dispositivo",
+            "Identificación de equipos mediante QR"
+          ]
+        },
+        {
+          "name": "Administración web",
+          "icon": "layout-dashboard",
+          "features": [
+            "Dashboard operativo",
+            "Búsqueda y filtros en tablas de reportes",
+            "Creación y edición de clientes, sucursales y técnicos",
+            "Gestión de supervisores y contratistas",
+            "Activación y desactivación de clientes y usuarios",
+            "Edición de equipos desde la web"
+          ]
+        },
+        {
+          "name": "Gestión de reportes",
+          "icon": "clipboard-check",
+          "features": [
+            "Anulación con justificación y trazabilidad",
+            "Selección múltiple y envío de reportes por correo",
+            "Conservación del supervisor histórico por reporte",
+            "Registro del técnico o contratista responsable",
+            "Seguimiento de aprobación y estados de reportes"
+          ]
+        },
+        {
+          "name": "Gestión de equipos",
+          "icon": "air-vent",
+          "features": [
+            "Alta, edición y eliminación controlada de equipos",
+            "Baja con fecha, etiqueta, comentarios, motivo y fotografías",
+            "Historial de cambios de código",
+            "Reclasificación por tipo de equipo",
+            "Métodos de mantenimiento estandarizados por tipo de equipo",
+            "Reporte general y por cliente",
+            "Conservación del historial de equipos con intervenciones registradas"
+          ]
+        },
+        {
+          "name": "Sistemas VRF",
+          "icon": "network",
+          "features": [
+            "Agrupación de unidades interiores y exteriores",
+            "Identificación de equipos pertenecientes a un sistema",
+            "Historial de intervenciones por equipo y sistema",
+            "Reportes consolidados"
+          ]
+        },
+        {
+          "name": "Notificaciones y correos",
+          "icon": "mail",
+          "features": [
+            "Correo de bienvenida con enlace seguro de activación de cuenta",
+            "Número de reporte en correos al cliente",
+            "Alertas por reportes pendientes de aprobación",
+            "Resumen de pendientes y notificaciones de rechazo",
+            "Envío centralizado de correos"
+          ]
+        },
+        {
+          "name": "Excel y PDF",
+          "icon": "file-spreadsheet",
+          "features": [
+            "Exportación XLSX y PDF",
+            "Logotipo y título corporativo",
+            "Identificación de técnico o contratista responsable",
+            "Filtros por cliente, equipo y estado",
+            "Reportes de equipos activos e inactivos e indicadores operativos"
+          ]
+        },
+        {
+          "name": "Seguridad y control",
+          "icon": "shield-check",
+          "features": [
+            "Certificado SSL y HTTPS",
+            "Roles y permisos",
+            "Activación y desactivación de accesos",
+            "Respaldos automáticos",
+            "Registro de cambios y auditoría",
+            "Prevención de duplicados"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "experiencia",
+      "title": "Así podría verse la nueva experiencia",
+      "visuals": [
+        {
+          "name": "Aplicación de técnicos",
+          "description": "Listado de servicios, formulario de visita, fotografías y estado de sincronización"
+        },
+        {
+          "name": "Panel administrativo",
+          "description": "Indicadores, tabla de reportes, filtros, aprobaciones y gestión de equipos"
+        },
+        {
+          "name": "Ficha de equipo",
+          "description": "Datos técnicos, sistema VRF, estado e historial de intervenciones"
+        }
+      ],
+      "disclaimer": "Vistas conceptuales ilustrativas; el diseño final se validará durante el proyecto."
+    },
+    {
+      "id": "beneficios",
+      "title": "Más control. Menos procesos manuales.",
+      "items": [
+        "Centralización de información y evidencias",
+        "Reducción de reprocesos y pérdida de fotografías",
+        "Mayor trazabilidad de equipos y reportes",
+        "Seguimiento oportuno de aprobaciones",
+        "Mejor experiencia para técnicos y administradores",
+        "Información disponible para la toma de decisiones"
+      ]
+    },
+    {
+      "id": "implementacion",
+      "title": "Una transición planificada",
+      "estimated_weeks": {
+        "min": 12,
+        "max": 16
+      },
+      "phases": [
+        "Validación de requerimientos, accesos y formatos",
+        "Diseño de experiencia y arquitectura",
+        "Desarrollo móvil, web y servicios centrales",
+        "Migración, pruebas y piloto",
+        "Capacitación y puesta en producción"
+      ],
+      "note": "Se prevé mantener el sistema actual operativo hasta validar el piloto y la migración. Plazo estimado sujeto a accesos, calidad de datos y validaciones del cliente."
+    },
+    {
+      "id": "inversion",
+      "title": "Dos alternativas, una misma evolución",
+      "description": "Elija entre adquirir el desarrollo a medida o acceder a la plataforma mediante licenciamiento mensual. Ambas alternativas contemplan el alcance funcional descrito.",
+      "tax_note": "Todos los valores están expresados en USD y no incluyen IVA.",
+      "options": [
+        {
+          "id": "A",
+          "name": "Desarrollo a medida",
+          "subtitle": "Adquisición del software con entrega de código fuente",
+          "price": 6000,
+          "billing": "Inversión única",
+          "breakdown": [
+            {
+              "item": "Aplicación móvil",
+              "amount": 1200
+            },
+            {
+              "item": "Plataforma web",
+              "amount": 1100
+            },
+            {
+              "item": "Gestión de reportes",
+              "amount": 650
+            },
+            {
+              "item": "Gestión de equipos",
+              "amount": 550
+            },
+            {
+              "item": "Sistemas VRF",
+              "amount": 450
+            },
+            {
+              "item": "Notificaciones y correos",
+              "amount": 300
+            },
+            {
+              "item": "Excel y PDF",
+              "amount": 350
+            },
+            {
+              "item": "Backend e infraestructura lógica",
+              "amount": 800
+            },
+            {
+              "item": "Migración",
+              "amount": 400
+            },
+            {
+              "item": "Pruebas, capacitación y despliegue",
+              "amount": 200
+            }
+          ],
+          "payment_schedule": [
+            {
+              "milestone": "Inicio",
+              "percent": 30,
+              "amount": 1800
+            },
+            {
+              "milestone": "Avance acordado",
+              "percent": 30,
+              "amount": 1800
+            },
+            {
+              "milestone": "Entrega",
+              "percent": 40,
+              "amount": 2400
+            }
+          ],
+          "includes": [
+            "Código fuente del desarrollo acordado",
+            "Documentación técnica",
+            "Migración de información",
+            "Instalación y capacitación",
+            "Garantía correctiva de 90 días"
+          ],
+          "optional": "Hosting y mantenimiento desde $100 mensuales + IVA, según alcance contratado.",
+          "cta": "Seleccionar desarrollo a medida"
+        },
+        {
+          "id": "B",
+          "name": "Licenciamiento mensual",
+          "subtitle": "Menor inversión inicial y continuidad tecnológica",
+          "setup": 1000,
+          "monthly": 100,
+          "minimum_months": 36,
+          "billing_start": "Puesta en producción",
+          "minimum_total": 4600,
+          "includes": [
+            "Implementación y migración inicial",
+            "Acceso a todas las funcionalidades del alcance",
+            "Hosting y SSL",
+            "Respaldos automáticos",
+            "Mantenimiento correctivo",
+            "Actualizaciones de seguridad",
+            "Soporte técnico y monitoreo"
+          ],
+          "conditions": [
+            "Sin entrega de código fuente",
+            "Datos pertenecientes a SISMEING",
+            "Propiedad intelectual del nuevo software de UNYX, respetando derechos preexistentes",
+            "Nuevos módulos fuera del alcance se cotizan por separado",
+            "Capacidad de almacenamiento y condiciones de soporte por definir antes de contratar"
+          ],
+          "cta": "Seleccionar licenciamiento"
+        }
+      ],
+      "comparison": {
+        "columns": [
+          "Periodo",
+          "Desarrollo a medida",
+          "Licenciamiento"
+        ],
+        "rows": [
+          {
+            "period": "Año 1",
+            "A": 6000,
+            "B": 2200
+          },
+          {
+            "period": "Año 2",
+            "A": 6000,
+            "B": 3400
+          },
+          {
+            "period": "Año 3",
+            "A": 6000,
+            "B": 4600
+          },
+          {
+            "period": "Año 4",
+            "A": 6000,
+            "B": 5800
+          },
+          {
+            "period": "Año 5",
+            "A": 6000,
+            "B": 7000
+          }
+        ],
+        "note": "Comparación acumulada sin IVA, sin hosting, mantenimiento ni otros gastos adicionales de A; no representa una comparación completa del costo total de propiedad."
+      },
+      "interaction": "Mostrar tarjetas de igual jerarquía; destacar en B la menor inversión inicial. Desglose A expandible y tabla comparativa opcional. No ocultar permanencia ni implementación."
+    },
+    {
+      "id": "condiciones",
+      "title": "Consideraciones de la propuesta",
+      "items": [
+        "Alcance y precios sujetos a validación final de requerimientos y accesos.",
+        "Migración sujeta a revisión de base de datos, fotografías y calidad de registros existentes.",
+        "Publicación en Google Play sujeta a acceso a cuenta, firma y políticas aplicables.",
+        "Formatos de visita técnica y métodos por tipo de equipo serán validados con SISMEING.",
+        "Integraciones y funcionalidades no descritas se cotizan por separado.",
+        "Los límites de infraestructura y soporte, condiciones de salida y exportación de datos se acordarán contractualmente."
+      ]
+    },
+    {
+      "id": "contacto",
+      "title": "Construyamos la siguiente etapa de SISMEING",
+      "description": "Estamos listos para revisar la propuesta, validar el alcance y definir juntos la alternativa que mejor se adapte a su operación.",
+      "cta": "Solicitar reunión de revisión",
+      "footer": "UNYX SOLUTIONS S.A.S. | Propuesta comercial para SISMEING"
+    }
+  ],
+  "content_rules": [
+    "No incluir estrategias internas de rentabilidad o comercialización a terceros.",
+    "No inventar testimonios, clientes, métricas, contactos, fechas de vigencia ni certificaciones.",
+    "No presentar funcionalidades propuestas como ya implementadas.",
+    "No publicar credenciales ni detalles sensibles de la auditoría.",
+    "No mostrar IVA calculado sin configuración fiscal validada.",
+    "Mantener los precios acordados y no añadir cargos no aprobados."
+  ],
+  "acceptance_criteria": [
+    "Todos los módulos y ambas alternativas visibles",
+    "Total de desglose A igual a 6000 y pagos suman 6000",
+    "B muestra 1000 de implementación, 100 mensuales y 36 meses de permanencia",
+    "Diseño blanco y azul inspirado en climatización",
+    "Navegación, selección de alternativa e impresión funcionales",
+    "Sin contactos ficticios ni promesas de resultados garantizados"
+  ]
+}
