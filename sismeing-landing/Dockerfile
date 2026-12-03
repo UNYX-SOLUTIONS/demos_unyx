@@ -19,7 +19,7 @@ FROM nginx:alpine
 
 COPY --from=builder /app/out /usr/share/nginx/html
 
-# Nginx config for subpath serving
+# Nginx config: rewrite subpath to root
 RUN printf 'server {\n\
     listen 80;\n\
     server_name localhost;\n\
@@ -27,18 +27,16 @@ RUN printf 'server {\n\
     index index.html;\n\
 \n\
     location /cotizaciones/v2/ {\n\
-        alias /usr/share/nginx/html/;\n\
-        try_files $uri $uri/ /cotizaciones/v2/index.html;\n\
+        rewrite ^/cotizaciones/v2/(.*)$ /$1 break;\n\
+        try_files $uri $uri/ /index.html;\n\
     }\n\
 \n\
-    location /cotizaciones/v2 {\n\
-        return 301 /cotizaciones/v2/;\n\
+    location = /cotizaciones/v2 {\n\
+        return 302 /cotizaciones/v2/;\n\
     }\n\
 \n\
-    # Cache static assets\n\
-    location ~* \\.(js|css|png|jpg|jpeg|gif|ico|svg|woff|woff2|ttf|eot)$ {\n\
-        expires 1y;\n\
-        add_header Cache-Control "public, immutable";\n\
+    location / {\n\
+        return 404;\n\
     }\n\
 }\n' > /etc/nginx/conf.d/default.conf
 
