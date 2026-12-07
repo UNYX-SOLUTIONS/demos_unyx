@@ -1,12 +1,33 @@
 # Documento master \| UNYX ERP --- ALTOSA
 
-**Versión 2.0 · Plan maestro final de ejecución · 03 diciembre 2026**
+**Versión 2.3 · Plan maestro de ejecución actualizado · 03 diciembre 2026**
 
 ## 1. Propósito y alcance
 
-Planificar desde cero el desarrollo de Pedidos, Bodega y Logística, el núcleo transversal y el portal comercial de seguimiento. Fuente rectora: UNYX ERP Altosa Pedidos Bodega Logística v2.0 (septiembre 2026); complemento: Estructura Funcional Altosa v1.0. Los códigos P, B, L, G y D conservan la nomenclatura original; C recupera la nomenclatura de v1 para las cinco áreas transversales. Las tareas técnicas, dependencias y criterios son propuestas de ejecución, no nuevos compromisos comerciales.
+Planificar la ampliación del ERP existente mediante reutilización de código y el desarrollo de Pedidos, Bodega y Logística, el núcleo transversal y el portal comercial de seguimiento. Fuente rectora: UNYX ERP Altosa Pedidos Bodega Logística v2.0 (septiembre 2026); complemento: Estructura Funcional Altosa v1.0. Los códigos P, B, L, G y D conservan la nomenclatura original; C recupera la nomenclatura de v1 para las cinco áreas transversales. Las tareas técnicas, dependencias y criterios son propuestas de ejecución, no nuevos compromisos comerciales.
 
-Flujo: Kommo/origen comercial → pedido → validación → reserva → picking → listo para despacho → programación → despacho → en ruta → entrega o incidencia → cierre. Contífico es la fuente maestra de inventario y debe registrar las operaciones de pedidos, reservas y movimientos que correspondan; capacidad API y semántica pendientes de verificación. El expediente es único. No se incluye GPS, flota, optimización de rutas, WMS avanzado, compras, comisiones, importaciones, proyectos, BI general ni personas. QR queda como evolución futura.
+Flujo: ERP o widget Kommo → borrador o reserva → registro de pago/abono (si existe) → procesamiento y autorización de Gerencia → preparación y consolidación → listo para despacho → en ruta → entrega parcial o completa → cierre. Facturación desde ERP vía Contífico según autorización y obligaciones tributarias; no implica por sí sola autorización de despacho. Contífico es la fuente maestra de inventario y debe registrar las operaciones de pedidos, reservas y movimientos que correspondan; capacidad API y semántica pendientes de verificación. El expediente es único. ### 1.1 Exclusiones registradas (PRY-01.02)
+
+- Gestión de comisiones
+- Proyectos / ArquiOffice
+- Cotizaciones personalizadas
+- Compras y proveedores
+- Costos y rentabilidad
+- Obra y evidencias de obra
+- Remanentes RH
+- Importaciones y alertas de importación
+- Dashboards generales de BI
+- UNYX People
+- Optimización automática de rutas
+- Gestión de flota vehicular
+- Seguimiento GPS en tiempo real
+- WMS avanzado
+
+QR/código de barras: evolución futura, no incluida en esta entrega. Logística sí forma parte del proyecto, pero se ejecutará en etapa 2, sin fecha definida. Las solicitudes adicionales se gestionarán mediante control de cambios, evaluación de impacto y aprobación expresa.
+
+### 1.2 Línea base y aprobación
+
+PRY-01.01: consolidación documental realizada. PRY-01.02: exclusiones registradas en esta versión. PRY-01.03: pendiente de aprobación expresa por correo de ALTOSA del documento de alcance funcional actualizado a v2.3 (pendiente de emitir), después de su presentación. Registrar versión, fecha, respuesta y evidencia. Esta aprobación de alcance no sustituye la aceptación de cada entregable.
 
 ## 2. Portal comercial y gestión de trabajo
 
@@ -16,13 +37,13 @@ Landing estática, responsive, identidad UNYX y logo ALTOSA. Navegación: Inicio
 
 ## 3. Modelo de planificación
 
-Jerarquía: bloque → tarea/entregable → subtarea ejecutable. Cada subtarea tiene ID estable (p. ej. PED-01.01), padre, responsable único, estado, estimación, fechas, dependencias y evidencia. Campos adicionales: prioridad, código funcional, tipo (diseño/frontend/backend/integración/prueba/gestión), criterio de aceptación, bloqueo, última actualización. Estados: Pendiente, En curso, Bloqueado, En revisión, Completado. Todos parten de Pendiente; responsables por módulo y fecha objetivo definidos; asignaciones transversales y fechas individuales por confirmar. No confundir estados de desarrollo con estados operativos del ERP.
+Jerarquía: bloque → tarea/entregable → subtarea ejecutable. Cada subtarea tiene ID estable (p. ej. PED-01.01), padre, responsable único, estado, estimación, fechas, dependencias y evidencia. Campos adicionales: prioridad, código funcional, tipo (diseño/frontend/backend/integración/prueba/gestión), criterio de aceptación, bloqueo, última actualización. Estados: Pendiente, En curso, Bloqueado, En revisión, Completado. Los registros se importaron inicialmente como Pendiente; la auditoría actualizará el estado real; responsables por módulo y fecha objetivo definidos; asignaciones transversales y fechas individuales por confirmar. No confundir estados de desarrollo con estados operativos del ERP.
 
 Vistas privadas: backlog por módulo, mis tareas, tablero por estado, bloqueos, cronograma, revisión QA. Vistas públicas: general, por módulo, próximas entregas y validaciones ALTOSA. El padre se completa cuando todas sus subtareas obligatorias cumplen el criterio y existe evidencia revisada. Para medir avance inicial, usar subtareas completadas / subtareas aplicables; mostrar como avance de actividades, no de esfuerzo. Si se estiman horas, ponderar por esfuerzo planificado. No contar padres y subtareas simultáneamente.
 
 ## 4. Backlog maestro
 
-Inventario actualizado: **81 tareas y 348 subtareas** en 12 bloques.
+Inventario actualizado: **86 tareas y 442 subtareas** en 12 bloques.
 
 Asignación heredada: PED → Misael Bohórquez; BOD → Ismael Yumipanta; PRY y UX → Jhonston Benjumea. Fecha objetivo PED/BOD: 15/12/2026. LOG: etapa 2 sin fecha ni técnico confirmado. Las tareas compartidas necesarias se priorizan en etapa 1; sus responsables específicos se confirman en planificación.
 
@@ -37,9 +58,9 @@ Cada tarea incluye subtareas numeradas, dependencia de referencia y criterio de 
 Dependencias: ---.\
 Criterio de aceptación: Alcance versionado y aprobado.
 
--   [ ] PRY-01.01 --- Consolidar v2 y reglas complementarias v1.
--   [ ] PRY-01.02 --- Registrar exclusiones.
--   [ ] PRY-01.03 --- Aprobar alcance con ALTOSA.
+-   [x] PRY-01.01 --- Consolidar v2 y reglas complementarias v1.
+-   [x] PRY-01.02 --- Registrar exclusiones.
+-   [ ] PRY-01.03 --- Aprobar alcance con ALTOSA mediante correo electrónico, después de presentar el documento de alcance actualizado a v2.3 (pendiente de emitir).
 
 **PRY-02 · Organizar ejecución**
 
@@ -72,6 +93,9 @@ Criterio de aceptación: Prototipo comercial aprobado.
 -   [ ] WEB-01.02 --- Preparar hero y beneficios.
 -   [ ] WEB-01.03 --- Representar flujo pedido a entrega.
 -   [ ] WEB-01.04 --- Crear secciones Pedidos, Bodega y Logística.
+-   [ ] WEB-01.05 --- Actualizar flujo visual con borrador, reserva, autorización gerencial, facturación y entregas parciales.
+-   [ ] WEB-01.06 --- Presentar cierre logístico con fotografía, firma en tablet y notificación WhatsApp; distinguir concepto de implementación.
+
 
 **WEB-02 · Construir landing**
 
@@ -145,6 +169,8 @@ Criterio de aceptación: Contrato de datos aprobado.
 -   [ ] LEV-02.01 --- Definir botón del widget Kommo y datos enviados al servicio único de creación.
 -   [ ] LEV-02.02 --- Mapear campos y productos.
 -   [ ] LEV-02.03 --- Definir modificaciones y duplicados.
+-   [ ] LEV-02.04 --- Validar selección/creación de cliente y lead, permisos sobre leads de otros asesores y actualización del importe en Kommo.
+
 
 **LEV-03 · Inventario y reservas**
 
@@ -155,6 +181,9 @@ Criterio de aceptación: Reglas aprobadas.
 -   [ ] LEV-03.02 --- Acordar fórmula de disponible.
 -   [ ] LEV-03.03 --- Definir reserva, liberación y faltantes.
 -   [ ] LEV-03.04 --- Definir momento de salida física y contable.
+-   [ ] LEV-03.05 --- Validar bodegas de reservados por origen, traslado real en Contífico, liberación, vencimiento y reservas sin abono.
+-   [ ] LEV-03.06 --- Validar afectación de inventario por factura, guías y despacho para evitar doble descuento.
+
 
 **LEV-04 · Operación de bodega**
 
@@ -165,6 +194,8 @@ Criterio de aceptación: Flujos y permisos aprobados.
 -   [ ] LEV-04.02 --- Definir manejo de faltantes y doble validación si aplica.
 -   [ ] LEV-04.03 --- Acordar permisos de ajustes, transferencias y conteos.
 -   [ ] LEV-04.04 --- Decidir conteo ciego.
+-   [ ] LEV-04.05 --- Validar consolidación entre sucursales, guía de remisión de salida, guía de ingreso y guía final de despacho.
+
 
 **LEV-05 · Operación logística**
 
@@ -175,6 +206,8 @@ Criterio de aceptación: Flujo logístico aprobado.
 -   [ ] LEV-05.02 --- Acordar ventanas y evidencias obligatorias.
 -   [ ] LEV-05.03 --- Definir tipos de incidencia y reprogramación.
 -   [ ] LEV-05.04 --- Validar cierre de pedido.
+-   [ ] LEV-05.05 --- Validar fotografía del producto, firma del receptor en tablet, entregas parciales y bot de cierre Kommo.
+
 
 **LEV-06 · Límites y excepciones**
 
@@ -184,6 +217,8 @@ Criterio de aceptación: Registro de decisiones aprobado; extras sujetos a cambi
 -   [ ] LEV-06.01 --- Validar alcance futuro QR.
 -   [ ] LEV-06.02 --- Definir cancelaciones y entregas parciales si aplican.
 -   [ ] LEV-06.03 --- Registrar decisiones no incluidas en alcance.
+-   [ ] LEV-06.04 --- Validar con Gerencia autorización de entrega sin pago total, crédito, abonos, facturación y excepciones; no codificar porcentajes mínimos.
+
 
 ### ARQ --- Arquitectura e infraestructura
 
@@ -253,6 +288,10 @@ Criterio de aceptación: Prototipos revisados.
 -   [ ] UX-02.04 --- Diseñar formulario de creación manual, widget Kommo y estados de confirmación/error.
 -   [ ] UX-02.05 --- Entregar diseños versionados a Misael y revisar implementación visual.
 -   [ ] UX-02.03 --- Validar navegación y expediente.
+-   [ ] UX-02.06 --- Revisar diseños conceptuales existentes de listado, asistente de cuatro pasos y expediente; contrastar con pantallas reales.
+-   [ ] UX-02.07 --- Diseñar bandeja de Gerencia, pagos múltiples, autorización por cantidades, crédito y observaciones.
+-   [ ] UX-02.08 --- Diseñar facturación parcial/completa y documentos vinculados, estados y saldos por línea.
+
 
 **UX-03 · Prototipos Bodega**
 
@@ -264,6 +303,8 @@ Criterio de aceptación: Prototipos revisados.
 -   [ ] UX-03.03 --- Diseñar B-09 a B-11.
 -   [ ] UX-03.04 --- Validar picking móvil.
 -   [ ] UX-03.05 --- Entregar diseños versionados a Ismael y revisar implementación visual.
+-   [ ] UX-03.06 --- Diseñar reserva por sucursal, consolidación, guías de salida/ingreso y despacho parcial autorizado.
+
 
 **UX-04 · Prototipos Logística**
 
@@ -273,6 +314,8 @@ Criterio de aceptación: Prototipos revisados.
 -   [ ] UX-04.01 --- Diseñar L-01 a L-04.
 -   [ ] UX-04.02 --- Diseñar L-05 a L-08.
 -   [ ] UX-04.03 --- Validar evidencia e incidencia móvil.
+-   [ ] UX-04.04 --- Diseñar captura de foto y firma táctil, confirmación parcial/final y estado de notificación Kommo.
+
 
 **UX-05 · Prototipos configuración**
 
@@ -325,6 +368,8 @@ Criterio de aceptación: Mínimo privilegio verificado.
 -   [ ] CORE-04.02 --- Implementar invitación y desactivación.
 -   [ ] CORE-04.03 --- Aplicar permisos backend y frontend.
 -   [ ] CORE-04.04 --- Probar accesos denegados.
+-   [ ] CORE-04.05 --- Configurar permisos de asesor, Gerencia, Bodega y Logística; impedir autorizaciones y emisiones no permitidas en backend.
+
 
 **CORE-05 · C-03 Bodegas y ubicaciones**
 
@@ -361,6 +406,8 @@ Criterio de aceptación: Servicios reutilizables y probados.
 -   [ ] CORE-08.01 --- Implementar historial de eventos con usuario y fecha.
 -   [ ] CORE-08.02 --- Implementar archivos con permisos.
 -   [ ] CORE-08.03 --- Crear componentes de búsqueda, paginación y filtros.
+-   [ ] CORE-08.04 --- Modelar pagos, autorizaciones, asignaciones por SKU/bodega, facturas y entregas múltiples con auditoría y control concurrente.
+
 
 **CORE-09 · G-03 Notificaciones**
 
@@ -389,21 +436,27 @@ Criterio de aceptación: Indicadores coherentes con datos.
 Dependencias: CORE-02, INT-01.\
 Criterio de aceptación: Listado consistente sin duplicar pipeline.
 
--   [ ] PED-01.01 --- Crear consultas y filtros de pedidos.
--   [ ] PED-01.02 --- Mostrar cliente, responsable, fecha y estados.
--   [ ] PED-01.03 --- Implementar búsqueda y paginación.
--   [ ] PED-01.04 --- Probar navegación y permisos.
+-   [ ] PED-01.01 --- Crear consultas y filtros de pedidos. **[En curso]**
+-   [ ] PED-01.02 --- Mostrar cliente, responsable, fecha y estados. **[En curso]**
+-   [ ] PED-01.03 --- Implementar búsqueda y paginación. **[En curso]**
+-   [ ] PED-01.04 --- Probar navegación y permisos. **[En curso]**
+-   [ ] PED-01.05 --- Incorporar KPIs y filtros por asesor, sede, estado operativo, pago y entregas parciales; conciliar contadores.
+-   [ ] PED-01.06 --- Añadir acción Nuevo pedido y acceso al expediente con permisos por rol. **[En curso]**
+
 
 **PED-02 · P-02 Expediente**
 
 Dependencias: CORE-08, INT-01.\
 Criterio de aceptación: Expediente único con trazabilidad.
 
--   [ ] PED-02.01 --- Modelar pedido y líneas SKU.
--   [ ] PED-02.02 --- Mostrar cliente y referencia Kommo.
--   [ ] PED-02.03 --- Implementar tabs reserva, picking, logística, documentos e historial.
+-   [ ] PED-02.01 --- Modelar pedido y líneas SKU. **[En curso]**
+-   [x] PED-02.02 --- Mostrar cliente y referencia Kommo.
+-   [ ] PED-02.03 --- Implementar tabs reserva, picking, logística, documentos e historial. **[En curso]**
 -   [ ] PED-02.04 --- Registrar observaciones y archivos.
 -   [ ] PED-02.05 --- Validar transiciones y permisos.
+-   [ ] PED-02.06 --- Mostrar resumen comercial, estados borrador/reservado, timeline, comprobantes, autorizaciones, facturas, guías y entregas. **[En curso]**
+-   [ ] PED-02.07 --- Mostrar cantidades solicitadas, reservadas, autorizadas, preparadas, despachadas, entregadas y facturadas por SKU.
+
 
 **PED-03 · P-03 Reserva**
 
@@ -415,17 +468,27 @@ Criterio de aceptación: No se reserva más stock del disponible.
 -   [ ] PED-03.03 --- Implementar cambio de bodega y faltantes.
 -   [ ] PED-03.04 --- Construir modal/drawer.
 -   [ ] PED-03.05 --- Probar concurrencia y doble reserva.
+-   [ ] PED-03.06 --- Trasladar unidades a bodega de reservados en Contífico conservando origen y referencia por línea.
+-   [ ] PED-03.07 --- Permitir reserva sin abono o con abono y liberación parcial; impedir venta duplicada y conciliar fallos parciales.
+
 
 **PED-04 · Creación manual**
 
 Dependencias: PED-02, CORE-08.\
 Criterio de aceptación: Pedido válido creado desde ERP sin duplicación.
 
--   [ ] PED-04.01 --- Diseñar formulario y selección de cliente
--   [ ] PED-04.02 --- Seleccionar variantes SKU y cantidades
--   [ ] PED-04.03 --- Implementar servicio único de creación y validaciones
--   [ ] PED-04.04 --- Registrar origen manual y auditoría
+-   [x] PED-04.01 --- Diseñar formulario y selección de cliente
+-   [x] PED-04.02 --- Seleccionar variantes SKU y cantidades
+-   [ ] PED-04.03 --- Implementar servicio único de creación y validaciones **[En curso]**
+-   [ ] PED-04.04 --- Registrar origen manual y auditoría **[En curso]**
 -   [ ] PED-04.05 --- Probar errores y permisos
+-   [ ] PED-04.06 --- Seleccionar lead existente o crear cliente/lead según permisos; precargar desde widget. **[En curso]**
+-   [ ] PED-04.07 --- Implementar asistente Lead → Contactos → Productos → Entrega → Confirmar; conservar datos al retroceder. **[En curso]**
+-   [ ] PED-04.08 --- Mostrar stock por sucursal, precios, descuentos, impuestos y total; validar nuevamente al confirmar. **[En curso]**
+-   [ ] PED-04.09 --- Registrar modalidad domicilio/retiro/por coordinar, dirección, receptor, teléfono, fecha y horario preferidos.
+-   [ ] PED-04.10 --- Guardar como borrador sin afectar stock o reservar mediante Contífico; retornar al listado. **[En curso]**
+-   [ ] PED-04.11 --- Actualizar total del lead en Kommo según regla validada y registrar resultado.
+
 
 **PED-05 · Widget Kommo**
 
@@ -445,9 +508,13 @@ Dependencias: PED-02, PED-03.\
 Criterio de aceptación: Transiciones y cancelaciones coherentes con reservas.
 
 -   [ ] PED-06.01 --- Definir transiciones y permisos con ALTOSA
--   [ ] PED-06.02 --- Implementar modificación y cancelación según reglas aprobadas
+-   [ ] PED-06.02 --- Implementar modificación y cancelación según reglas aprobadas; habilitar acción de reserva desde borrador y validar permisos
 -   [ ] PED-06.03 --- Liberar o modificar reservas de forma trazable
 -   [ ] PED-06.04 --- Probar cambios concurrentes
+-   [ ] PED-06.05 --- Implementar borrador, reservado, procesando pago, preparación, listo para despacho, en ruta y entregado; contemplar incidencia/cancelación y entregas parciales.
+-   [ ] PED-06.06 --- Bloquear preparación y despacho de cantidades no autorizadas por Gerencia; no exigir pago total cuando exista crédito aprobado.
+-   [ ] PED-06.07 --- Conservar reservas pendientes y estado parcial hasta completar todas las cantidades o cancelar saldo autorizado.
+
 
 **PED-07 · Integración transaccional de pedidos**
 
@@ -458,16 +525,91 @@ Criterio de aceptación: Operaciones confirmadas por Contífico o visibles como 
 -   [ ] PED-07.02 --- Consumir servicio compartido Contífico
 -   [ ] PED-07.03 --- Registrar referencia externa y resultado
 -   [ ] PED-07.04 --- Probar rechazo, timeout y recuperación sin duplicados
+-   [ ] PED-07.05 --- Conciliar referencias de reserva, guías, facturas y movimientos; no duplicar descuentos de inventario.
+
 
 **PED-08 · Pruebas de Pedidos**
 
-Dependencias: PED-01 a PED-07.\
+Dependencias: PED-01 a PED-07 y PED-09 a PED-13.\
 Criterio de aceptación: Casos de ambos orígenes y reservas aprobados internamente.
 
 -   [ ] PED-08.01 --- Probar creación manual y widget
 -   [ ] PED-08.02 --- Probar disponibilidad, liberación y cancelación
 -   [ ] PED-08.03 --- Probar permisos y duplicados
 -   [ ] PED-08.04 --- Registrar evidencias y corregir defectos
+-   [ ] PED-08.05 --- Probar borrador sin movimiento, reserva sin abono, pagos múltiples, rechazo y crédito autorizado.
+-   [ ] PED-08.06 --- Probar 30 sillas reservadas con entregas de 10 en fechas distintas, facturación independiente y saldo pendiente.
+-   [ ] PED-08.07 --- Probar autorización parcial, intentos de exceso, revocación y concurrencia; verificar trazabilidad y permisos.
+
+
+**PED-09 · P-09 Facturación electrónica**
+
+Dependencias: PED-02, INT-05, PED-11.\
+Criterio de aceptación: Factura emitida desde ERP, recuperada y vinculada sin duplicación; estado y cantidades conciliados.
+
+-   [ ] PED-09.01 --- Diseñar interfaz de emisión e historial (Jhonston).
+-   [ ] PED-09.02 --- Consultar y validar datos fiscales del cliente.
+-   [ ] PED-09.03 --- Seleccionar productos y cantidades pendientes de facturar.
+-   [ ] PED-09.04 --- Calcular precios, descuentos, impuestos y totales según Contífico.
+-   [ ] PED-09.05 --- Registrar condiciones de contado/crédito y vencimiento.
+-   [ ] PED-09.06 --- Implementar emisión mediante API Contífico.
+-   [ ] PED-09.07 --- Recuperar identificador, número y estado tributario.
+-   [ ] PED-09.08 --- Recuperar y almacenar PDF/XML cuando estén disponibles.
+-   [ ] PED-09.09 --- Vincular múltiples facturas y controlar cantidades acumuladas.
+-   [ ] PED-09.10 --- Consultar y vincular factura existente si ALTOSA lo aprueba.
+-   [ ] PED-09.11 --- Implementar consulta, descarga e impresión.
+-   [ ] PED-09.12 --- Gestionar errores, respuestas inciertas y reintentos sin duplicar.
+-   [ ] PED-09.13 --- Validar permisos de emisión y auditoría.
+-   [ ] PED-09.14 --- Conciliar afectación de inventario con Ismael.
+-   [ ] PED-09.15 --- Probar facturación parcial, completa y a crédito.
+-   [ ] PED-09.16 --- Validar con ALTOSA y registrar evidencia (Jhonston).
+
+**PED-10 · P-05 Pagos y comprobantes**
+
+Dependencias: PED-02, CORE-08.\
+Criterio de aceptación: Abonos y pagos múltiples trazables; saldo y aprobación independientes de reserva.
+
+-   [ ] PED-10.01 --- Registrar comprobantes, monto, fecha, medio y referencia.
+-   [ ] PED-10.02 --- Permitir múltiples abonos y reserva sin pago.
+-   [ ] PED-10.03 --- Mostrar montos recibidos, aprobados, rechazados y saldo.
+-   [ ] PED-10.04 --- Enviar a procesando pago y notificar a Gerencia.
+-   [ ] PED-10.05 --- Permitir corrección y rechazo conservando historial.
+-   [ ] PED-10.06 --- Probar duplicados, permisos y archivos protegidos.
+
+**PED-11 · P-06 Autorización de Gerencia**
+
+Dependencias: PED-10, CORE-04.\
+Criterio de aceptación: Toda entrega requiere autorización explícita por cantidades y condiciones.
+
+-   [ ] PED-11.01 --- Registrar validación del dinero recibido o ausencia de pago.
+-   [ ] PED-11.02 --- Seleccionar ninguna entrega, parcial o completa y cantidades por SKU.
+-   [ ] PED-11.03 --- Registrar contado, crédito, tipo, plazo, vencimiento y observaciones.
+-   [ ] PED-11.04 --- Seleccionar instrucción de facturación y cantidades.
+-   [ ] PED-11.05 --- Registrar decisión, usuario, fecha y evidencia; permitir rechazo/corrección.
+-   [ ] PED-11.06 --- Impedir preparación/despacho fuera de autorización; no imponer porcentaje mínimo.
+-   [ ] PED-11.07 --- Probar crédito sin pago total, múltiples autorizaciones y cambios concurrentes.
+
+**PED-12 · P-07 Bandeja de aprobaciones**
+
+Dependencias: PED-10, PED-11.\
+Criterio de aceptación: Gerencia visualiza y procesa solicitudes con historial y permisos.
+
+-   [ ] PED-12.01 --- Listar solicitudes pendientes y filtros por asesor, cliente y fecha.
+-   [ ] PED-12.02 --- Mostrar comprobantes, saldo, reserva y condiciones solicitadas.
+-   [ ] PED-12.03 --- Abrir autorización y notificar resultado al asesor.
+-   [ ] PED-12.04 --- Probar permisos, actualización y trazabilidad.
+
+**PED-13 · P-08 Control de entregas parciales**
+
+Dependencias: PED-03, PED-11, PED-02.\
+Criterio de aceptación: Cantidades por SKU conciliadas; no se pierde saldo reservado ni se cierra anticipadamente.
+
+-   [ ] PED-13.01 --- Modelar múltiples autorizaciones y lotes de entrega por pedido.
+-   [ ] PED-13.02 --- Controlar cantidades autorizadas, preparadas, despachadas, entregadas y pendientes.
+-   [ ] PED-13.03 --- Conservar reserva restante por origen y fecha prevista.
+-   [ ] PED-13.04 --- Exponer contrato compartido para Bodega y futura Logística.
+-   [ ] PED-13.05 --- Validar límites acumulados, cancelaciones y liberación de saldo.
+-   [ ] PED-13.06 --- Probar escenario de 30 sillas con abono opcional y crédito a un mes.
 
 ### BOD --- Bodega
 
@@ -500,6 +642,8 @@ Criterio de aceptación: Cola refleja pedidos habilitados.
 -   [ ] BOD-03.02 --- Ordenar por urgencia y fecha.
 -   [ ] BOD-03.03 --- Asignar responsable y mostrar progreso.
 -   [ ] BOD-03.04 --- Implementar iniciar y continuar.
+-   [ ] BOD-03.05 --- Generar picking solo por cantidades autorizadas y asignadas; conservar saldo reservado.
+
 
 **BOD-04 · B-04 Detalle picking**
 
@@ -511,6 +655,8 @@ Criterio de aceptación: Picking finaliza según reglas aprobadas.
 -   [ ] BOD-04.03 --- Implementar pausa y finalización.
 -   [ ] BOD-04.04 --- Validar faltantes justificados.
 -   [ ] BOD-04.05 --- Probar móvil y actualización del pedido.
+-   [ ] BOD-04.06 --- Controlar preparación parcial y consolidación entre sucursales; no marcar listo sin cantidades y documentos requeridos.
+
 
 **BOD-05 · B-05 Movimientos**
 
@@ -540,6 +686,8 @@ Criterio de aceptación: Destino no aumenta antes de recepción.
 -   [ ] BOD-07.02 --- Implementar envío y recepción separados.
 -   [ ] BOD-07.03 --- Controlar stock en tránsito.
 -   [ ] BOD-07.04 --- Probar duplicidad de recepción.
+-   [ ] BOD-07.05 --- Separar salida, tránsito y recepción física; vincular guías y referencias Contífico.
+
 
 **BOD-08 · B-08 Nueva transferencia**
 
@@ -550,6 +698,8 @@ Criterio de aceptación: Transferencia válida y trazable.
 -   [ ] BOD-08.02 --- Validar disponibilidad y ubicaciones.
 -   [ ] BOD-08.03 --- Implementar borrador y confirmación.
 -   [ ] BOD-08.04 --- Probar concurrencia.
+-   [ ] BOD-08.05 --- Registrar guía de remisión al salir y guía de ingreso al recibir; soportar diferencias y conciliación.
+
 
 **BOD-09 · B-09 Conteos físicos**
 
@@ -592,6 +742,8 @@ Criterio de aceptación: Movimientos conciliados y trazables.
 -   [ ] BOD-12.03 --- Definir momento de afectación de stock con ALTOSA
 -   [ ] BOD-12.04 --- Registrar referencias y estados de sincronización
 -   [ ] BOD-12.05 --- Conciliar discrepancias y probar recuperación
+-   [ ] BOD-12.06 --- Validar movimientos desde/hacia reservados, transferencias, facturación y guía final sin doble descuento.
+
 
 **BOD-13 · Pruebas de Bodega**
 
@@ -603,6 +755,8 @@ Criterio de aceptación: Casos de inventario y preparación aprobados internamen
 -   [ ] BOD-13.03 --- Probar movimientos, transferencias y conteos
 -   [ ] BOD-13.04 --- Probar concurrencia y conciliación
 -   [ ] BOD-13.05 --- Registrar evidencias y corregir defectos
+-   [ ] BOD-13.06 --- Probar consolidación GYE/UIO, recepción parcial, faltantes, guías y conciliación de existencias.
+
 
 ### LOG --- Logística
 
@@ -615,6 +769,8 @@ Criterio de aceptación: Listado logístico consistente.
 -   [ ] LOG-01.02 --- Mostrar pedido, cliente y dirección.
 -   [ ] LOG-01.03 --- Implementar filtros y acciones.
 -   [ ] LOG-01.04 --- Validar pedidos elegibles.
+-   [ ] LOG-01.05 --- Mostrar entregas parciales por pedido y cantidades pendientes; excluir cantidades sin autorización.
+
 
 **LOG-02 · L-02 Programar despacho**
 
@@ -626,6 +782,8 @@ Criterio de aceptación: Programación vinculada al pedido.
 -   [ ] LOG-02.03 --- Implementar borrador.
 -   [ ] LOG-02.04 --- Advertir picking incompleto.
 -   [ ] LOG-02.05 --- Validar reglas aprobadas.
+-   [ ] LOG-02.06 --- Programar solo cantidades autorizadas y listas; permitir múltiples fechas y despachos por pedido.
+
 
 **LOG-03 · L-03 Detalle despacho**
 
@@ -636,6 +794,8 @@ Criterio de aceptación: Estados sincronizados con expediente.
 -   [ ] LOG-03.02 --- Implementar despachado y en ruta.
 -   [ ] LOG-03.03 --- Vincular evidencia, incidencia y reprogramación.
 -   [ ] LOG-03.04 --- Probar transiciones y móvil.
+-   [ ] LOG-03.05 --- Vincular guía final de despacho y registrar salida física según contrato Contífico sin doble descuento.
+
 
 **LOG-04 · L-04 Agenda**
 
@@ -649,7 +809,7 @@ Criterio de aceptación: Agenda refleja entregas reales.
 
 **LOG-05 · L-05 Confirmar entrega**
 
-Dependencias: LOG-03, LEV-05.\
+Dependencias: LOG-03, LEV-05, PED-13, INT-01.\
 Criterio de aceptación: Entrega cerrada con evidencia e historial.
 
 -   [ ] LOG-05.01 --- Registrar receptor y fecha/hora.
@@ -657,6 +817,11 @@ Criterio de aceptación: Entrega cerrada con evidencia e historial.
 -   [ ] LOG-05.03 --- Validar evidencia obligatoria.
 -   [ ] LOG-05.04 --- Cerrar entrega y actualizar pedido.
 -   [ ] LOG-05.05 --- Probar móvil y doble confirmación.
+-   [ ] LOG-05.06 --- Capturar fotografía del producto entregado y firma táctil del receptor en tablet; guardar evidencia protegida.
+-   [ ] LOG-05.07 --- Confirmar cantidades efectivamente entregadas, conservar saldo y registrar fecha, receptor y operador.
+-   [ ] LOG-05.08 --- Al confirmar entrega final, invocar bot Kommo de agradecimiento WhatsApp y traslado a Ganados; evitar doble ejecución.
+-   [ ] LOG-05.09 --- Registrar resultado del bot y reintentar de forma segura sin revertir entrega física; validar con ALTOSA tratamiento de mensajes en entregas parciales.
+
 
 **LOG-06 · L-06 Registrar incidencia**
 
@@ -701,6 +866,9 @@ Criterio de aceptación: Una creación por solicitud válida sin duplicados; no 
 -   [ ] INT-01.03 --- Implementar comunicación segura del widget con el servicio único de creación.
 -   [ ] INT-01.04 --- Controlar idempotencia y errores.
 -   [ ] INT-01.05 --- Probar datos reales autorizados.
+-   [ ] INT-01.06 --- Actualizar monto del lead y vincular pedido; verificar permisos y duplicados.
+-   [ ] INT-01.07 --- Verificar mecanismo soportado para invocar bot Kommo, mensaje WhatsApp y cambio a Ganados (etapa 2).
+
 
 **INT-02 · Contífico**
 
@@ -731,6 +899,8 @@ Criterio de aceptación: Flujo pedido a listo para despacho verificado sin depen
 -   [ ] INT-04.01 --- Probar flujo manual y Kommo hasta picking completo
 -   [ ] INT-04.02 --- Conciliar inventario y probar timeout, concurrencia y duplicados
 -   [ ] INT-04.03 --- Documentar resultados y evidencias
+-   [ ] INT-04.04 --- Probar flujo hasta preparación/listo para despacho con pagos, crédito, facturación y transferencias parciales.
+
 
 **INT-05 · Contrato compartido y verificación API**
 
@@ -742,6 +912,9 @@ Criterio de aceptación: Contrato versionado y capacidades verificadas antes de 
 -   [ ] INT-05.03 --- Acordar contrato de disponibilidad, reserva, liberación y movimiento entre ambos técnicos.
 -   [ ] INT-05.04 --- Definir identificadores, idempotencia, concurrencia, errores y conciliación.
 -   [ ] INT-05.05 --- Validar con ALTOSA cuándo se descuenta stock y qué ocurre al cancelar o fallar una operación.
+-   [ ] INT-05.06 --- Probar API de facturas, recuperación PDF/XML, estado tributario, guías de salida/ingreso y bodegas reservadas; documentar limitaciones.
+-   [ ] INT-05.07 --- Definir reconciliación ante respuesta incierta de factura o movimiento, evitando duplicados y doble descuento.
+
 
 ### QA --- Pruebas y validación
 
@@ -766,6 +939,8 @@ Criterio de aceptación: Resultados registrados sin defectos críticos.
 -   [ ] QA-02.02 --- Probar concurrencia de stock.
 -   [ ] QA-02.03 --- Probar aislamiento multiempresa y permisos.
 -   [ ] QA-02.04 --- Probar errores y recuperación.
+-   [ ] QA-02.05 --- Probar permisos gerenciales en servidor, montos, impuestos, cantidades, idempotencia y conciliación.
+
 
 **QA-03 · Pruebas extremo a extremo**
 
@@ -777,6 +952,8 @@ Criterio de aceptación: Escenarios operativos aprobados.
 -   [ ] QA-03.03 --- Probar incidencias y reprogramación.
 -   [ ] QA-03.04 --- Verificar historial y conciliación.
 -   [ ] QA-03.05 --- Probar móvil.
+-   [ ] QA-03.06 --- Probar foto, firma, entrega parcial/final, bot WhatsApp y Ganados sin duplicación (etapa 2).
+
 
 **QA-04 · Validación ALTOSA**
 
@@ -811,6 +988,8 @@ Criterio de aceptación: Sin defectos bloqueantes, evidencia revisada por Jhonst
 -   [ ] QA-06.06 --- Verificar permisos, aislamiento, auditoría y responsive.
 -   [ ] QA-06.07 --- Registrar defectos, corregir y ejecutar regresión.
 -   [ ] QA-06.08 --- Emitir informe de pruebas y aprobar internamente la versión de entrega.
+-   [ ] QA-06.09 --- Exigir evidencia de reserva Contífico, autorización gerencial, factura y guías; probar escenarios parciales antes de entrega etapa 1.
+
 
 ### IMP --- Implementación y entrega
 
@@ -905,7 +1084,7 @@ Criterio de aceptación: Presentación objetivo 15/12; aprobación formal poster
 | 15 dic | Presentación de entregables Pedidos y Bodega y solicitud de aprobación por correo |
 | Posterior | Logística, pruebas de extremo a extremo y entrega final |
 
-Fechas intermedias propuestas; no se presupone trabajo de fin de semana. El plazo es objetivo, no estimación validada. Si la capacidad o API impiden cumplirlo, escalar a Jhonston y acordar cambios con ALTOSA, sin reducir alcance unilateralmente.
+Fechas intermedias propuestas; se trabaja de lunes a sábado, excluyendo los domingos 6 y 13 de diciembre. El plazo es objetivo, no estimación validada. Si la capacidad o API impiden cumplirlo, escalar a Jhonston y acordar cambios con ALTOSA, sin reducir alcance unilateralmente.
 
 ## 6. Responsabilidades y criterios de cierre
 
@@ -922,9 +1101,9 @@ Definición de listo: alcance, criterio, dependencia, datos de prueba, responsab
 -   Confirmar capacidad API de Contífico y reglas de reserva, liberación y salida; evitar dos sistemas escribiendo stock sin reconciliación.
 -   Confirmar campos y comportamiento del widget Kommo, identificación SKU, modificaciones y duplicados.
 -   Confirmar sedes, ubicaciones, roles, picking, faltantes, conteos y evidencias.
--   Confirmar reglas de incidencias, reprogramación, cancelación y entregas parciales; estas últimas no están detalladas en los documentos y no se asumen contratadas.
+-   Confirmar reglas de incidencias, reprogramación, cancelación y entregas parciales; las entregas parciales se incorporan en v2.2 por definición operativa del usuario, sujetas a aprobación formal de ALTOSA.
 -   Confirmar tecnología existente, acceso a repositorios y credenciales, dominio y disponibilidad del embed oficial.
--   Confirmar capacidad del equipo, fechas intermedias, responsables transversales, condiciones de soporte y criterios de piloto.
+-   Validar esfuerzo restante frente a la capacidad confirmada, fechas intermedias, responsables transversales, condiciones de soporte y criterios de piloto.
 -   No publicar información privada; el tablero comercial es una selección manual de entregables.
 
 ## 8. Paquete de entregables y control diario
@@ -944,4 +1123,92 @@ Correo de aprobación: asunto «Solicitud de aprobación – UNYX ERP ALTOSA –
 
 ## 9. Próxima revisión
 
-Validar este backlog con el equipo técnico y ALTOSA según corresponda; revisar lo existente contra criterios, marcar solo lo verificable, estimar esfuerzo y asignar responsables. Después importar a Notion y publicar la landing. Este documento no crea bases, despliega software ni acredita avance real.
+Validar este backlog con el equipo técnico y ALTOSA según corresponda; revisar lo existente contra criterios, marcar solo lo verificable, estimar esfuerzo y asignar responsables. Actualizar los registros existentes en Notion sin reimportar ni duplicar; después publicar la landing. Este documento no crea bases, despliega software ni acredita avance real.
+
+
+## 10. Auditoría inicial y capacidad confirmada (actualización v2.1)
+
+- Repositorio y código compartidos entre técnicos; reutilizar servicios, componentes y modelos existentes.
+- Revisar subtarea por subtarea: completado solo con evidencia y criterio satisfecho; en revisión si requiere QA; en curso si requiere adaptación; pendiente si es nuevo; bloqueado si existe impedimento. Registrar horas estimadas como esfuerzo restante (0 para completadas).
+- Auditar clasificación de etapa 1 incluyendo actividades transversales; no asumir que las 92 subtareas visibles constituyen todo el alcance.
+- Capacidad bruta del 3 al 15 de diciembre inclusive: 11 jornadas, Jhonston 8 h/día (88 h), Misael 8 h/día (88 h), Ismael 4 h/día (44 h), total 220 h. Recalcular capacidad restante desde el inicio efectivo de la ejecución y descontar trabajo consumido, reuniones y soporte.
+- Misael pasa a reforzar Bodega cuando Pedidos esté técnicamente terminado y verificado; Ismael conserva responsabilidad de Bodega. El 9 de diciembre es únicamente un objetivo interno tentativo para liberar a Misael.
+- No fijar fechas individuales hasta auditar estados, horas restantes, dependencias y capacidad. Reservar QA, correcciones y entrega. Logística permanece sin fechas.
+- Notion ya contiene 429 registros y vistas de trabajo; verificar asignaciones, relaciones y cálculo de avance. Esta revisión documental no modifica Notion directamente.
+
+### Control de versión
+
+2.1 — Registro explícito de exclusiones, aprobación de alcance por correo, auditoría del ERP existente y capacidad del equipo. Se conservan los 81 códigos de tarea y 348 códigos de subtarea de v2.0.
+
+
+## 11. Línea base funcional ampliada v2.2
+
+### Reglas operativas
+
+- El asesor crea desde ERP o widget Kommo mediante un servicio único. Borrador no mueve inventario; reserva mueve unidades a bodega de reservados en Contífico. Se permite reservar sin abono.
+- Gerencia valida pagos/abonos y autoriza cada entrega parcial o completa, crédito y condiciones, factura y observaciones. Sin autorización no se prepara ni despacha el lote. ALTOSA define políticas de abono; el ERP no impone porcentajes mínimos.
+- Los movimientos entre sucursales se registran físicamente y en Contífico: guía de remisión de salida, guía de ingreso al recibir y guía final para logística. Verificar denominación, soporte API y efecto tributario/inventario de cada documento.
+- Facturación desde ERP vía Contífico, con identificador, número, estado, PDF/XML cuando disponibles y vínculo al pedido. Facturación, pago y entrega tienen estados independientes; respetar obligaciones tributarias. No duplicar salidas por facturación y despacho.
+- Entrega en tablet: foto del producto, firma del receptor, confirmación y evidencia. Cierre final llama al bot Kommo que agradece por WhatsApp y mueve a Ganados. Se propone cerrar Ganados solo al completar el pedido; confirmar tratamiento de entregas parciales con ALTOSA.
+- Ejemplo de aceptación: 30 sillas reservadas, sin abono o con abono; Gerencia autoriza 10 a crédito a 30 días; se preparan y entregan 10, quedan 20 reservadas. Nuevas entregas requieren nueva autorización o autorización vigente suficiente. Facturar cantidades según instrucción y normativa; no confundir saldo de unidades con saldo monetario.
+
+### Auditoría y actualización de Notion
+
+Las capturas conceptuales de v2.2 no acreditan implementación; la auditoría DEMO de v2.3 se registra en la sección 12. Mantener todos los códigos anteriores y sus estados reales en Notion. Las nuevas subtareas se incorporan como pendientes hasta verificar reutilización. Jhonston audita diseño; Misael desarrollo de Pedidos y luego apoyo a Bodega; Ismael Bodega. Asignar diseño nuevo a Jhonston aunque pertenezca a PED. Las subtareas de INT-01 relativas al bot final son etapa 2; no bloquear entrega etapa 1 por ellas.
+
+No reimportar los registros existentes (429 en la importación inicial; verificar cantidad actual). Comparar por Código, crear únicamente nuevos IDs y enlazar con su padre; actualizar dependencias y criterios sin sobrescribir estados, evidencias ni responsables ya acordados. Recalcular esfuerzo restante y avance.
+
+### Control de cambios y aprobación
+
+La ampliación se incorpora por instrucciones del usuario, no constituye aprobación formal de ALTOSA. Actualizar documento comercial de alcance y solicitar aprobación por correo. Mantener objetivo 15/12 para Pedidos y Bodega; reestimar tras auditoría y pruebas API. Logística continúa en etapa 2.
+
+**Control de versión 2.2:** 86 tareas y 442 subtareas (528 registros); 5 tareas y 94 subtareas nuevas. Ningún código anterior eliminado.
+
+
+## 12. Auditoría DEMO de Pedidos — v2.3 (03/12/2026)
+
+Evidencia: capturas reales del entorno UNYX DEMO y confirmación del usuario. Se creó PED-0002 desde lead y contacto de Kommo, variante SKU y cantidad; el listado y expediente muestran el borrador, subtotal 42,61, IVA 6,39 y total 49,00. No se incluyen datos personales de clientes.
+
+- Listado, búsqueda, filtros y paginación visibles; falta verificar permisos, consultas, KPIs y filtros avanzados.
+- Asistente de tres pasos operativo en demostración: Lead, Contactos, Productos. Mantener esos pasos y añadir Entrega y Confirmar. Stock total visible; desglose por sede, descuentos y revalidación pendientes.
+- Expediente comercial visible, actividad inicial, condiciones de entrega sin definir y menú Imprimir/Descargar PDF/Copiar número. Probar acciones y persistencia; no confundir PDF de orden con factura tributaria.
+- Confirmado: todavía no permite editar, cancelar ni reservar; widget en curso; monto del lead no se actualiza.
+- No se evidencian pagos, autorizaciones, reservas Contífico, facturación ni entregas parciales. Mantener alcance v2.2 íntegro.
+- No cerrar pruebas, permisos, auditoría persistente ni servicios backend solo por capturas. Completado en esta auditoría se limita a las tres subtareas de interfaz demostradas; revisión técnica general sigue pendiente.
+- Prioridad: completar asistente, reserva real, pagos y autorización, facturación y entregas parciales; luego integración Bodega y pruebas. Misael pasa a Bodega al finalizar Pedidos. No se asignan horas nuevas ni fechas individuales.
+
+### Estados propuestos para Notion
+
+| Código | Estado |
+|---|---|
+| INT-01 | En curso |
+| INT-01.06 | Pendiente |
+| PED-01 | En curso |
+| PED-01.01 | En curso |
+| PED-01.02 | En curso |
+| PED-01.03 | En curso |
+| PED-01.04 | En curso |
+| PED-01.06 | En curso |
+| PED-02 | En curso |
+| PED-02.01 | En curso |
+| PED-02.02 | Completado |
+| PED-02.03 | En curso |
+| PED-02.06 | En curso |
+| PED-03 | Pendiente |
+| PED-03.02 | Pendiente |
+| PED-03.06 | Pendiente |
+| PED-04 | En curso |
+| PED-04.01 | Completado |
+| PED-04.02 | Completado |
+| PED-04.03 | En curso |
+| PED-04.04 | En curso |
+| PED-04.06 | En curso |
+| PED-04.07 | En curso |
+| PED-04.08 | En curso |
+| PED-04.09 | Pendiente |
+| PED-04.10 | En curso |
+| PED-04.11 | Pendiente |
+| PED-05 | En curso |
+| PED-06.02 | Pendiente |
+
+Se conservan los 528 códigos (86 tareas y 442 subtareas). Los estados de otras actividades no se modifican. Los estados propuestos se revisan antes de aplicar; no se reemplazan avances posteriores sin autorización.

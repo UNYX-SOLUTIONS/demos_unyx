@@ -1,0 +1,6118 @@
+{
+  "create": [
+    {
+      "block": "WEB",
+      "owner": "",
+      "stage": "Transversal",
+      "due": "",
+      "acceptance": "Prototipo comercial aprobado.",
+      "dependency_note": "PRY-01.",
+      "code": "WEB-01.05",
+      "title": "Actualizar flujo visual con borrador, reserva, autorización gerencial, facturación y entregas parciales.",
+      "parent": "WEB-01",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "WEB",
+      "owner": "",
+      "stage": "Transversal",
+      "due": "",
+      "acceptance": "Prototipo comercial aprobado.",
+      "dependency_note": "PRY-01.",
+      "code": "WEB-01.06",
+      "title": "Presentar cierre logístico con fotografía, firma en tablet y notificación WhatsApp; distinguir concepto de implementación.",
+      "parent": "WEB-01",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "LEV",
+      "owner": "",
+      "stage": "Transversal",
+      "due": "",
+      "acceptance": "Contrato de datos aprobado.",
+      "dependency_note": "PRY-01.",
+      "code": "LEV-02.04",
+      "title": "Validar selección/creación de cliente y lead, permisos sobre leads de otros asesores y actualización del importe en Kommo.",
+      "parent": "LEV-02",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "LEV",
+      "owner": "",
+      "stage": "Transversal",
+      "due": "",
+      "acceptance": "Reglas aprobadas.",
+      "dependency_note": "LEV-01.",
+      "code": "LEV-03.05",
+      "title": "Validar bodegas de reservados por origen, traslado real en Contífico, liberación, vencimiento y reservas sin abono.",
+      "parent": "LEV-03",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "LEV",
+      "owner": "",
+      "stage": "Transversal",
+      "due": "",
+      "acceptance": "Reglas aprobadas.",
+      "dependency_note": "LEV-01.",
+      "code": "LEV-03.06",
+      "title": "Validar afectación de inventario por factura, guías y despacho para evitar doble descuento.",
+      "parent": "LEV-03",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "LEV",
+      "owner": "",
+      "stage": "Transversal",
+      "due": "",
+      "acceptance": "Flujos y permisos aprobados.",
+      "dependency_note": "LEV-01.",
+      "code": "LEV-04.05",
+      "title": "Validar consolidación entre sucursales, guía de remisión de salida, guía de ingreso y guía final de despacho.",
+      "parent": "LEV-04",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "LEV",
+      "owner": "",
+      "stage": "2",
+      "due": "",
+      "acceptance": "Flujo logístico aprobado.",
+      "dependency_note": "PRY-01.",
+      "code": "LEV-05.05",
+      "title": "Validar fotografía del producto, firma del receptor en tablet, entregas parciales y bot de cierre Kommo.",
+      "parent": "LEV-05",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "LEV",
+      "owner": "",
+      "stage": "Transversal",
+      "due": "",
+      "acceptance": "Registro de decisiones aprobado; extras sujetos a cambio.",
+      "dependency_note": "LEV-02, LEV-03, LEV-04, LEV-05.",
+      "code": "LEV-06.04",
+      "title": "Validar con Gerencia autorización de entrega sin pago total, crédito, abonos, facturación y excepciones; no codificar porcentajes mínimos.",
+      "parent": "LEV-06",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "UX",
+      "owner": "Jhonston Benjumea",
+      "stage": "Transversal",
+      "due": "",
+      "acceptance": "Prototipos revisados.",
+      "dependency_note": "UX-01.",
+      "code": "UX-02.06",
+      "title": "Revisar diseños conceptuales existentes de listado, asistente de cuatro pasos y expediente; contrastar con pantallas reales.",
+      "parent": "UX-02",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "UX",
+      "owner": "Jhonston Benjumea",
+      "stage": "Transversal",
+      "due": "",
+      "acceptance": "Prototipos revisados.",
+      "dependency_note": "UX-01.",
+      "code": "UX-02.07",
+      "title": "Diseñar bandeja de Gerencia, pagos múltiples, autorización por cantidades, crédito y observaciones.",
+      "parent": "UX-02",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "UX",
+      "owner": "Jhonston Benjumea",
+      "stage": "Transversal",
+      "due": "",
+      "acceptance": "Prototipos revisados.",
+      "dependency_note": "UX-01.",
+      "code": "UX-02.08",
+      "title": "Diseñar facturación parcial/completa y documentos vinculados, estados y saldos por línea.",
+      "parent": "UX-02",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "UX",
+      "owner": "Jhonston Benjumea",
+      "stage": "Transversal",
+      "due": "",
+      "acceptance": "Prototipos revisados.",
+      "dependency_note": "UX-01, LEV-04.",
+      "code": "UX-03.06",
+      "title": "Diseñar reserva por sucursal, consolidación, guías de salida/ingreso y despacho parcial autorizado.",
+      "parent": "UX-03",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "UX",
+      "owner": "Jhonston Benjumea",
+      "stage": "2",
+      "due": "",
+      "acceptance": "Prototipos revisados.",
+      "dependency_note": "UX-01, LEV-05.",
+      "code": "UX-04.04",
+      "title": "Diseñar captura de foto y firma táctil, confirmación parcial/final y estado de notificación Kommo.",
+      "parent": "UX-04",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "CORE",
+      "owner": "",
+      "stage": "Transversal",
+      "due": "",
+      "acceptance": "Mínimo privilegio verificado.",
+      "dependency_note": "CORE-01, LEV-04.",
+      "code": "CORE-04.05",
+      "title": "Configurar permisos de asesor, Gerencia, Bodega y Logística; impedir autorizaciones y emisiones no permitidas en backend.",
+      "parent": "CORE-04",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "CORE",
+      "owner": "",
+      "stage": "Transversal",
+      "due": "",
+      "acceptance": "Servicios reutilizables y probados.",
+      "dependency_note": "ARQ-04.",
+      "code": "CORE-08.04",
+      "title": "Modelar pagos, autorizaciones, asignaciones por SKU/bodega, facturas y entregas múltiples con auditoría y control concurrente.",
+      "parent": "CORE-08",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Listado consistente sin duplicar pipeline.",
+      "dependency_note": "CORE-02, INT-01.",
+      "code": "PED-01.05",
+      "title": "Incorporar KPIs y filtros por asesor, sede, estado operativo, pago y entregas parciales; conciliar contadores.",
+      "parent": "PED-01",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Listado consistente sin duplicar pipeline.",
+      "dependency_note": "CORE-02, INT-01.",
+      "code": "PED-01.06",
+      "title": "Añadir acción Nuevo pedido y acceso al expediente con permisos por rol.",
+      "parent": "PED-01",
+      "dependencies": [],
+      "audit_status": "En curso"
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Expediente único con trazabilidad.",
+      "dependency_note": "CORE-08, INT-01.",
+      "code": "PED-02.06",
+      "title": "Mostrar resumen comercial, estados borrador/reservado, timeline, comprobantes, autorizaciones, facturas, guías y entregas.",
+      "parent": "PED-02",
+      "dependencies": [],
+      "audit_status": "En curso"
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Expediente único con trazabilidad.",
+      "dependency_note": "CORE-08, INT-01.",
+      "code": "PED-02.07",
+      "title": "Mostrar cantidades solicitadas, reservadas, autorizadas, preparadas, despachadas, entregadas y facturadas por SKU.",
+      "parent": "PED-02",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "No se reserva más stock del disponible.",
+      "dependency_note": "PED-02, BOD-01, LEV-03, INT-05.",
+      "code": "PED-03.06",
+      "title": "Trasladar unidades a bodega de reservados en Contífico conservando origen y referencia por línea.",
+      "parent": "PED-03",
+      "dependencies": [],
+      "audit_status": "Pendiente"
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "No se reserva más stock del disponible.",
+      "dependency_note": "PED-02, BOD-01, LEV-03, INT-05.",
+      "code": "PED-03.07",
+      "title": "Permitir reserva sin abono o con abono y liberación parcial; impedir venta duplicada y conciliar fallos parciales.",
+      "parent": "PED-03",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Pedido válido creado desde ERP sin duplicación.",
+      "dependency_note": "PED-02, CORE-08.",
+      "code": "PED-04.06",
+      "title": "Seleccionar lead existente o crear cliente/lead según permisos; precargar desde widget.",
+      "parent": "PED-04",
+      "dependencies": [],
+      "audit_status": "En curso"
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Pedido válido creado desde ERP sin duplicación.",
+      "dependency_note": "PED-02, CORE-08.",
+      "code": "PED-04.07",
+      "title": "Implementar asistente Lead → Contactos → Productos → Entrega → Confirmar; conservar datos al retroceder.",
+      "parent": "PED-04",
+      "dependencies": [],
+      "audit_status": "En curso"
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Pedido válido creado desde ERP sin duplicación.",
+      "dependency_note": "PED-02, CORE-08.",
+      "code": "PED-04.08",
+      "title": "Mostrar stock por sucursal, precios, descuentos, impuestos y total; validar nuevamente al confirmar.",
+      "parent": "PED-04",
+      "dependencies": [],
+      "audit_status": "En curso"
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Pedido válido creado desde ERP sin duplicación.",
+      "dependency_note": "PED-02, CORE-08.",
+      "code": "PED-04.09",
+      "title": "Registrar modalidad domicilio/retiro/por coordinar, dirección, receptor, teléfono, fecha y horario preferidos.",
+      "parent": "PED-04",
+      "dependencies": [],
+      "audit_status": "Pendiente"
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Pedido válido creado desde ERP sin duplicación.",
+      "dependency_note": "PED-02, CORE-08.",
+      "code": "PED-04.10",
+      "title": "Guardar como borrador sin afectar stock o reservar mediante Contífico; retornar al listado.",
+      "parent": "PED-04",
+      "dependencies": [],
+      "audit_status": "En curso"
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Pedido válido creado desde ERP sin duplicación.",
+      "dependency_note": "PED-02, CORE-08.",
+      "code": "PED-04.11",
+      "title": "Actualizar total del lead en Kommo según regla validada y registrar resultado.",
+      "parent": "PED-04",
+      "dependencies": [],
+      "audit_status": "Pendiente"
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Transiciones y cancelaciones coherentes con reservas.",
+      "dependency_note": "PED-02, PED-03.",
+      "code": "PED-06.05",
+      "title": "Implementar borrador, reservado, procesando pago, preparación, listo para despacho, en ruta y entregado; contemplar incidencia/cancelación y entregas parciales.",
+      "parent": "PED-06",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Transiciones y cancelaciones coherentes con reservas.",
+      "dependency_note": "PED-02, PED-03.",
+      "code": "PED-06.06",
+      "title": "Bloquear preparación y despacho de cantidades no autorizadas por Gerencia; no exigir pago total cuando exista crédito aprobado.",
+      "parent": "PED-06",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Transiciones y cancelaciones coherentes con reservas.",
+      "dependency_note": "PED-02, PED-03.",
+      "code": "PED-06.07",
+      "title": "Conservar reservas pendientes y estado parcial hasta completar todas las cantidades o cancelar saldo autorizado.",
+      "parent": "PED-06",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Operaciones confirmadas por Contífico o visibles como pendientes/error.",
+      "dependency_note": "INT-02, PED-04, INT-05.",
+      "code": "PED-07.05",
+      "title": "Conciliar referencias de reserva, guías, facturas y movimientos; no duplicar descuentos de inventario.",
+      "parent": "PED-07",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Casos de ambos orígenes y reservas aprobados internamente.",
+      "dependency_note": "PED-01 a PED-07 y PED-09 a PED-13.",
+      "code": "PED-08.05",
+      "title": "Probar borrador sin movimiento, reserva sin abono, pagos múltiples, rechazo y crédito autorizado.",
+      "parent": "PED-08",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Casos de ambos orígenes y reservas aprobados internamente.",
+      "dependency_note": "PED-01 a PED-07 y PED-09 a PED-13.",
+      "code": "PED-08.06",
+      "title": "Probar 30 sillas reservadas con entregas de 10 en fechas distintas, facturación independiente y saldo pendiente.",
+      "parent": "PED-08",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Casos de ambos orígenes y reservas aprobados internamente.",
+      "dependency_note": "PED-01 a PED-07 y PED-09 a PED-13.",
+      "code": "PED-08.07",
+      "title": "Probar autorización parcial, intentos de exceso, revocación y concurrencia; verificar trazabilidad y permisos.",
+      "parent": "PED-08",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "code": "PED-09",
+      "title": "P-09 Facturación electrónica",
+      "parent": "",
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Factura emitida desde ERP, recuperada y vinculada sin duplicación; estado y cantidades conciliados.",
+      "dependency_note": "PED-02, INT-05, PED-11.",
+      "dependencies": [
+        "INT-05",
+        "PED-02",
+        "PED-11"
+      ],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Jhonston Benjumea",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Factura emitida desde ERP, recuperada y vinculada sin duplicación; estado y cantidades conciliados.",
+      "dependency_note": "PED-02, INT-05, PED-11.",
+      "code": "PED-09.01",
+      "title": "Diseñar interfaz de emisión e historial (Jhonston).",
+      "parent": "PED-09",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Factura emitida desde ERP, recuperada y vinculada sin duplicación; estado y cantidades conciliados.",
+      "dependency_note": "PED-02, INT-05, PED-11.",
+      "code": "PED-09.02",
+      "title": "Consultar y validar datos fiscales del cliente.",
+      "parent": "PED-09",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Factura emitida desde ERP, recuperada y vinculada sin duplicación; estado y cantidades conciliados.",
+      "dependency_note": "PED-02, INT-05, PED-11.",
+      "code": "PED-09.03",
+      "title": "Seleccionar productos y cantidades pendientes de facturar.",
+      "parent": "PED-09",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Factura emitida desde ERP, recuperada y vinculada sin duplicación; estado y cantidades conciliados.",
+      "dependency_note": "PED-02, INT-05, PED-11.",
+      "code": "PED-09.04",
+      "title": "Calcular precios, descuentos, impuestos y totales según Contífico.",
+      "parent": "PED-09",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Factura emitida desde ERP, recuperada y vinculada sin duplicación; estado y cantidades conciliados.",
+      "dependency_note": "PED-02, INT-05, PED-11.",
+      "code": "PED-09.05",
+      "title": "Registrar condiciones de contado/crédito y vencimiento.",
+      "parent": "PED-09",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Factura emitida desde ERP, recuperada y vinculada sin duplicación; estado y cantidades conciliados.",
+      "dependency_note": "PED-02, INT-05, PED-11.",
+      "code": "PED-09.06",
+      "title": "Implementar emisión mediante API Contífico.",
+      "parent": "PED-09",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Factura emitida desde ERP, recuperada y vinculada sin duplicación; estado y cantidades conciliados.",
+      "dependency_note": "PED-02, INT-05, PED-11.",
+      "code": "PED-09.07",
+      "title": "Recuperar identificador, número y estado tributario.",
+      "parent": "PED-09",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Factura emitida desde ERP, recuperada y vinculada sin duplicación; estado y cantidades conciliados.",
+      "dependency_note": "PED-02, INT-05, PED-11.",
+      "code": "PED-09.08",
+      "title": "Recuperar y almacenar PDF/XML cuando estén disponibles.",
+      "parent": "PED-09",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Factura emitida desde ERP, recuperada y vinculada sin duplicación; estado y cantidades conciliados.",
+      "dependency_note": "PED-02, INT-05, PED-11.",
+      "code": "PED-09.09",
+      "title": "Vincular múltiples facturas y controlar cantidades acumuladas.",
+      "parent": "PED-09",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Factura emitida desde ERP, recuperada y vinculada sin duplicación; estado y cantidades conciliados.",
+      "dependency_note": "PED-02, INT-05, PED-11.",
+      "code": "PED-09.10",
+      "title": "Consultar y vincular factura existente si ALTOSA lo aprueba.",
+      "parent": "PED-09",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Factura emitida desde ERP, recuperada y vinculada sin duplicación; estado y cantidades conciliados.",
+      "dependency_note": "PED-02, INT-05, PED-11.",
+      "code": "PED-09.11",
+      "title": "Implementar consulta, descarga e impresión.",
+      "parent": "PED-09",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Factura emitida desde ERP, recuperada y vinculada sin duplicación; estado y cantidades conciliados.",
+      "dependency_note": "PED-02, INT-05, PED-11.",
+      "code": "PED-09.12",
+      "title": "Gestionar errores, respuestas inciertas y reintentos sin duplicar.",
+      "parent": "PED-09",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Factura emitida desde ERP, recuperada y vinculada sin duplicación; estado y cantidades conciliados.",
+      "dependency_note": "PED-02, INT-05, PED-11.",
+      "code": "PED-09.13",
+      "title": "Validar permisos de emisión y auditoría.",
+      "parent": "PED-09",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Factura emitida desde ERP, recuperada y vinculada sin duplicación; estado y cantidades conciliados.",
+      "dependency_note": "PED-02, INT-05, PED-11.",
+      "code": "PED-09.14",
+      "title": "Conciliar afectación de inventario con Ismael.",
+      "parent": "PED-09",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Factura emitida desde ERP, recuperada y vinculada sin duplicación; estado y cantidades conciliados.",
+      "dependency_note": "PED-02, INT-05, PED-11.",
+      "code": "PED-09.15",
+      "title": "Probar facturación parcial, completa y a crédito.",
+      "parent": "PED-09",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Jhonston Benjumea",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Factura emitida desde ERP, recuperada y vinculada sin duplicación; estado y cantidades conciliados.",
+      "dependency_note": "PED-02, INT-05, PED-11.",
+      "code": "PED-09.16",
+      "title": "Validar con ALTOSA y registrar evidencia (Jhonston).",
+      "parent": "PED-09",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "code": "PED-10",
+      "title": "P-05 Pagos y comprobantes",
+      "parent": "",
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Abonos y pagos múltiples trazables; saldo y aprobación independientes de reserva.",
+      "dependency_note": "PED-02, CORE-08.",
+      "dependencies": [
+        "CORE-08",
+        "PED-02"
+      ],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Abonos y pagos múltiples trazables; saldo y aprobación independientes de reserva.",
+      "dependency_note": "PED-02, CORE-08.",
+      "code": "PED-10.01",
+      "title": "Registrar comprobantes, monto, fecha, medio y referencia.",
+      "parent": "PED-10",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Abonos y pagos múltiples trazables; saldo y aprobación independientes de reserva.",
+      "dependency_note": "PED-02, CORE-08.",
+      "code": "PED-10.02",
+      "title": "Permitir múltiples abonos y reserva sin pago.",
+      "parent": "PED-10",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Abonos y pagos múltiples trazables; saldo y aprobación independientes de reserva.",
+      "dependency_note": "PED-02, CORE-08.",
+      "code": "PED-10.03",
+      "title": "Mostrar montos recibidos, aprobados, rechazados y saldo.",
+      "parent": "PED-10",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Abonos y pagos múltiples trazables; saldo y aprobación independientes de reserva.",
+      "dependency_note": "PED-02, CORE-08.",
+      "code": "PED-10.04",
+      "title": "Enviar a procesando pago y notificar a Gerencia.",
+      "parent": "PED-10",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Abonos y pagos múltiples trazables; saldo y aprobación independientes de reserva.",
+      "dependency_note": "PED-02, CORE-08.",
+      "code": "PED-10.05",
+      "title": "Permitir corrección y rechazo conservando historial.",
+      "parent": "PED-10",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Abonos y pagos múltiples trazables; saldo y aprobación independientes de reserva.",
+      "dependency_note": "PED-02, CORE-08.",
+      "code": "PED-10.06",
+      "title": "Probar duplicados, permisos y archivos protegidos.",
+      "parent": "PED-10",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "code": "PED-11",
+      "title": "P-06 Autorización de Gerencia",
+      "parent": "",
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Toda entrega requiere autorización explícita por cantidades y condiciones.",
+      "dependency_note": "PED-10, CORE-04.",
+      "dependencies": [
+        "CORE-04",
+        "PED-10"
+      ],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Toda entrega requiere autorización explícita por cantidades y condiciones.",
+      "dependency_note": "PED-10, CORE-04.",
+      "code": "PED-11.01",
+      "title": "Registrar validación del dinero recibido o ausencia de pago.",
+      "parent": "PED-11",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Toda entrega requiere autorización explícita por cantidades y condiciones.",
+      "dependency_note": "PED-10, CORE-04.",
+      "code": "PED-11.02",
+      "title": "Seleccionar ninguna entrega, parcial o completa y cantidades por SKU.",
+      "parent": "PED-11",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Toda entrega requiere autorización explícita por cantidades y condiciones.",
+      "dependency_note": "PED-10, CORE-04.",
+      "code": "PED-11.03",
+      "title": "Registrar contado, crédito, tipo, plazo, vencimiento y observaciones.",
+      "parent": "PED-11",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Toda entrega requiere autorización explícita por cantidades y condiciones.",
+      "dependency_note": "PED-10, CORE-04.",
+      "code": "PED-11.04",
+      "title": "Seleccionar instrucción de facturación y cantidades.",
+      "parent": "PED-11",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Toda entrega requiere autorización explícita por cantidades y condiciones.",
+      "dependency_note": "PED-10, CORE-04.",
+      "code": "PED-11.05",
+      "title": "Registrar decisión, usuario, fecha y evidencia; permitir rechazo/corrección.",
+      "parent": "PED-11",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Toda entrega requiere autorización explícita por cantidades y condiciones.",
+      "dependency_note": "PED-10, CORE-04.",
+      "code": "PED-11.06",
+      "title": "Impedir preparación/despacho fuera de autorización; no imponer porcentaje mínimo.",
+      "parent": "PED-11",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Toda entrega requiere autorización explícita por cantidades y condiciones.",
+      "dependency_note": "PED-10, CORE-04.",
+      "code": "PED-11.07",
+      "title": "Probar crédito sin pago total, múltiples autorizaciones y cambios concurrentes.",
+      "parent": "PED-11",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "code": "PED-12",
+      "title": "P-07 Bandeja de aprobaciones",
+      "parent": "",
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Gerencia visualiza y procesa solicitudes con historial y permisos.",
+      "dependency_note": "PED-10, PED-11.",
+      "dependencies": [
+        "PED-10",
+        "PED-11"
+      ],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Gerencia visualiza y procesa solicitudes con historial y permisos.",
+      "dependency_note": "PED-10, PED-11.",
+      "code": "PED-12.01",
+      "title": "Listar solicitudes pendientes y filtros por asesor, cliente y fecha.",
+      "parent": "PED-12",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Gerencia visualiza y procesa solicitudes con historial y permisos.",
+      "dependency_note": "PED-10, PED-11.",
+      "code": "PED-12.02",
+      "title": "Mostrar comprobantes, saldo, reserva y condiciones solicitadas.",
+      "parent": "PED-12",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Gerencia visualiza y procesa solicitudes con historial y permisos.",
+      "dependency_note": "PED-10, PED-11.",
+      "code": "PED-12.03",
+      "title": "Abrir autorización y notificar resultado al asesor.",
+      "parent": "PED-12",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Gerencia visualiza y procesa solicitudes con historial y permisos.",
+      "dependency_note": "PED-10, PED-11.",
+      "code": "PED-12.04",
+      "title": "Probar permisos, actualización y trazabilidad.",
+      "parent": "PED-12",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "code": "PED-13",
+      "title": "P-08 Control de entregas parciales",
+      "parent": "",
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Cantidades por SKU conciliadas; no se pierde saldo reservado ni se cierra anticipadamente.",
+      "dependency_note": "PED-03, PED-11, PED-02.",
+      "dependencies": [
+        "PED-02",
+        "PED-03",
+        "PED-11"
+      ],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Cantidades por SKU conciliadas; no se pierde saldo reservado ni se cierra anticipadamente.",
+      "dependency_note": "PED-03, PED-11, PED-02.",
+      "code": "PED-13.01",
+      "title": "Modelar múltiples autorizaciones y lotes de entrega por pedido.",
+      "parent": "PED-13",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Cantidades por SKU conciliadas; no se pierde saldo reservado ni se cierra anticipadamente.",
+      "dependency_note": "PED-03, PED-11, PED-02.",
+      "code": "PED-13.02",
+      "title": "Controlar cantidades autorizadas, preparadas, despachadas, entregadas y pendientes.",
+      "parent": "PED-13",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Cantidades por SKU conciliadas; no se pierde saldo reservado ni se cierra anticipadamente.",
+      "dependency_note": "PED-03, PED-11, PED-02.",
+      "code": "PED-13.03",
+      "title": "Conservar reserva restante por origen y fecha prevista.",
+      "parent": "PED-13",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Cantidades por SKU conciliadas; no se pierde saldo reservado ni se cierra anticipadamente.",
+      "dependency_note": "PED-03, PED-11, PED-02.",
+      "code": "PED-13.04",
+      "title": "Exponer contrato compartido para Bodega y futura Logística.",
+      "parent": "PED-13",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Cantidades por SKU conciliadas; no se pierde saldo reservado ni se cierra anticipadamente.",
+      "dependency_note": "PED-03, PED-11, PED-02.",
+      "code": "PED-13.05",
+      "title": "Validar límites acumulados, cancelaciones y liberación de saldo.",
+      "parent": "PED-13",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "PED",
+      "owner": "Misael Bohórquez",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Cantidades por SKU conciliadas; no se pierde saldo reservado ni se cierra anticipadamente.",
+      "dependency_note": "PED-03, PED-11, PED-02.",
+      "code": "PED-13.06",
+      "title": "Probar escenario de 30 sillas con abono opcional y crédito a un mes.",
+      "parent": "PED-13",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "BOD",
+      "owner": "Ismael Yumipanta",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Cola refleja pedidos habilitados.",
+      "dependency_note": "PED-03.",
+      "code": "BOD-03.05",
+      "title": "Generar picking solo por cantidades autorizadas y asignadas; conservar saldo reservado.",
+      "parent": "BOD-03",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "BOD",
+      "owner": "Ismael Yumipanta",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Picking finaliza según reglas aprobadas.",
+      "dependency_note": "BOD-03, LEV-04.",
+      "code": "BOD-04.06",
+      "title": "Controlar preparación parcial y consolidación entre sucursales; no marcar listo sin cantidades y documentos requeridos.",
+      "parent": "BOD-04",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "BOD",
+      "owner": "Ismael Yumipanta",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Destino no aumenta antes de recepción.",
+      "dependency_note": "BOD-05, LEV-04.",
+      "code": "BOD-07.05",
+      "title": "Separar salida, tránsito y recepción física; vincular guías y referencias Contífico.",
+      "parent": "BOD-07",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "BOD",
+      "owner": "Ismael Yumipanta",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Transferencia válida y trazable.",
+      "dependency_note": "BOD-07.",
+      "code": "BOD-08.05",
+      "title": "Registrar guía de remisión al salir y guía de ingreso al recibir; soportar diferencias y conciliación.",
+      "parent": "BOD-08",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "BOD",
+      "owner": "Ismael Yumipanta",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Movimientos conciliados y trazables.",
+      "dependency_note": "INT-02, INT-05.",
+      "code": "BOD-12.06",
+      "title": "Validar movimientos desde/hacia reservados, transferencias, facturación y guía final sin doble descuento.",
+      "parent": "BOD-12",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "BOD",
+      "owner": "Ismael Yumipanta",
+      "stage": "1",
+      "due": "2026-12-15",
+      "acceptance": "Casos de inventario y preparación aprobados internamente.",
+      "dependency_note": "BOD-01 a BOD-12.",
+      "code": "BOD-13.06",
+      "title": "Probar consolidación GYE/UIO, recepción parcial, faltantes, guías y conciliación de existencias.",
+      "parent": "BOD-13",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "LOG",
+      "owner": "",
+      "stage": "2",
+      "due": "",
+      "acceptance": "Listado logístico consistente.",
+      "dependency_note": "BOD-04.",
+      "code": "LOG-01.05",
+      "title": "Mostrar entregas parciales por pedido y cantidades pendientes; excluir cantidades sin autorización.",
+      "parent": "LOG-01",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "LOG",
+      "owner": "",
+      "stage": "2",
+      "due": "",
+      "acceptance": "Programación vinculada al pedido.",
+      "dependency_note": "LOG-01, LEV-05.",
+      "code": "LOG-02.06",
+      "title": "Programar solo cantidades autorizadas y listas; permitir múltiples fechas y despachos por pedido.",
+      "parent": "LOG-02",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "LOG",
+      "owner": "",
+      "stage": "2",
+      "due": "",
+      "acceptance": "Estados sincronizados con expediente.",
+      "dependency_note": "LOG-02, CORE-08.",
+      "code": "LOG-03.05",
+      "title": "Vincular guía final de despacho y registrar salida física según contrato Contífico sin doble descuento.",
+      "parent": "LOG-03",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "LOG",
+      "owner": "",
+      "stage": "2",
+      "due": "",
+      "acceptance": "Entrega cerrada con evidencia e historial.",
+      "dependency_note": "LOG-03, LEV-05, PED-13, INT-01.",
+      "code": "LOG-05.06",
+      "title": "Capturar fotografía del producto entregado y firma táctil del receptor en tablet; guardar evidencia protegida.",
+      "parent": "LOG-05",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "LOG",
+      "owner": "",
+      "stage": "2",
+      "due": "",
+      "acceptance": "Entrega cerrada con evidencia e historial.",
+      "dependency_note": "LOG-03, LEV-05, PED-13, INT-01.",
+      "code": "LOG-05.07",
+      "title": "Confirmar cantidades efectivamente entregadas, conservar saldo y registrar fecha, receptor y operador.",
+      "parent": "LOG-05",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "LOG",
+      "owner": "",
+      "stage": "2",
+      "due": "",
+      "acceptance": "Entrega cerrada con evidencia e historial.",
+      "dependency_note": "LOG-03, LEV-05, PED-13, INT-01.",
+      "code": "LOG-05.08",
+      "title": "Al confirmar entrega final, invocar bot Kommo de agradecimiento WhatsApp y traslado a Ganados; evitar doble ejecución.",
+      "parent": "LOG-05",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "LOG",
+      "owner": "",
+      "stage": "2",
+      "due": "",
+      "acceptance": "Entrega cerrada con evidencia e historial.",
+      "dependency_note": "LOG-03, LEV-05, PED-13, INT-01.",
+      "code": "LOG-05.09",
+      "title": "Registrar resultado del bot y reintentar de forma segura sin revertir entrega física; validar con ALTOSA tratamiento de mensajes en entregas parciales.",
+      "parent": "LOG-05",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "INT",
+      "owner": "",
+      "stage": "Transversal",
+      "due": "",
+      "acceptance": "Una creación por solicitud válida sin duplicados; no asumir un único pedido por lead.",
+      "dependency_note": "LEV-02, ARQ-03.",
+      "code": "INT-01.06",
+      "title": "Actualizar monto del lead y vincular pedido; verificar permisos y duplicados.",
+      "parent": "INT-01",
+      "dependencies": [],
+      "audit_status": "Pendiente"
+    },
+    {
+      "block": "INT",
+      "owner": "",
+      "stage": "2",
+      "due": "",
+      "acceptance": "Una creación por solicitud válida sin duplicados; no asumir un único pedido por lead.",
+      "dependency_note": "LEV-02, ARQ-03.",
+      "code": "INT-01.07",
+      "title": "Verificar mecanismo soportado para invocar bot Kommo, mensaje WhatsApp y cambio a Ganados (etapa 2).",
+      "parent": "INT-01",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "INT",
+      "owner": "",
+      "stage": "Transversal",
+      "due": "",
+      "acceptance": "Flujo pedido a listo para despacho verificado sin depender de Logística.",
+      "dependency_note": "INT-01, INT-02, INT-05, PED-08, BOD-13.",
+      "code": "INT-04.04",
+      "title": "Probar flujo hasta preparación/listo para despacho con pagos, crédito, facturación y transferencias parciales.",
+      "parent": "INT-04",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "INT",
+      "owner": "",
+      "stage": "Transversal",
+      "due": "",
+      "acceptance": "Contrato versionado y capacidades verificadas antes de habilitar escrituras.",
+      "dependency_note": "ARQ-01 (diseño inicial), LEV-03 (definiciones preliminares).",
+      "code": "INT-05.06",
+      "title": "Probar API de facturas, recuperación PDF/XML, estado tributario, guías de salida/ingreso y bodegas reservadas; documentar limitaciones.",
+      "parent": "INT-05",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "INT",
+      "owner": "",
+      "stage": "Transversal",
+      "due": "",
+      "acceptance": "Contrato versionado y capacidades verificadas antes de habilitar escrituras.",
+      "dependency_note": "ARQ-01 (diseño inicial), LEV-03 (definiciones preliminares).",
+      "code": "INT-05.07",
+      "title": "Definir reconciliación ante respuesta incierta de factura o movimiento, evitando duplicados y doble descuento.",
+      "parent": "INT-05",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "QA",
+      "owner": "",
+      "stage": "Transversal",
+      "due": "",
+      "acceptance": "Resultados registrados sin defectos críticos.",
+      "dependency_note": "QA-01, PED-03, BOD-10.",
+      "code": "QA-02.05",
+      "title": "Probar permisos gerenciales en servidor, montos, impuestos, cantidades, idempotencia y conciliación.",
+      "parent": "QA-02",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "QA",
+      "owner": "",
+      "stage": "2",
+      "due": "",
+      "acceptance": "Escenarios operativos aprobados.",
+      "dependency_note": "INT-03, LOG-08, BOD-10.",
+      "code": "QA-03.06",
+      "title": "Probar foto, firma, entrega parcial/final, bot WhatsApp y Ganados sin duplicación (etapa 2).",
+      "parent": "QA-03",
+      "dependencies": [],
+      "audit_status": ""
+    },
+    {
+      "block": "QA",
+      "owner": "",
+      "stage": "Transversal",
+      "due": "",
+      "acceptance": "Sin defectos bloqueantes, evidencia revisada por Jhonston y conciliación satisfactoria; no requiere Logística.",
+      "dependency_note": "QA-02, INT-04, PED-08, BOD-13.",
+      "code": "QA-06.09",
+      "title": "Exigir evidencia de reserva Contífico, autorización gerencial, factura y guías; probar escenarios parciales antes de entrega etapa 1.",
+      "parent": "QA-06",
+      "dependencies": [],
+      "audit_status": ""
+    }
+  ],
+  "patch": {
+    "PRY-01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "---."
+            }
+          }
+        ]
+      }
+    },
+    "PRY-01.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "---."
+            }
+          }
+        ]
+      }
+    },
+    "PRY-01.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "---."
+            }
+          }
+        ]
+      }
+    },
+    "PRY-01.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "---."
+            }
+          }
+        ]
+      }
+    },
+    "PRY-02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "PRY-02.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "PRY-02.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "PRY-02.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "PRY-02.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "PRY-03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "PRY-03.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "PRY-03.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "PRY-03.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "PRY-03.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "WEB-01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "WEB-01.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "WEB-01.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "WEB-01.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "WEB-01.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "WEB-02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "WEB-01."
+            }
+          }
+        ]
+      }
+    },
+    "WEB-02.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "WEB-01."
+            }
+          }
+        ]
+      }
+    },
+    "WEB-02.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "WEB-01."
+            }
+          }
+        ]
+      }
+    },
+    "WEB-02.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "WEB-01."
+            }
+          }
+        ]
+      }
+    },
+    "WEB-02.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "WEB-01."
+            }
+          }
+        ]
+      }
+    },
+    "WEB-03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "WEB-03.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "WEB-03.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "WEB-03.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "WEB-03.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "WEB-04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "WEB-02, WEB-03."
+            }
+          }
+        ]
+      }
+    },
+    "WEB-04.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "WEB-02, WEB-03."
+            }
+          }
+        ]
+      }
+    },
+    "WEB-04.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "WEB-02, WEB-03."
+            }
+          }
+        ]
+      }
+    },
+    "WEB-04.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "WEB-02, WEB-03."
+            }
+          }
+        ]
+      }
+    },
+    "WEB-04.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "WEB-02, WEB-03."
+            }
+          }
+        ]
+      }
+    },
+    "WEB-04.05": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "WEB-02, WEB-03."
+            }
+          }
+        ]
+      }
+    },
+    "WEB-05": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "WEB-04."
+            }
+          }
+        ]
+      }
+    },
+    "WEB-05.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "WEB-04."
+            }
+          }
+        ]
+      }
+    },
+    "WEB-05.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "WEB-04."
+            }
+          }
+        ]
+      }
+    },
+    "WEB-05.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "WEB-04."
+            }
+          }
+        ]
+      }
+    },
+    "WEB-05.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "WEB-04."
+            }
+          }
+        ]
+      }
+    },
+    "WEB-06": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-02."
+            }
+          }
+        ]
+      }
+    },
+    "WEB-06.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-02."
+            }
+          }
+        ]
+      }
+    },
+    "WEB-06.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-02."
+            }
+          }
+        ]
+      }
+    },
+    "WEB-06.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-02."
+            }
+          }
+        ]
+      }
+    },
+    "WEB-06.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-02."
+            }
+          }
+        ]
+      }
+    },
+    "WEB-06.05": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-02."
+            }
+          }
+        ]
+      }
+    },
+    "WEB-06.06": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-02."
+            }
+          }
+        ]
+      }
+    },
+    "LEV-01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "LEV-01.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "LEV-01.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "LEV-01.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "LEV-02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "LEV-02.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "LEV-02.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "LEV-02.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "LEV-03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LEV-01."
+            }
+          }
+        ]
+      }
+    },
+    "LEV-03.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LEV-01."
+            }
+          }
+        ]
+      }
+    },
+    "LEV-03.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LEV-01."
+            }
+          }
+        ]
+      }
+    },
+    "LEV-03.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LEV-01."
+            }
+          }
+        ]
+      }
+    },
+    "LEV-03.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LEV-01."
+            }
+          }
+        ]
+      }
+    },
+    "LEV-04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LEV-01."
+            }
+          }
+        ]
+      }
+    },
+    "LEV-04.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LEV-01."
+            }
+          }
+        ]
+      }
+    },
+    "LEV-04.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LEV-01."
+            }
+          }
+        ]
+      }
+    },
+    "LEV-04.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LEV-01."
+            }
+          }
+        ]
+      }
+    },
+    "LEV-04.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LEV-01."
+            }
+          }
+        ]
+      }
+    },
+    "LEV-05": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "LEV-05.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "LEV-05.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "LEV-05.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "LEV-05.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "LEV-06": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LEV-02, LEV-03, LEV-04, LEV-05."
+            }
+          }
+        ]
+      }
+    },
+    "LEV-06.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LEV-02, LEV-03, LEV-04, LEV-05."
+            }
+          }
+        ]
+      }
+    },
+    "LEV-06.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LEV-02, LEV-03, LEV-04, LEV-05."
+            }
+          }
+        ]
+      }
+    },
+    "LEV-06.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LEV-02, LEV-03, LEV-04, LEV-05."
+            }
+          }
+        ]
+      }
+    },
+    "ARQ-01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "ARQ-01.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "ARQ-01.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "ARQ-01.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "ARQ-01.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "ARQ-02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "ARQ-01, LEV-01."
+            }
+          }
+        ]
+      }
+    },
+    "ARQ-02.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "ARQ-01, LEV-01."
+            }
+          }
+        ]
+      }
+    },
+    "ARQ-02.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "ARQ-01, LEV-01."
+            }
+          }
+        ]
+      }
+    },
+    "ARQ-02.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "ARQ-01, LEV-01."
+            }
+          }
+        ]
+      }
+    },
+    "ARQ-02.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "ARQ-01, LEV-01."
+            }
+          }
+        ]
+      }
+    },
+    "ARQ-02.05": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "ARQ-01, LEV-01."
+            }
+          }
+        ]
+      }
+    },
+    "ARQ-02.06": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "ARQ-01, LEV-01."
+            }
+          }
+        ]
+      }
+    },
+    "ARQ-03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "ARQ-01."
+            }
+          }
+        ]
+      }
+    },
+    "ARQ-03.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "ARQ-01."
+            }
+          }
+        ]
+      }
+    },
+    "ARQ-03.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "ARQ-01."
+            }
+          }
+        ]
+      }
+    },
+    "ARQ-03.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "ARQ-01."
+            }
+          }
+        ]
+      }
+    },
+    "ARQ-03.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "ARQ-01."
+            }
+          }
+        ]
+      }
+    },
+    "ARQ-03.05": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "ARQ-01."
+            }
+          }
+        ]
+      }
+    },
+    "ARQ-04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "ARQ-02, ARQ-03."
+            }
+          }
+        ]
+      }
+    },
+    "ARQ-04.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "ARQ-02, ARQ-03."
+            }
+          }
+        ]
+      }
+    },
+    "ARQ-04.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "ARQ-02, ARQ-03."
+            }
+          }
+        ]
+      }
+    },
+    "ARQ-04.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "ARQ-02, ARQ-03."
+            }
+          }
+        ]
+      }
+    },
+    "ARQ-04.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "ARQ-02, ARQ-03."
+            }
+          }
+        ]
+      }
+    },
+    "UX-01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "UX-01.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "UX-01.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "UX-01.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "UX-01.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "UX-01.05": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "UX-02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "UX-01."
+            }
+          }
+        ]
+      }
+    },
+    "UX-02.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "UX-01."
+            }
+          }
+        ]
+      }
+    },
+    "UX-02.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "UX-01."
+            }
+          }
+        ]
+      }
+    },
+    "UX-02.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "UX-01."
+            }
+          }
+        ]
+      }
+    },
+    "UX-02.05": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "UX-01."
+            }
+          }
+        ]
+      }
+    },
+    "UX-02.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "UX-01."
+            }
+          }
+        ]
+      }
+    },
+    "UX-03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "UX-01, LEV-04."
+            }
+          }
+        ]
+      }
+    },
+    "UX-03.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "UX-01, LEV-04."
+            }
+          }
+        ]
+      }
+    },
+    "UX-03.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "UX-01, LEV-04."
+            }
+          }
+        ]
+      }
+    },
+    "UX-03.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "UX-01, LEV-04."
+            }
+          }
+        ]
+      }
+    },
+    "UX-03.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "UX-01, LEV-04."
+            }
+          }
+        ]
+      }
+    },
+    "UX-03.05": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "UX-01, LEV-04."
+            }
+          }
+        ]
+      }
+    },
+    "UX-04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "UX-01, LEV-05."
+            }
+          }
+        ]
+      }
+    },
+    "UX-04.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "UX-01, LEV-05."
+            }
+          }
+        ]
+      }
+    },
+    "UX-04.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "UX-01, LEV-05."
+            }
+          }
+        ]
+      }
+    },
+    "UX-04.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "UX-01, LEV-05."
+            }
+          }
+        ]
+      }
+    },
+    "UX-05": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "UX-01."
+            }
+          }
+        ]
+      }
+    },
+    "UX-05.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "UX-01."
+            }
+          }
+        ]
+      }
+    },
+    "UX-05.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "UX-01."
+            }
+          }
+        ]
+      }
+    },
+    "UX-05.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "UX-01."
+            }
+          }
+        ]
+      }
+    },
+    "UX-05.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "UX-01."
+            }
+          }
+        ]
+      }
+    },
+    "UX-05.05": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "UX-01."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "ARQ-04, UX-02."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-01.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "ARQ-04, UX-02."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-01.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "ARQ-04, UX-02."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-01.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "ARQ-04, UX-02."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-01.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "ARQ-04, UX-02."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-01."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-02.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-01."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-02.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-01."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-02.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-01."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-02.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-01."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-01, LEV-01."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-03.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-01, LEV-01."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-03.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-01, LEV-01."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-03.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-01, LEV-01."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-01, LEV-04."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-04.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-01, LEV-04."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-04.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-01, LEV-04."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-04.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-01, LEV-04."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-04.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-01, LEV-04."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-05": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-03."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-05.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-03."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-05.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-03."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-05.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-03."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-06": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LEV-03, LEV-05, CORE-04."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-06.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LEV-03, LEV-05, CORE-04."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-06.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LEV-03, LEV-05, CORE-04."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-06.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LEV-03, LEV-05, CORE-04."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-07": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "INT-01, INT-02."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-07.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "INT-01, INT-02."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-07.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "INT-01, INT-02."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-07.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "INT-01, INT-02."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-08": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "ARQ-04."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-08.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "ARQ-04."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-08.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "ARQ-04."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-08.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "ARQ-04."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-09": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-08, PED-02, BOD-04, LOG-03."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-09.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-08, PED-02, BOD-04, LOG-03."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-09.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-08, PED-02, BOD-04, LOG-03."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-09.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-08, PED-02, BOD-04, LOG-03."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-09.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-08, PED-02, BOD-04, LOG-03."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-10": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-02, BOD-04, LOG-03."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-10.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-02, BOD-04, LOG-03."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-10.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-02, BOD-04, LOG-03."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-10.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-02, BOD-04, LOG-03."
+            }
+          }
+        ]
+      }
+    },
+    "CORE-10.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-02, BOD-04, LOG-03."
+            }
+          }
+        ]
+      }
+    },
+    "PED-01": {
+      "Estado": {
+        "select": {
+          "name": "En curso"
+        }
+      },
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-02, INT-01."
+            }
+          }
+        ]
+      }
+    },
+    "PED-01.01": {
+      "Estado": {
+        "select": {
+          "name": "En curso"
+        }
+      },
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-02, INT-01."
+            }
+          }
+        ]
+      }
+    },
+    "PED-01.02": {
+      "Estado": {
+        "select": {
+          "name": "En curso"
+        }
+      },
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-02, INT-01."
+            }
+          }
+        ]
+      }
+    },
+    "PED-01.03": {
+      "Estado": {
+        "select": {
+          "name": "En curso"
+        }
+      },
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-02, INT-01."
+            }
+          }
+        ]
+      }
+    },
+    "PED-01.04": {
+      "Estado": {
+        "select": {
+          "name": "En curso"
+        }
+      },
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-02, INT-01."
+            }
+          }
+        ]
+      }
+    },
+    "PED-02": {
+      "Estado": {
+        "select": {
+          "name": "En curso"
+        }
+      },
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-08, INT-01."
+            }
+          }
+        ]
+      }
+    },
+    "PED-02.01": {
+      "Estado": {
+        "select": {
+          "name": "En curso"
+        }
+      },
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-08, INT-01."
+            }
+          }
+        ]
+      }
+    },
+    "PED-02.02": {
+      "Estado": {
+        "select": {
+          "name": "Completado"
+        }
+      },
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-08, INT-01."
+            }
+          }
+        ]
+      }
+    },
+    "PED-02.03": {
+      "Estado": {
+        "select": {
+          "name": "En curso"
+        }
+      },
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-08, INT-01."
+            }
+          }
+        ]
+      }
+    },
+    "PED-02.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-08, INT-01."
+            }
+          }
+        ]
+      }
+    },
+    "PED-02.05": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-08, INT-01."
+            }
+          }
+        ]
+      }
+    },
+    "PED-03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-02, BOD-01, LEV-03, INT-05."
+            }
+          }
+        ]
+      }
+    },
+    "PED-03.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-02, BOD-01, LEV-03, INT-05."
+            }
+          }
+        ]
+      }
+    },
+    "PED-03.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-02, BOD-01, LEV-03, INT-05."
+            }
+          }
+        ]
+      }
+    },
+    "PED-03.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-02, BOD-01, LEV-03, INT-05."
+            }
+          }
+        ]
+      }
+    },
+    "PED-03.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-02, BOD-01, LEV-03, INT-05."
+            }
+          }
+        ]
+      }
+    },
+    "PED-03.05": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-02, BOD-01, LEV-03, INT-05."
+            }
+          }
+        ]
+      }
+    },
+    "PED-04": {
+      "Estado": {
+        "select": {
+          "name": "En curso"
+        }
+      },
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-02, CORE-08."
+            }
+          }
+        ]
+      }
+    },
+    "PED-04.01": {
+      "Estado": {
+        "select": {
+          "name": "Completado"
+        }
+      },
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-02, CORE-08."
+            }
+          }
+        ]
+      }
+    },
+    "PED-04.02": {
+      "Estado": {
+        "select": {
+          "name": "Completado"
+        }
+      },
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-02, CORE-08."
+            }
+          }
+        ]
+      }
+    },
+    "PED-04.03": {
+      "Estado": {
+        "select": {
+          "name": "En curso"
+        }
+      },
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-02, CORE-08."
+            }
+          }
+        ]
+      }
+    },
+    "PED-04.04": {
+      "Estado": {
+        "select": {
+          "name": "En curso"
+        }
+      },
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-02, CORE-08."
+            }
+          }
+        ]
+      }
+    },
+    "PED-04.05": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-02, CORE-08."
+            }
+          }
+        ]
+      }
+    },
+    "PED-05": {
+      "Estado": {
+        "select": {
+          "name": "En curso"
+        }
+      },
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-04, INT-01."
+            }
+          }
+        ]
+      }
+    },
+    "PED-05.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-04, INT-01."
+            }
+          }
+        ]
+      }
+    },
+    "PED-05.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-04, INT-01."
+            }
+          }
+        ]
+      }
+    },
+    "PED-05.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-04, INT-01."
+            }
+          }
+        ]
+      }
+    },
+    "PED-05.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-04, INT-01."
+            }
+          }
+        ]
+      }
+    },
+    "PED-05.05": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-04, INT-01."
+            }
+          }
+        ]
+      }
+    },
+    "PED-05.06": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-04, INT-01."
+            }
+          }
+        ]
+      }
+    },
+    "PED-06": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-02, PED-03."
+            }
+          }
+        ]
+      }
+    },
+    "PED-06.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-02, PED-03."
+            }
+          }
+        ]
+      }
+    },
+    "PED-06.02": {
+      "Actividad": {
+        "title": [
+          {
+            "text": {
+              "content": "Implementar modificación y cancelación según reglas aprobadas; habilitar acción de reserva desde borrador y validar permisos"
+            }
+          }
+        ]
+      },
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-02, PED-03."
+            }
+          }
+        ]
+      }
+    },
+    "PED-06.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-02, PED-03."
+            }
+          }
+        ]
+      }
+    },
+    "PED-06.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-02, PED-03."
+            }
+          }
+        ]
+      }
+    },
+    "PED-07": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "INT-02, PED-04, INT-05."
+            }
+          }
+        ]
+      }
+    },
+    "PED-07.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "INT-02, PED-04, INT-05."
+            }
+          }
+        ]
+      }
+    },
+    "PED-07.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "INT-02, PED-04, INT-05."
+            }
+          }
+        ]
+      }
+    },
+    "PED-07.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "INT-02, PED-04, INT-05."
+            }
+          }
+        ]
+      }
+    },
+    "PED-07.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "INT-02, PED-04, INT-05."
+            }
+          }
+        ]
+      }
+    },
+    "PED-08": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-01 a PED-07 y PED-09 a PED-13."
+            }
+          }
+        ]
+      }
+    },
+    "PED-08.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-01 a PED-07 y PED-09 a PED-13."
+            }
+          }
+        ]
+      }
+    },
+    "PED-08.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-01 a PED-07 y PED-09 a PED-13."
+            }
+          }
+        ]
+      }
+    },
+    "PED-08.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-01 a PED-07 y PED-09 a PED-13."
+            }
+          }
+        ]
+      }
+    },
+    "PED-08.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-01 a PED-07 y PED-09 a PED-13."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-05, INT-02, LEV-03."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-01.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-05, INT-02, LEV-03."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-01.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-05, INT-02, LEV-03."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-01.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-05, INT-02, LEV-03."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-01.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-05, INT-02, LEV-03."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-01."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-02.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-01."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-02.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-01."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-02.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-01."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-02.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-01."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-03."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-03.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-03."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-03.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-03."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-03.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-03."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-03.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PED-03."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-03, LEV-04."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-04.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-03, LEV-04."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-04.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-03, LEV-04."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-04.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-03, LEV-04."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-04.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-03, LEV-04."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-04.05": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-03, LEV-04."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-05": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-01, CORE-08."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-05.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-01, CORE-08."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-05.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-01, CORE-08."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-05.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-01, CORE-08."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-06": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-05, CORE-04, INT-05."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-06.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-05, CORE-04, INT-05."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-06.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-05, CORE-04, INT-05."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-06.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-05, CORE-04, INT-05."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-06.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-05, CORE-04, INT-05."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-07": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-05, LEV-04."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-07.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-05, LEV-04."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-07.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-05, LEV-04."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-07.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-05, LEV-04."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-07.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-05, LEV-04."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-08": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-07."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-08.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-07."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-08.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-07."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-08.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-07."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-08.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-07."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-09": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-01, LEV-04."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-09.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-01, LEV-04."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-09.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-01, LEV-04."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-09.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-01, LEV-04."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-09.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-01, LEV-04."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-10": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-09, BOD-06."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-10.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-09, BOD-06."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-10.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-09, BOD-06."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-10.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-09, BOD-06."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-10.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-09, BOD-06."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-10.05": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-09, BOD-06."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-11": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-05, BOD-01."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-11.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-05, BOD-01."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-11.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-05, BOD-01."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-11.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-05, BOD-01."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-11.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "CORE-05, BOD-01."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-12": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "INT-02, INT-05."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-12.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "INT-02, INT-05."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-12.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "INT-02, INT-05."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-12.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "INT-02, INT-05."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-12.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "INT-02, INT-05."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-12.05": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "INT-02, INT-05."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-13": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-01 a BOD-12."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-13.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-01 a BOD-12."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-13.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-01 a BOD-12."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-13.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-01 a BOD-12."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-13.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-01 a BOD-12."
+            }
+          }
+        ]
+      }
+    },
+    "BOD-13.05": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-01 a BOD-12."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-04."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-01.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-04."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-01.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-04."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-01.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-04."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-01.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "BOD-04."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-01, LEV-05."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-02.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-01, LEV-05."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-02.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-01, LEV-05."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-02.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-01, LEV-05."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-02.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-01, LEV-05."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-02.05": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-01, LEV-05."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-02, CORE-08."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-03.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-02, CORE-08."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-03.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-02, CORE-08."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-03.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-02, CORE-08."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-03.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-02, CORE-08."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-02."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-04.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-02."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-04.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-02."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-04.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-02."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-04.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-02."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-05": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-03, LEV-05, PED-13, INT-01."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-05.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-03, LEV-05, PED-13, INT-01."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-05.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-03, LEV-05, PED-13, INT-01."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-05.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-03, LEV-05, PED-13, INT-01."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-05.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-03, LEV-05, PED-13, INT-01."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-05.05": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-03, LEV-05, PED-13, INT-01."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-06": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-03, CORE-06."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-06.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-03, CORE-06."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-06.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-03, CORE-06."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-06.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-03, CORE-06."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-06.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-03, CORE-06."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-07": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-04, LOG-03."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-07.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-04, LOG-03."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-07.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-04, LOG-03."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-07.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-04, LOG-03."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-07.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-04, LOG-03."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-07.05": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-04, LOG-03."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-08": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-06."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-08.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-06."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-08.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-06."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-08.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-06."
+            }
+          }
+        ]
+      }
+    },
+    "LOG-08.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LOG-06."
+            }
+          }
+        ]
+      }
+    },
+    "INT-01": {
+      "Estado": {
+        "select": {
+          "name": "En curso"
+        }
+      },
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LEV-02, ARQ-03."
+            }
+          }
+        ]
+      }
+    },
+    "INT-01.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LEV-02, ARQ-03."
+            }
+          }
+        ]
+      }
+    },
+    "INT-01.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LEV-02, ARQ-03."
+            }
+          }
+        ]
+      }
+    },
+    "INT-01.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LEV-02, ARQ-03."
+            }
+          }
+        ]
+      }
+    },
+    "INT-01.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LEV-02, ARQ-03."
+            }
+          }
+        ]
+      }
+    },
+    "INT-01.05": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LEV-02, ARQ-03."
+            }
+          }
+        ]
+      }
+    },
+    "INT-02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LEV-03, ARQ-03."
+            }
+          }
+        ]
+      }
+    },
+    "INT-02.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LEV-03, ARQ-03."
+            }
+          }
+        ]
+      }
+    },
+    "INT-02.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LEV-03, ARQ-03."
+            }
+          }
+        ]
+      }
+    },
+    "INT-02.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LEV-03, ARQ-03."
+            }
+          }
+        ]
+      }
+    },
+    "INT-02.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LEV-03, ARQ-03."
+            }
+          }
+        ]
+      }
+    },
+    "INT-02.05": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "LEV-03, ARQ-03."
+            }
+          }
+        ]
+      }
+    },
+    "INT-03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "INT-04, LOG-05 (segunda etapa)."
+            }
+          }
+        ]
+      }
+    },
+    "INT-03.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "INT-04, LOG-05 (segunda etapa)."
+            }
+          }
+        ]
+      }
+    },
+    "INT-03.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "INT-04, LOG-05 (segunda etapa)."
+            }
+          }
+        ]
+      }
+    },
+    "INT-03.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "INT-04, LOG-05 (segunda etapa)."
+            }
+          }
+        ]
+      }
+    },
+    "INT-03.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "INT-04, LOG-05 (segunda etapa)."
+            }
+          }
+        ]
+      }
+    },
+    "INT-04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "INT-01, INT-02, INT-05, PED-08, BOD-13."
+            }
+          }
+        ]
+      }
+    },
+    "INT-04.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "INT-01, INT-02, INT-05, PED-08, BOD-13."
+            }
+          }
+        ]
+      }
+    },
+    "INT-04.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "INT-01, INT-02, INT-05, PED-08, BOD-13."
+            }
+          }
+        ]
+      }
+    },
+    "INT-04.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "INT-01, INT-02, INT-05, PED-08, BOD-13."
+            }
+          }
+        ]
+      }
+    },
+    "INT-05": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "ARQ-01 (diseño inicial), LEV-03 (definiciones preliminares)."
+            }
+          }
+        ]
+      }
+    },
+    "INT-05.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "ARQ-01 (diseño inicial), LEV-03 (definiciones preliminares)."
+            }
+          }
+        ]
+      }
+    },
+    "INT-05.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "ARQ-01 (diseño inicial), LEV-03 (definiciones preliminares)."
+            }
+          }
+        ]
+      }
+    },
+    "INT-05.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "ARQ-01 (diseño inicial), LEV-03 (definiciones preliminares)."
+            }
+          }
+        ]
+      }
+    },
+    "INT-05.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "ARQ-01 (diseño inicial), LEV-03 (definiciones preliminares)."
+            }
+          }
+        ]
+      }
+    },
+    "INT-05.05": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "ARQ-01 (diseño inicial), LEV-03 (definiciones preliminares)."
+            }
+          }
+        ]
+      }
+    },
+    "QA-01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "QA-01.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "QA-01.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "QA-01.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "QA-01.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "PRY-01."
+            }
+          }
+        ]
+      }
+    },
+    "QA-02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-01, PED-03, BOD-10."
+            }
+          }
+        ]
+      }
+    },
+    "QA-02.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-01, PED-03, BOD-10."
+            }
+          }
+        ]
+      }
+    },
+    "QA-02.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-01, PED-03, BOD-10."
+            }
+          }
+        ]
+      }
+    },
+    "QA-02.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-01, PED-03, BOD-10."
+            }
+          }
+        ]
+      }
+    },
+    "QA-02.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-01, PED-03, BOD-10."
+            }
+          }
+        ]
+      }
+    },
+    "QA-03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "INT-03, LOG-08, BOD-10."
+            }
+          }
+        ]
+      }
+    },
+    "QA-03.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "INT-03, LOG-08, BOD-10."
+            }
+          }
+        ]
+      }
+    },
+    "QA-03.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "INT-03, LOG-08, BOD-10."
+            }
+          }
+        ]
+      }
+    },
+    "QA-03.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "INT-03, LOG-08, BOD-10."
+            }
+          }
+        ]
+      }
+    },
+    "QA-03.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "INT-03, LOG-08, BOD-10."
+            }
+          }
+        ]
+      }
+    },
+    "QA-03.05": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "INT-03, LOG-08, BOD-10."
+            }
+          }
+        ]
+      }
+    },
+    "QA-04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-05."
+            }
+          }
+        ]
+      }
+    },
+    "QA-04.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-05."
+            }
+          }
+        ]
+      }
+    },
+    "QA-04.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-05."
+            }
+          }
+        ]
+      }
+    },
+    "QA-04.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-05."
+            }
+          }
+        ]
+      }
+    },
+    "QA-04.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-05."
+            }
+          }
+        ]
+      }
+    },
+    "QA-05": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-03."
+            }
+          }
+        ]
+      }
+    },
+    "QA-05.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-03."
+            }
+          }
+        ]
+      }
+    },
+    "QA-05.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-03."
+            }
+          }
+        ]
+      }
+    },
+    "QA-05.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-03."
+            }
+          }
+        ]
+      }
+    },
+    "QA-05.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-03."
+            }
+          }
+        ]
+      }
+    },
+    "QA-06": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-02, INT-04, PED-08, BOD-13."
+            }
+          }
+        ]
+      }
+    },
+    "QA-06.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-02, INT-04, PED-08, BOD-13."
+            }
+          }
+        ]
+      }
+    },
+    "QA-06.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-02, INT-04, PED-08, BOD-13."
+            }
+          }
+        ]
+      }
+    },
+    "QA-06.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-02, INT-04, PED-08, BOD-13."
+            }
+          }
+        ]
+      }
+    },
+    "QA-06.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-02, INT-04, PED-08, BOD-13."
+            }
+          }
+        ]
+      }
+    },
+    "QA-06.05": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-02, INT-04, PED-08, BOD-13."
+            }
+          }
+        ]
+      }
+    },
+    "QA-06.06": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-02, INT-04, PED-08, BOD-13."
+            }
+          }
+        ]
+      }
+    },
+    "QA-06.07": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-02, INT-04, PED-08, BOD-13."
+            }
+          }
+        ]
+      }
+    },
+    "QA-06.08": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-02, INT-04, PED-08, BOD-13."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-05, QA-04, ARQ-03."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-01.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-05, QA-04, ARQ-03."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-01.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-05, QA-04, ARQ-03."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-01.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-05, QA-04, ARQ-03."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-01.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-05, QA-04, ARQ-03."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "IMP-01."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-02.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "IMP-01."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-02.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "IMP-01."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-02.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "IMP-01."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-02.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "IMP-01."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "IMP-02."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-03.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "IMP-02."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-03.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "IMP-02."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-03.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "IMP-02."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-03.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "IMP-02."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "IMP-03."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-04.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "IMP-03."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-04.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "IMP-03."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-04.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "IMP-03."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-04.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "IMP-03."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-05": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-06, ARQ-03."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-05.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-06, ARQ-03."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-05.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-06, ARQ-03."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-05.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-06, ARQ-03."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-05.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-06, ARQ-03."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-05.05": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-06, ARQ-03."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-05.06": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-06, ARQ-03."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-05.07": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-06, ARQ-03."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-05.08": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "QA-06, ARQ-03."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-06": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "IMP-05."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-06.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "IMP-05."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-06.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "IMP-05."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-06.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "IMP-05."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-06.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "IMP-05."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-06.05": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "IMP-05."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-07": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "IMP-05."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-07.01": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "IMP-05."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-07.02": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "IMP-05."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-07.03": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "IMP-05."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-07.04": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "IMP-05."
+            }
+          }
+        ]
+      }
+    },
+    "IMP-07.05": {
+      "Nota de dependencias": {
+        "rich_text": [
+          {
+            "text": {
+              "content": "IMP-05."
+            }
+          }
+        ]
+      }
+    }
+  }
+}

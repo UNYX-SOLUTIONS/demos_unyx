@@ -1,0 +1,12 @@
+{
+  "expected": 528,
+  "present": 528,
+  "missing": [],
+  "relation_errors": [],
+  "audit_status_differences_preserved": [],
+  "states_PED": {
+    "Pendiente": 78,
+    "En curso": 14,
+    "Completado": 3
+  }
+}

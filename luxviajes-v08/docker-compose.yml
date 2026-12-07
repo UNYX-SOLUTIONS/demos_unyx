@@ -1,0 +1,36 @@
+services:
+  luxviajes_v08:
+    build:
+      context: .
+      dockerfile: apps/frontend/Dockerfile
+      args:
+        VITE_APP_NAME: ${VITE_APP_NAME:-UNYX × Luxviajes}
+        VITE_APP_ENV: ${VITE_APP_ENV:-production}
+
+    container_name: luxviajes_v08
+    restart: unless-stopped
+
+    networks:
+      - traefik
+
+    labels:
+      - "traefik.enable=true"
+
+      - "traefik.http.routers.luxviajes-v08.rule=Host(`${APP_DOMAIN:?Define APP_DOMAIN en el archivo .env}`)"
+      - "traefik.http.routers.luxviajes-v08.entrypoints=${TRAEFIK_ENTRYPOINT:-websecure}"
+      - "traefik.http.routers.luxviajes-v08.tls=true"
+      - "traefik.http.routers.luxviajes-v08.tls.certresolver=${TRAEFIK_CERTRESOLVER:-letsencrypt}"
+
+      - "traefik.http.services.luxviajes-v08.loadbalancer.server.port=80"
+
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1/ || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+
+networks:
+  traefik:
+    name: ${TRAEFIK_NETWORK:-traefik}
+    external: true

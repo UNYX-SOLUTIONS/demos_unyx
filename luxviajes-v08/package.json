@@ -1,0 +1,24 @@
+{
+  "name": "unyx-luxviajes-workspace",
+  "private": true,
+  "version": "0.8.0",
+  "packageManager": "pnpm@10.13.1",
+  "scripts": {
+    "dev": "turbo dev",
+    "dev:frontend": "pnpm --filter @unyx/luxviajes-frontend dev",
+    "build": "turbo build",
+    "build:frontend": "pnpm --filter @unyx/luxviajes-frontend build",
+    "type-check": "turbo type-check",
+    "lint": "turbo lint",
+    "test": "turbo test",
+    "format": "prettier --write .",
+    "docker:up": "docker compose --env-file .env.production up -d --build",
+    "docker:down": "docker compose --env-file .env.production down",
+    "docker:logs": "docker compose --env-file .env.production logs -f"
+  },
+  "devDependencies": {
+    "prettier": "^3.6.2",
+    "turbo": "^2.5.5",
+    "typescript": "~5.9.3"
+  }
+}

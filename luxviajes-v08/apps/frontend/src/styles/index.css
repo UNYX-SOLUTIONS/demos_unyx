@@ -1,0 +1,160 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Afacad Flux", "Instrument Sans", sans-serif;
+  --font-mono: "Spline Sans Mono", ui-monospace, monospace;
+
+  --color-ink: #0d1523;
+  --color-ink-2: #111c2e;
+  --color-ink-3: #1a2940;
+  --color-primary: #2563eb;
+  --color-primary-strong: #1d4ed8;
+  --color-primary-soft: #eaf0ff;
+  --color-accent: #38bdf8;
+  --color-accent-soft: #e7f7fe;
+  --color-mist: #f3f6fa;
+  --color-brand: #14243a;
+  --color-muted: #5a6b82;
+  --color-muted-2: #7e8da2;
+  --color-line: #e2e8f2;
+  --color-line-strong: #cbd6e6;
+  --color-positive: #15803d;
+  --color-positive-soft: #e8f5ec;
+  --color-warning: #b45309;
+  --color-warning-soft: #fff3e3;
+  --color-danger: #dc2626;
+  --color-danger-soft: #fdecec;
+
+  --shadow-card: 0 1px 2px rgb(13 21 35 / 0.04);
+  --shadow-float: 0 24px 60px -30px rgb(13 21 35 / 0.5);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    overflow-x: clip;
+    background: var(--color-mist);
+    color: var(--color-brand);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  ::selection {
+    background: var(--color-primary);
+    color: white;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  section[id] {
+    scroll-margin-top: 84px;
+  }
+}
+
+@layer utilities {
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .landing-reveal {
+    opacity: 0;
+    transform: translateY(14px);
+    transition:
+      opacity 0.55s ease,
+      transform 0.55s ease;
+  }
+
+  .landing-reveal.landing-visible {
+    opacity: 1;
+    transform: none;
+  }
+
+  .dialog-backdrop {
+    background: rgb(13 21 35 / 0.68);
+  }
+
+  .soft-scrollbar::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  .soft-scrollbar::-webkit-scrollbar-thumb {
+    border-radius: 999px;
+    background: #cbd6e6;
+  }
+
+  .soft-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .hero-grid-texture {
+    background-image:
+      linear-gradient(rgb(255 255 255 / 0.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgb(255 255 255 / 0.035) 1px, transparent 1px);
+    background-size: 56px 56px;
+    mask-image: linear-gradient(to bottom, rgb(0 0 0 / 0.65), transparent 88%);
+  }
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.animate-rise {
+  animation: rise-in 0.4s ease-out both;
+}
+
+dialog {
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+dialog::backdrop {
+  background: rgb(13 21 35 / 0.68);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .landing-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
