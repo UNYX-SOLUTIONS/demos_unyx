@@ -1,0 +1,115 @@
+export function ShopSection() {
+  return (
+    <section
+      id="shop"
+      className="w-full scroll-mt-20 bg-pao-surface py-16 text-pao-ink sm:py-20 lg:py-24"
+    >
+      <div className="mx-auto flex w-full max-w-7xl flex-col gap-8 px-6">
+        <div className="grid grid-cols-12 items-end gap-6 border-b border-pao-wine/15 pb-8">
+          <div className="col-span-12 flex flex-col gap-2 lg:col-span-7">
+            <div className="flex items-center gap-2 text-pao-wine">
+              <span aria-hidden="true">✦</span>
+              <span className="text-xs font-semibold uppercase tracking-[0.2em]">
+                Shop
+              </span>
+            </div>
+            <h2 className="font-pao-display text-4xl leading-[1.05] text-pao-wine sm:text-5xl lg:text-6xl">
+              Para tu próxima aventura.
+            </h2>
+          </div>
+
+          <div className="col-span-12 flex flex-col gap-4 lg:col-span-5 lg:items-end lg:text-right">
+            <p className="max-w-md font-pao-body text-lg text-pao-muted">
+              Guías, recursos y esenciales para descubrir el mundo a tu manera
+            </p>
+            <a
+              href="#producto-destacado"
+              className="inline-flex items-center gap-2 border-b border-pao-wine pb-1 text-sm font-semibold text-pao-wine transition-opacity hover:opacity-75"
+            >
+              Explora la tienda ↗
+            </a>
+          </div>
+        </div>
+
+        <div className="grid grid-cols-12 items-stretch gap-8">
+          <a
+            href="#producto-destacado"
+            className="group col-span-12 flex flex-col overflow-hidden rounded-sm bg-pao-ivory transition-colors hover:bg-pao-butter lg:col-span-7"
+          >
+            <div className="relative aspect-[4/5] w-full overflow-hidden bg-pao-surface-low">
+              <img
+                src="/pao/shop-travel-guides.jpg"
+                alt="Travel Guides — Guías digitales de viaje"
+                className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                loading="lazy"
+              />
+              <span className="absolute right-4 top-4 rounded-sm bg-pao-wine px-4 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-pao-butter">
+                Disponible
+              </span>
+            </div>
+            <div className="flex flex-1 flex-col justify-between gap-4 p-6 sm:p-8">
+              <div className="flex flex-col gap-1">
+                <h3 className="font-pao-display text-4xl text-pao-wine sm:text-5xl">
+                  Travel Guides
+                </h3>
+                <p className="font-pao-body text-lg text-pao-muted">
+                  Guías digitales para descubrir nuevos destinos y vivir
+                  experiencias auténticas
+                </p>
+              </div>
+              <span className="inline-flex items-center gap-2 border-b border-pao-wine pb-1 text-sm font-semibold text-pao-wine transition-opacity group-hover:opacity-75">
+                Explorar guías ↗
+              </span>
+            </div>
+          </a>
+
+          <div className="col-span-12 flex flex-col justify-between gap-8 lg:col-span-5">
+            <article className="group flex flex-1 flex-col overflow-hidden rounded-sm bg-pao-wine text-white">
+              <div className="relative aspect-[4/3] w-full overflow-hidden bg-pao-surface-low">
+                <img
+                  src="/pao/shop-travel-essentials.jpg"
+                  alt="Travel Essentials — Bolsos y accesorios de viaje"
+                  className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  loading="lazy"
+                />
+                <span className="absolute right-4 top-4 rounded-sm bg-pao-wine px-4 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-pao-butter">
+                  Próximamente
+                </span>
+              </div>
+              <div className="flex flex-1 flex-col justify-center gap-1 p-6">
+                <h3 className="font-pao-display text-3xl text-white">
+                  Travel Essentials
+                </h3>
+                <p className="font-pao-body text-base text-pao-ivory">
+                  Bolsos y accesorios para acompañarte en cada aventura
+                </p>
+              </div>
+            </article>
+
+            <article className="group flex flex-1 flex-col overflow-hidden rounded-sm bg-pao-butter text-pao-wine">
+              <div className="relative aspect-[4/3] w-full overflow-hidden bg-pao-surface-low">
+                <img
+                  src="/pao/shop-everyday-lifestyle.jpg"
+                  alt="Everyday Lifestyle — Termos y productos de uso cotidiano"
+                  className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  loading="lazy"
+                />
+                <span className="absolute right-4 top-4 rounded-sm bg-pao-wine px-4 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-pao-butter">
+                  Próximamente
+                </span>
+              </div>
+              <div className="flex flex-1 flex-col justify-center gap-1 p-6">
+                <h3 className="font-pao-display text-3xl text-pao-wine">
+                  Everyday Lifestyle
+                </h3>
+                <p className="font-pao-body text-base text-pao-wine/85">
+                  Pequeños esenciales para disfrutar el día a día
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}

@@ -56,6 +56,9 @@ export function Hero() {
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-3">
+            <PrimaryLink href="/demo" variant="demo" className="px-5 py-3">
+              Ver demo de mi página web ↗
+            </PrimaryLink>
             <PrimaryLink href="#inversion" className="px-5 py-3">
               Ver inversión
               <ArrowRight className="h-4 w-4" aria-hidden="true" />

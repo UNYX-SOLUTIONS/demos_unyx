@@ -265,11 +265,12 @@ export function PrimaryLink({
   href: string;
   children: ReactNode;
   className?: string;
-  variant?: "primary" | "secondary" | "dark" | "ghost";
+  variant?: "primary" | "secondary" | "dark" | "ghost" | "demo";
 }) {
   const variants = {
     primary:
       "bg-blue-600 text-white shadow-lg shadow-blue-600/25 hover:bg-blue-500",
+    demo: "bg-teal-400 text-ink shadow-lg shadow-teal-400/25 hover:bg-teal-300",
     secondary:
       "border border-slate-200 bg-white text-slate-800 shadow-sm hover:border-blue-200 hover:bg-blue-50",
     dark: "border border-white/15 bg-white/5 text-white hover:bg-white/10",
