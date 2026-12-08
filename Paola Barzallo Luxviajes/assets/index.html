@@ -1,0 +1,630 @@
+<!DOCTYPE html><html lang="es" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PB-01 V3 — Home | Pao Barzallo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-wine': '#390C0E',
+        'on-deep-wine': '#FFFFFF',
+        'butter-yellow': '#F8E8A0',
+        'on-butter-yellow': '#390C0E',
+        'warm-ivory': '#F6F2EB',
+        'on-warm-ivory': '#282322',
+        'soft-black': '#282322',
+        'white': '#FFFFFF',
+        'primary': '#390C0E',
+        'on-primary': '#FFFFFF',
+        'secondary': '#F8E8A0',
+        'on-secondary': '#390C0E',
+        'surface': '#F6F2EB',
+        'on-surface': '#282322',
+        'surface-container': '#FFFFFF',
+        'surface-container-low': '#F4F0E9',
+        'on-surface-variant': '#524342',
+        'outline': '#857372',
+        'outline-variant': '#D7C1C0',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-hero': ['96px', { lineHeight: '96px', letterSpacing: '-2px', fontWeight: '600' }],
+        'display-hero-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-1px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'headline-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'headline-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-md': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-sm': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    h1.hero-two-line {
+      font-size: clamp(4rem, 8.6vw, 8rem);
+      line-height: 0.85;
+      letter-spacing: -0.035em;
+    }
+    .hero-content-col {
+      width: 100%;
+    }
+    @media (min-width: 1024px) {
+      .hero-content-col {
+        margin-left: 61%;
+        width: auto;
+        padding-right: 5%;
+      }
+    }
+    .hero-photo-scaled {
+      width: 85%;
+      height: 85%;
+      -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 22%, black 100%), linear-gradient(to right, black 0%, black 82%, transparent 100%);
+      -webkit-mask-composite: source-in;
+      mask-image: linear-gradient(to bottom, transparent 0%, black 22%, black 100%), linear-gradient(to right, black 0%, black 82%, transparent 100%);
+      mask-composite: intersect;
+    }
+    .hero-tabletop-extend {
+      background-color: #FED8A8;
+      height: 28px;
+    }
+    .wordmark-monumental {
+      font-size: clamp(3.5rem, 13.5vw, 12rem);
+      line-height: 0.9;
+      letter-spacing: -0.035em;
+    }
+    .marquee-tabletop-surface {
+      background-color: #FED8A8;
+    }
+  </style>
+</head>
+<body class="bg-warm-ivory text-soft-black font-body antialiased selection:bg-butter-yellow selection:text-deep-wine">
+
+  <!-- PB-01.01 — Navegación principal integrada sobre el fondo vino del hero -->
+  <header id="site-header" class="fixed top-0 left-0 right-0 z-50 transition-colors duration-surface-enter text-warm-ivory">
+    <div class="max-w-7xl mx-auto px-gutter-xl h-20 flex items-center justify-between gap-gutter-lg">
+      <!-- Wordmark -->
+      <a href="#inicio" class="font-headline text-headline-md text-butter-yellow tracking-tight focus-visible:outline focus-visible:outline-2 focus-visible:outline-butter-yellow" id="header-wordmark">
+        <span data-design-text-token="headline-md">Pao Barzallo.</span>
+      </a>
+
+      <!-- Primary Nav -->
+      <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-gutter-xl">
+        <a href="#inicio" class="text-label-lg hover:text-butter-yellow transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Inicio</span>
+        </a>
+        <a href="#sobre-mi" class="text-label-lg hover:text-butter-yellow transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Sobre mí</span>
+        </a>
+        <a href="#shop" class="text-label-lg hover:text-butter-yellow transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Shop</span>
+        </a>
+        <a href="#asesorias" class="text-label-lg hover:text-butter-yellow transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Asesorías</span>
+        </a>
+        <a href="#contacto" class="text-label-lg hover:text-butter-yellow transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Contacto</span>
+        </a>
+      </nav>
+
+      <!-- Utility Icons -->
+      <div class="flex items-center gap-gutter-sm">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Mi cuenta" class="inline-flex items-center justify-center w-10 h-10 rounded-DEFAULT hover:text-butter-yellow transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-butter-yellow">
+          <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;wght&#39; 300;" aria-hidden="true">person</span>
+        </button>
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Bolsa de compras" class="inline-flex items-center justify-center w-10 h-10 rounded-DEFAULT hover:text-butter-yellow transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-butter-yellow">
+          <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;wght&#39; 300;" aria-hidden="true">shopping_bag</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- PB-01.02 — Hero Editorial de Estudio (V3 con fotografía de Paola en Deep Wine) -->
+    <section id="inicio" class="relative min-h-[1024px] w-full overflow-hidden flex flex-col justify-center bg-deep-wine pt-24 pb-gutter-xl" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <!-- Seamless Tabletop Extension across full width -->
+      <div class="hero-tabletop-extend absolute bottom-0 inset-x-0 pointer-events-none" aria-hidden="true"></div>
+
+      <!-- Warm Cafe Portrait scaled ~15% smaller, anchored bottom-left -->
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrCI98uPXqL1wbhFlLbTfKGnoF54A_XMZqBDVRKY9W9bXIkxVWyS47U7W7e9Hg74K_PFffrhZF9gzqWERhRepuc89S20JbR20yqym8c57z0jsqfTmjNZ4YW4F_IVKl0FDHEBfldnUlY8kfpZGGuXAfZv4z5Qu45sMsHXdPm4rxDySoheBhiLTpwoItIK-20WF4ha2m_mAuLQkcHZn6zdmlw7KB22K99Oqi2_YCWBMnK9OpzmeiFmC4fpuKs" alt="Paola Barzallo en retrato cálido de cafetería integrado sobre fondo vino" class="hero-photo-scaled absolute bottom-0 left-0 object-cover object-left-bottom pointer-events-none select-none">
+
+      <!-- Right-Half Monumental Editorial Typography -->
+      <div class="relative z-10 w-full px-gutter-xl lg:px-0">
+        <div class="hero-content-col flex flex-col items-start gap-gutter-lg">
+          <!-- Monumental 2-line Fraunces Wordmark + Single Elongated 4-Point Brand Star -->
+          <div class="relative w-full">
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-hero" class="font-headline text-display-hero hero-two-line text-butter-yellow">Pao<br>Barzallo.</h1>
+
+            <svg viewBox="0 0 36 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="w-9 h-14 text-butter-yellow absolute -top-3 right-0">
+              <path d="M18 0C19.5 18 23 24.5 36 28C23 31.5 19.5 38 18 56C16.5 38 13 31.5 0 28C13 24.5 16.5 18 18 0Z" fill="currentColor"></path>
+            </svg>
+          </div>
+
+          <!-- Original Slogan (+20% scale, max 2 lines) -->
+          <p class="font-body text-headline-sm font-normal text-warm-ivory max-w-md text-pretty">
+            <span data-design-text-token="headline-sm">Viajes, negocios y una vida llena de posibilidades.</span>
+          </p>
+
+          <!-- Butter Yellow CTA -->
+          <div class="pt-gutter-xs">
+            <a href="#identidad" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm bg-secondary text-on-secondary px-gutter-xl py-gutter-md rounded-sm font-body hover:bg-warm-ivory transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-butter-yellow">
+              <span data-design-text-token="title-md" class="text-title-md">Descubre mi mundo ↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PB-01.03 — Franja de identidad -->
+    <section id="identidad" aria-label="Franja de identidad" class="w-full marquee-tabletop-surface text-deep-wine py-gutter-lg overflow-hidden">
+      <div class="w-full max-w-7xl mx-auto px-gutter-xl flex items-center justify-between gap-gutter-md whitespace-nowrap">
+        <span data-design-text-token="label-lg" class="font-body text-label-lg tracking-widest uppercase">TRAVEL</span>
+        <span aria-hidden="true" class="font-body text-label-lg">✳</span>
+        <span data-design-text-token="label-lg" class="font-body text-label-lg tracking-widest uppercase">BUSINESS</span>
+        <span aria-hidden="true" class="font-body text-label-lg">✳</span>
+        <span data-design-text-token="label-lg" class="font-body text-label-lg tracking-widest uppercase">LIFESTYLE</span>
+        <span aria-hidden="true" class="font-body text-label-lg">✳</span>
+        <span data-design-text-token="label-lg" class="font-body text-label-lg tracking-widest uppercase">EXPLORE MORE</span>
+        <span aria-hidden="true" class="font-body text-label-lg">✳</span>
+        <span data-design-text-token="label-lg" class="font-body text-label-lg tracking-widest uppercase">LIVE FULLY</span>
+      </div>
+    </section>
+
+    <!-- PB-01.04 — Sobre mí -->
+    <section id="sobre-mi" class="w-full bg-warm-ivory text-soft-black py-section-lg">
+      <div class="max-w-7xl mx-auto px-gutter-xl grid grid-cols-12 gap-gutter-lg items-center">
+        <div class="col-span-12 lg:col-span-6 relative pb-gutter-xl pr-gutter-xl">
+          <div class="aspect-[3/4] w-full overflow-hidden rounded-none bg-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAdGuPfwAdnG1b6pehqODhGTiUGh1V8udwSgpZvhBfDHmi_n1zOqPmy7RwWKHXoHIxGzufPOXr4A4OvgI4EsRoY5DetQjgrNakaHMrf2iB3Ey98dhD2PdziZQAeRv-qEnoSTMtD-5JoIMG1nUX7sQjdKNT2hTskNn0zmWS0YjUz8hUFWGWo3fqqmdSyYzkCt8121e6R8YJ_IcFdbDYeLmNnujjScMcA6-11QH-O3BljrsGkvxUtxniVbNk" alt="Paola Barzallo frente a The Vessel en Nueva York" class="w-full h-full object-cover object-center scale-105" style="filter: saturate(0.84) sepia(0.08);">
+          </div>
+
+          <div class="w-56 h-72 md:w-64 md:h-80 absolute bottom-0 border-4 border-warm-ivory rounded-none overflow-hidden bg-surface-container" style="right: -30px;">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDDOP8cd-SL5LFF8QzUErp5iVuumzsSbBV2FtlugLoJqj8Jo8Cm0scqY7xpn-f6pNu8W3ha2TwsVQVhvZkdV_iD2Qz6K9iRleV1pWAI12l3VHw-5bWU5eag0KCkUFG7gO3ry49VyVj7sz_Fhd79xsh6IIEpWLcZhLLgeG3HZKtMtimHMPTNsuaE2lFbSRbi_ANiJqhd34HFah43Hb9stYWpnPVoJz42ph7qmftaSs_TeNU4I9lWuVHNrg" alt="Paola Barzallo sentada en las dunas del desierto al atardecer" class="w-full h-full object-cover object-center">
+          </div>
+
+          <div class="hidden sm:flex items-center justify-center w-28 h-28 rounded-full bg-butter-yellow text-deep-wine border border-deep-wine/20 absolute -top-gutter-lg -left-gutter-lg" aria-hidden="true">
+            <svg viewBox="0 0 120 120" class="w-full h-full p-gutter-xs">
+              <defs>
+                <path id="stamp-about-v3" d="M 60, 60 m -42, 0 a 42,42 0 1,1 84,0 a 42,42 0 1,1 -84,0"></path>
+              </defs>
+              <text fill="#390C0E" font-size="9.5" font-weight="600" letter-spacing="2.4" font-family="Manrope, sans-serif">
+                <textPath href="#stamp-about-v3">VIAJES ✦ HISTORIAS ✦ NEGOCIOS ✦ </textPath>
+              </text>
+              <text x="60" y="65" text-anchor="middle" fill="#390C0E" font-size="18" font-family="Fraunces, serif">✳</text>
+            </svg>
+          </div>
+        </div>
+
+        <div class="col-span-12 lg:col-span-6 lg:col-start-7 lg:pl-gutter-lg flex flex-col gap-gutter-lg">
+          <div class="flex items-center gap-gutter-sm border-b border-deep-wine/20 pb-gutter-sm text-deep-wine">
+            <span aria-hidden="true" class="text-title-lg">✦</span>
+            <span data-design-text-token="label-md" class="font-body text-label-md uppercase tracking-widest">SOBRE MÍ</span>
+          </div>
+
+          <h2 class="font-headline text-display-lg text-deep-wine text-balance" style="font-size: 4.4rem; line-height: 1.08;">
+            <span data-design-text-token="display-lg">¡Hola, soy Pao!</span>
+          </h2>
+
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-soft-black text-pretty max-w-prose">
+            Soy emprendedora, viajera y curiosa por naturaleza. Creo en las experiencias que nos transforman, en las ideas que se convierten en oportunidades y en disfrutar cada paso del camino.
+          </p>
+
+          <div class="pt-gutter-sm">
+            <a href="#sobre-mi" class="inline-flex items-center gap-gutter-sm text-deep-wine border-b border-deep-wine pb-gutter-xs hover:opacity-75 transition-opacity duration-state-change">
+              <span data-design-text-token="label-lg" class="text-label-lg">Conoce un poquito más de mí ↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PB-01.05 — The Shop -->
+    <section id="shop" class="w-full bg-surface-container text-soft-black py-section-lg">
+      <div class="max-w-7xl mx-auto px-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-12 gap-gutter-lg items-end border-b border-deep-wine/15 pb-gutter-xl">
+          <div class="col-span-12 lg:col-span-7 flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm text-deep-wine">
+              <span aria-hidden="true" class="text-title-lg">✦</span>
+              <span data-design-text-token="label-md" class="font-body text-label-md uppercase tracking-widest">SHOP</span>
+            </div>
+            <h2 class="font-headline text-display-lg text-deep-wine text-balance">
+              <span data-design-text-token="display-lg">Para tu próxima aventura.</span>
+            </h2>
+          </div>
+          <div class="col-span-12 lg:col-span-5 lg:text-right flex flex-col lg:items-end gap-gutter-md">
+            <p class="font-body text-body-lg text-on-surface-variant text-pretty max-w-md">
+              <span data-design-text-token="body-lg">Guías, recursos y esenciales para descubrir el mundo a tu manera</span>
+            </p>
+            <a href="#shop" class="inline-flex items-center gap-gutter-sm text-deep-wine border-b border-deep-wine pb-gutter-xs hover:opacity-75 transition-opacity duration-state-change">
+              <span data-design-text-token="label-lg" class="text-label-lg">Explora la tienda ↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-12 gap-gutter-xl items-stretch">
+          <a href="#producto-destacado" data-component-id="card-shop-guides" data-component-type="card" data-component-variant="interactive" class="col-span-12 lg:col-span-7 group flex flex-col bg-warm-ivory rounded-sm overflow-hidden transition-colors duration-state-change hover:bg-butter-yellow focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+            <div class="aspect-[4/5] w-full overflow-hidden bg-surface-container-low relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDWis0On5qsgxVu0mroau3mzGMFkh5PbUAKWkdLUiW1uHGN9Qic5FguBM3TfzbjxEMdez80iAHESsS_P7Quv-T3gvB1VBMmw4r2JR714zGR-Xuj9KByL1WXSaHt9S8x1x0J6wqrUME1sB4OXzu8ejfVZjaaS_vG416xbbCoinUw51qdCQBZ4KP-GBtOm-wY6vW8fuWZ_jcSwpiVbZuBqwEV3xX_ovMQwvLIXgjcVbedUXKp8aJef1Dguw6N" alt="Travel Guides — Guías digitales de viaje" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+              <div class="absolute top-gutter-md right-gutter-md bg-deep-wine text-butter-yellow px-gutter-md py-gutter-xs rounded-sm">
+                <span data-design-text-token="label-md" class="font-body text-label-md uppercase tracking-widest">Disponible</span>
+              </div>
+            </div>
+            <div class="p-gutter-xl flex flex-col justify-between gap-gutter-md flex-1">
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-deep-wine">Travel Guides</h3>
+                <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant">Guías digitales para descubrir nuevos destinos y vivir experiencias auténticas</p>
+              </div>
+              <div class="pt-gutter-xs">
+                <span class="inline-flex items-center gap-gutter-sm text-deep-wine border-b border-deep-wine pb-gutter-xs group-hover:opacity-75 transition-opacity duration-state-change">
+                  <span data-design-text-token="label-lg" class="font-body text-label-lg">Explorar guías ↗</span>
+                </span>
+              </div>
+            </div>
+          </a>
+
+          <div class="col-span-12 lg:col-span-5 flex flex-col gap-gutter-xl justify-between">
+            <article data-component-id="card-shop-essentials" data-component-type="card" data-component-variant="interactive" class="group flex flex-col bg-deep-wine text-white rounded-sm overflow-hidden flex-1">
+              <div class="aspect-[4/3] w-full overflow-hidden bg-surface-container-low relative">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBAkvRU2KULmSbtznGQJDQU2OyaLxMahleT8FI_Qd2I835fKnBGqlau6FW-hMf3K1DGpRNZTAWIFJbRL5eGIT1LeVwcssE5mDATlPayxudj7rjeRhSYC-yughyFMRd05rp91TS8NyX-s0s-0eH7FUh3GLxnDxGvZVlPjdi17vhLvKXjnv_K65d1uEYHiaHmb7CAyJ7ErH5Yridt7yWpogG3t0myI5q6H9l_3XcneYHT-Kx3x7xd5jVSNYmuP_BtzG8" alt="Travel Essentials — Bolsos y accesorios de viaje" class="w-full h-full object-cover">
+                <div class="absolute top-gutter-md right-gutter-md bg-deep-wine text-butter-yellow px-gutter-md py-gutter-xs rounded-sm">
+                  <span data-design-text-token="label-md" class="font-body text-label-md uppercase tracking-widest">Próximamente</span>
+                </div>
+              </div>
+              <div class="p-gutter-lg flex-1 flex flex-col justify-center items-start gap-gutter-xs">
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-white">Travel Essentials</h3>
+                <p data-design-text-token="body-md" class="text-body-md text-warm-ivory">Bolsos y accesorios para acompañarte en cada aventura</p>
+              </div>
+            </article>
+
+            <article data-component-id="card-shop-lifestyle" data-component-type="card" data-component-variant="interactive" class="group flex flex-col bg-butter-yellow text-deep-wine rounded-sm overflow-hidden flex-1">
+              <div class="aspect-[4/3] w-full overflow-hidden bg-surface-container-low relative">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAU0GGtmGEcqyEZVycbLuYzVuBXdTE0B8BskXG1Go6ytrE4PhfBTYp5AQhYybAgziNl3P_44ei3F52PkP-1BFiEQVNVmHlt7pjnGQUtJZ_ngBvcEum5CxSZA5vtlDwB8PKILBBYOjyp-0uzqGkIXTuZ32DmOH38c_G2rzm8z3F1YNClofmcqnjbJNbstMzV3a3TdXdjknEKV3afF-OB82x3gjwi265J8msveAo-UL5FjowtNlZKV7NrITIMsmr-EObO" alt="Everyday Lifestyle — Termos y productos de uso cotidiano" class="w-full h-full object-cover">
+                <div class="absolute top-gutter-md right-gutter-md bg-deep-wine text-butter-yellow px-gutter-md py-gutter-xs rounded-sm">
+                  <span data-design-text-token="label-md" class="font-body text-label-md uppercase tracking-widest">Próximamente</span>
+                </div>
+              </div>
+              <div class="p-gutter-lg flex-1 flex flex-col justify-center items-start gap-gutter-xs">
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-deep-wine">Everyday Lifestyle</h3>
+                <p data-design-text-token="body-md" class="text-body-md text-deep-wine/85">Pequeños esenciales para disfrutar el día a día</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PB-01.06 — Producto destacado -->
+    <section id="producto-destacado" class="w-full bg-butter-yellow text-deep-wine py-section-lg overflow-hidden">
+      <div class="max-w-7xl mx-auto px-gutter-xl grid grid-cols-12 gap-gutter-xl items-center">
+        <div class="col-span-12 lg:col-span-5 flex flex-col gap-6">
+          <div class="flex items-center gap-gutter-sm border-b border-deep-wine/20 pb-gutter-sm">
+            <span aria-hidden="true" class="text-title-lg">✦</span>
+            <span data-design-text-token="label-md" class="font-body text-label-md uppercase tracking-widest">GUÍA DESTACADA</span>
+          </div>
+
+          <div class="flex flex-col gap-3">
+            <h2 class="font-headline text-display-lg text-deep-wine text-balance leading-[0.95] pb-0 mb-0">
+              <span data-design-text-token="display-lg">New York Travel Guide</span>
+            </h2>
+
+            <div class="flex flex-col gap-3 max-w-prose">
+              <p class="font-headline text-headline-sm text-deep-wine">
+                <span data-design-text-token="headline-sm">Nueva York, a tu manera.</span>
+              </p>
+              <p class="font-body text-body-lg text-deep-wine/90 text-pretty">
+                <span data-design-text-token="body-lg">Rincones especiales, recomendaciones y experiencias para organizar tu viaje y disfrutar la ciudad a tu propio ritmo.</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-md border-y border-deep-wine/20 py-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-body text-label-md uppercase tracking-wider opacity-75">Edición</span>
+              <span data-design-text-token="title-md" class="font-body text-title-md">SoHo · West Village · Uptown</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-body text-label-md uppercase tracking-wider opacity-75">Formato</span>
+              <span data-design-text-token="title-md" class="font-body text-title-md">Guía digital en PDF</span>
+            </div>
+          </div>
+
+          <div class="pt-gutter-xs">
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary px-gutter-lg py-gutter-md rounded-sm font-body hover:bg-deep-wine/90 transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+              <span data-design-text-token="label-lg" class="text-label-lg">Explora la guía ↗</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="col-span-12 lg:col-span-6 lg:col-start-7 py-4">
+          <div class="relative bg-warm-ivory p-[7px]" style="box-shadow: 0 18px 42px -12px rgba(57, 12, 14, 0.16), 0 4px 12px -2px rgba(57, 12, 14, 0.06);">
+            <!-- Top-left semi-transparent beige washi tape -->
+            <div aria-hidden="true" class="absolute -top-3.5 -left-7 w-28 h-7 -rotate-[28deg] z-10 pointer-events-none" style="background-color: rgba(236, 224, 198, 0.78); background-image: repeating-linear-gradient(90deg, rgba(255,255,255,0.16) 0px, rgba(255,255,255,0.16) 2px, transparent 2px, transparent 5px); box-shadow: 0 2px 6px rgba(57, 12, 14, 0.08); clip-path: polygon(2% 0%, 98% 2%, 100% 18%, 97% 35%, 100% 52%, 98% 72%, 100% 90%, 97% 100%, 3% 98%, 0% 82%, 2% 60%, 0% 38%, 3% 16%);"></div>
+
+            <div class="aspect-[4/3] w-full overflow-hidden rounded-none bg-warm-ivory">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBPFUoxixco3blWx7TkP2E4yS0NytKTUhPxN1dR_8NQRdPocjbJCjU9XTwujpmwXNsdBH7OHlKjDT16Hhtm6WjcELu3jPOLfyOc5vtHWoxLF1uqxcvdHPYB1-PmJTqQREg4svOwMSEW_LtQrs5ut8EX_JOXcMXhT5J_IjtmfhD2uBly-PHZkk41k5ZzYPgns3RR892w6EHvvS5V5sWWJo_JPYM5u2PDcm0s8b3A1TwsRZsjL_r15l3n1A0rFYY" alt="Tablet mostrando la portada digital de New York Travel Guide por Pao Barzallo" class="w-full h-full object-cover">
+            </div>
+
+            <!-- Bottom-right smaller wine & cream patterned washi tape -->
+            <div aria-hidden="true" class="absolute -bottom-3 -right-5 w-20 h-6 -rotate-[24deg] z-10 pointer-events-none" style="background-color: rgba(246, 242, 235, 0.88); background-image: repeating-linear-gradient(-45deg, rgba(57, 12, 14, 0.72) 0px, rgba(57, 12, 14, 0.72) 2.5px, rgba(246, 242, 235, 0.92) 2.5px, rgba(246, 242, 235, 0.92) 7px); box-shadow: 0 2px 6px rgba(57, 12, 14, 0.1); clip-path: polygon(2% 0%, 98% 2%, 100% 20%, 97% 40%, 100% 60%, 98% 80%, 100% 95%, 97% 100%, 3% 98%, 0% 80%, 2% 58%, 0% 36%, 3% 15%);"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PB-01.07 — Asesorías -->
+    <section id="asesorias" class="w-full bg-deep-wine text-white py-section-lg">
+      <div class="max-w-7xl mx-auto px-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-12 gap-gutter-lg items-end border-b border-warm-ivory/20 pb-gutter-xl">
+          <div class="col-span-12 lg:col-span-9 flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm text-butter-yellow">
+              <span aria-hidden="true" class="text-title-lg">✦</span>
+              <span data-design-text-token="label-md" class="font-body text-label-md uppercase tracking-widest">ASESORÍAS PERSONALIZADAS</span>
+            </div>
+            <h2 class="font-headline text-display-lg text-butter-yellow text-balance">
+              <span data-design-text-token="display-lg">Construyamos nuevas posibilidades.</span>
+            </h2>
+          </div>
+          <div class="col-span-12 lg:col-span-3 lg:text-right">
+            <span aria-hidden="true" class="font-headline text-display-lg text-butter-yellow">✦</span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-12 gap-gutter-xl items-center">
+          <div class="col-span-12 lg:col-span-5 flex flex-col gap-gutter-lg">
+            <p class="font-headline text-headline-md text-butter-yellow text-pretty">
+              <span data-design-text-token="headline-md">Ideas, experiencias y estrategias para dar el siguiente paso.</span>
+            </p>
+
+            <p class="font-body text-body-lg text-warm-ivory/90 text-pretty max-w-prose">
+              <span data-design-text-token="body-lg">Un espacio para compartir conocimientos, resolver tus dudas y acompañarte a transformar tus ideas en nuevas oportunidades.</span>
+            </p>
+
+            <p class="font-body text-label-md uppercase tracking-widest text-butter-yellow/90">
+              <span data-design-text-token="label-md">Sesiones virtuales y presenciales</span>
+            </p>
+
+            <div class="pt-gutter-xs">
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm bg-secondary text-on-secondary px-gutter-lg py-gutter-md rounded-sm font-body hover:bg-butter-yellow/90 transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary">
+                <span data-design-text-token="label-lg" class="text-label-lg">Explora mis asesorías ↗</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="col-span-12 lg:col-span-7">
+            <div class="bg-warm-ivory p-[6px]" style="box-shadow: 0 20px 44px -12px rgba(0, 0, 0, 0.38), 0 4px 12px -2px rgba(0, 0, 0, 0.22);">
+              <div class="aspect-[16/10] w-full overflow-hidden rounded-none bg-soft-black">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC7m0bKHhfnffsme2RbNBC7BjANIdtze08hIxyyJPWe6mvn1CibATm0y745XN4QTIwHE9oSrhBD2lwQ-xR7JPvp2xDRPiwqw6HyW36Gdq7CYx1zL7q5vpr47yr0pAqF2ji5poetB0c-7RSodemQ8Gj1lmrGF7C-F177SutygIrON_Y51STON99krjyFm12oV_fU4ZdpFxd6mT69w-_P-G05qhXcO-_sxdPDu-js70EF721M1nwnPstUdQ" alt="Paola Barzallo trabajando con su laptop y libreta en una terraza de café" class="w-full h-full object-cover scale-110">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PB-01.08 — The Pao Journal -->
+    <section id="journal" class="w-full bg-warm-ivory text-soft-black py-section-lg">
+      <div class="max-w-7xl mx-auto px-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md border-b border-deep-wine/15 pb-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-body text-label-md uppercase tracking-widest text-deep-wine">04 / The Pao Journal · Diario Visual</span>
+            <h2 class="font-headline text-display-lg text-deep-wine text-balance">
+              <span data-design-text-token="display-lg">Postales de mi mundo.</span>
+            </h2>
+          </div>
+
+          <a href="#instagram" class="inline-flex items-center gap-gutter-sm text-deep-wine border-b border-deep-wine pb-gutter-xs hover:opacity-75 transition-opacity duration-state-change self-start md:self-auto">
+            <span data-design-text-token="label-lg" class="text-label-lg">Sígueme en Instagram ↗</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-12 gap-gutter-xl items-start">
+          <figure class="col-span-6 md:col-span-3 flex flex-col gap-gutter-sm">
+            <div class="aspect-[3/4] w-full overflow-hidden rounded-sm bg-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrATu-dtMQYKNvF2EnZRQxbl6Ibv_Kv8q4ii0SJUMq30gDk3jFHDuqWb_VHEhNym4zxoEGZYFY9E_lRGk9pPm_xC6TSXn_c3qETqpCGVRbQFQKt0cPrvj6uGJ1NJFF9g0raOod2go5A04KfRZHkGLJ38h2dEATooj8wJDcgN8xGSM9vZB0qf_d2YdvDyy3EIhxQ1gZMziZtz6ILmqz-Oa4CE2BF8goOLTIozZuvy-jvVwcnp57j3i1DE9w" alt="Postal de café en París" class="w-full h-full object-cover">
+            </div>
+            <figcaption class="flex items-center justify-between text-deep-wine pt-gutter-xs border-t border-deep-wine/15">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm">Mañanas en París</span>
+              <span data-design-text-token="label-md" class="font-body text-label-md">01</span>
+            </figcaption>
+          </figure>
+
+          <figure class="col-span-6 md:col-span-3 md:pt-gutter-xl flex flex-col gap-gutter-sm">
+            <div class="aspect-square w-full overflow-hidden rounded-sm bg-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBjwcycKxbjHPhddcBur6tb6VWiyx8yiD6YpQxY0RaN8PEUddPZfhjvKnxlCrp6Z2_kZSvamgbs2CAna87I3UIuK-xzKYPxi_5Of5ALpz8uXdGhWWtWW70h0xP98cbzfrxEemEMrsMsDcjRMGmmPosQM5J-hLKbon7TS2SIpNRSBe0z9xH5kPecEsGRfk2J1hjo5lj1L2nXOBmbYJDzrOBbJqlM9tY-zFPmtl3TNv5zdNP5BcRJtUlwjuL2" alt="Maleta de cabina y pasaporte antes de despegar" class="w-full h-full object-cover">
+            </div>
+            <figcaption class="flex items-center justify-between text-deep-wine pt-gutter-xs border-t border-deep-wine/15">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm">Próximo embarque</span>
+              <span data-design-text-token="label-md" class="font-body text-label-md">02</span>
+            </figcaption>
+          </figure>
+
+          <figure class="col-span-6 md:col-span-3 flex flex-col gap-gutter-sm">
+            <div class="aspect-[4/3] w-full overflow-hidden rounded-sm bg-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA5vHSbwTVp1nWzbHz1Sf2krkhFuGQQXvFSgSLtzUP-V4oiuj7HzQQcYSmzxCKbiU8A4GfzYcU-xYmyTZ4MjOd3aetvgVTIjxpfshLXiApoCBz3cYXVkTDGJZqyyC48_ElzYigaPvVQTiHLtxdi5mxd2UWxshRVTZkz32oR5XvU8q-ZHTgCbPJif21HQ0p-PGkXqShRvYXpUFo-m6YruSU68VqA7g9i1JLNkW3HzPIiHbuF3UNyWdYO4z1SGA" alt="Escritorio creativo con libreta y matcha" class="w-full h-full object-cover">
+            </div>
+            <figcaption class="flex items-center justify-between text-deep-wine pt-gutter-xs border-t border-deep-wine/15">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm">Notas &amp; matcha</span>
+              <span data-design-text-token="label-md" class="font-body text-label-md">03</span>
+            </figcaption>
+          </figure>
+
+          <figure class="col-span-6 md:col-span-3 md:pt-gutter-lg flex flex-col gap-gutter-sm">
+            <div class="aspect-[3/4] w-full overflow-hidden rounded-sm bg-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCgVx6AIrOZ4wHvkLdaWylEUxXDJsNUYaTplLFdMs2TVaI1ZVnzupQXAHujzVhlS3uEoHAdaGAzeKT6OnQJoJXg_NRrTU_I-Ss0zj1cTK-15jxSZ2WlrIGZ6mNHNHlOh9FTpM2bJt8pqlqVv3ebACfIVEEufYrZ9UgXOfzqSMr-9UvV9WHpsCS2lfhZooXUR2U9smJtYvO1lz7weiC_Oqbq5pJ2W0S138gzeSCi8ni5yZi33x0OrTa5" alt="Atardecer en West Village, Nueva York" class="w-full h-full object-cover">
+            </div>
+            <figcaption class="flex items-center justify-between text-deep-wine pt-gutter-xs border-t border-deep-wine/15">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm">West Village, NYC</span>
+              <span data-design-text-token="label-md" class="font-body text-label-md">04</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- PB-01.09 — Newsletter -->
+    <section id="newsletter" class="w-full bg-butter-yellow text-deep-wine py-section-lg border-t border-deep-wine/15">
+      <div class="max-w-7xl mx-auto px-gutter-xl grid grid-cols-12 gap-gutter-xl items-center">
+        <div class="col-span-12 lg:col-span-7 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span aria-hidden="true" class="text-headline-sm">✦</span>
+            <span data-design-text-token="label-md" class="font-body text-label-md uppercase tracking-widest">Cartas desde el camino</span>
+          </div>
+          <h2 class="font-headline text-display-lg text-deep-wine text-balance">
+            <span data-design-text-token="display-lg">Let&#39;s keep in touch.</span>
+          </h2>
+          <p class="font-body text-body-lg text-deep-wine/90 text-pretty max-w-lg">
+            <span data-design-text-token="body-lg">Destinos, inspiración, recursos y novedades directamente en tu correo.</span>
+          </p>
+        </div>
+
+        <div class="col-span-12 lg:col-span-5">
+          <form class="w-full flex flex-col sm:flex-row sm:items-center gap-gutter-sm bg-warm-ivory p-gutter-sm rounded-sm border border-deep-wine/20" onsubmit="event.preventDefault();">
+            <label class="sr-only" for="newsletter-email-v3">Correo electrónico</label>
+            <input id="newsletter-email-v3" type="email" required placeholder="tu@correo.com" class="flex-1 bg-transparent border-0 text-soft-black placeholder:text-on-surface-variant/60 px-gutter-md py-gutter-md text-body-md focus:ring-0 outline-none">
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary px-gutter-lg py-gutter-md rounded-sm font-body hover:bg-deep-wine/90 transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary shrink-0">
+              <span data-design-text-token="label-lg" class="text-label-lg">Suscribirme ↗</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PB-01.10 — Footer -->
+  <footer id="contacto" class="w-full bg-deep-wine text-white pt-section-lg pb-section-sm">
+    <div class="max-w-7xl mx-auto px-gutter-xl flex flex-col gap-gutter-xl">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-section-sm border-b border-warm-ivory/20">
+        <div class="md:col-span-5 flex flex-col gap-gutter-md">
+          <p class="font-headline text-headline-md text-butter-yellow text-balance">
+            <span data-design-text-token="headline-md">Viajes, negocios y una vida llena de posibilidades.</span>
+          </p>
+          <p class="font-body text-body-sm text-warm-ivory/80 max-w-sm">
+            <span data-design-text-token="body-sm">hola@paobarzallo.com</span>
+          </p>
+        </div>
+
+        <div class="md:col-span-3 md:col-start-7 flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-md" class="font-body text-label-md uppercase tracking-widest text-butter-yellow">Explorar</span>
+          <a href="#sobre-mi" class="font-body text-body-md text-warm-ivory hover:text-butter-yellow transition-colors duration-state-change">Sobre mí</a>
+          <a href="#shop" class="font-body text-body-md text-warm-ivory hover:text-butter-yellow transition-colors duration-state-change">Shop</a>
+          <a href="#asesorias" class="font-body text-body-md text-warm-ivory hover:text-butter-yellow transition-colors duration-state-change">Asesorías</a>
+          <a href="#contacto" class="font-body text-body-md text-warm-ivory hover:text-butter-yellow transition-colors duration-state-change">Contacto</a>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-md" class="font-body text-label-md uppercase tracking-widest text-butter-yellow">Conectar</span>
+          <a href="#instagram" class="font-body text-body-md text-warm-ivory hover:text-butter-yellow transition-colors duration-state-change">Instagram ↗</a>
+          <a href="#tiktok" class="font-body text-body-md text-warm-ivory hover:text-butter-yellow transition-colors duration-state-change">TikTok ↗</a>
+        </div>
+      </div>
+
+      <div class="py-gutter-md text-center">
+        <p class="font-headline text-display-hero wordmark-monumental text-butter-yellow w-full">
+          <span data-design-text-token="display-hero">Pao Barzallo.</span>
+        </p>
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md text-warm-ivory/75 pt-gutter-md border-t border-warm-ivory/15">
+        <span data-design-text-token="body-sm" class="font-body text-body-sm">© 2026 Pao Barzallo. Todos los derechos reservados.</span>
+        <div class="flex items-center gap-gutter-lg">
+          <a href="#privacidad" class="font-body text-body-sm hover:text-butter-yellow transition-colors duration-state-change">Políticas de privacidad</a>
+          <a href="#terminos" class="font-body text-body-sm hover:text-butter-yellow transition-colors duration-state-change">Términos y condiciones</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var header = document.getElementById('site-header');
+      var wordmark = document.getElementById('header-wordmark');
+      if (!header) return;
+      function updateHeader() {
+        if (window.scrollY > 48) {
+          header.classList.remove('text-warm-ivory');
+          header.classList.add('bg-warm-ivory', 'text-deep-wine', 'border-b', 'border-deep-wine/15');
+          if (wordmark) {
+            wordmark.classList.remove('text-butter-yellow');
+            wordmark.classList.add('text-deep-wine');
+          }
+        } else {
+          header.classList.add('text-warm-ivory');
+          header.classList.remove('bg-warm-ivory', 'text-deep-wine', 'border-b', 'border-deep-wine/15');
+          if (wordmark) {
+            wordmark.classList.add('text-butter-yellow');
+            wordmark.classList.remove('text-deep-wine');
+          }
+        }
+      }
+      window.addEventListener('scroll', updateHeader, { passive: true });
+      updateHeader();
+    })();
+  </script>
+
+
+</body></html>

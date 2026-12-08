@@ -19,6 +19,20 @@
   --color-clay-500: #bd6047;
   --color-clay-600: #a94f38;
   --color-olive-600: #66704a;
+
+  /* Demo Pao Barzallo — paleta aislada de la propuesta */
+  --font-pao-display: "Fraunces", Georgia, serif;
+  --font-pao-body: "Manrope", system-ui, sans-serif;
+
+  --color-pao-wine: #390c0e;
+  --color-pao-butter: #f8e8a0;
+  --color-pao-peach: #fed8a8;
+  --color-pao-ivory: #f6f2eb;
+  --color-pao-ink: #282322;
+  --color-pao-muted: #524342;
+  --color-pao-line: #d7c1c0;
+  --color-pao-surface: #ffffff;
+  --color-pao-surface-low: #f4f0e9;
 }
 
 :root {
