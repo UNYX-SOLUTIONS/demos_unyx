@@ -34,10 +34,14 @@ export function DemoHeader() {
       <div className="mx-auto flex h-20 w-full max-w-7xl items-center justify-between gap-6 px-6">
         <a
           href="#inicio"
-          className={`font-pao-display text-2xl tracking-tight transition-colors ${
-            solid ? "text-pao-wine" : "text-pao-butter"
+          className={`pao-header-wordmark font-pao-display text-2xl tracking-tight transition-colors ${
+            open ? "pao-header-wordmark--visible" : ""
+          } ${solid ? "text-pao-wine" : "text-pao-butter"} ${
+            open || scrolled ? "pointer-events-auto" : "pointer-events-none"
           }`}
           aria-label="Pao Barzallo, ir al inicio"
+          aria-hidden={!open && !scrolled}
+          tabIndex={open || scrolled ? 0 : -1}
         >
           Pao Barzallo.
         </a>

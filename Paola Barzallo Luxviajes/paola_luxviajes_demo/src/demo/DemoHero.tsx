@@ -4,24 +4,22 @@ export function DemoHero() {
   return (
     <section
       id="inicio"
-      className="relative flex min-h-[100svh] w-full flex-col justify-center overflow-hidden bg-pao-wine pb-8 pt-24 lg:min-h-[1024px]"
+      className="relative flex min-h-[100svh] w-full flex-col justify-start overflow-hidden bg-pao-wine pb-8 pt-24 lg:justify-center"
     >
       <img
         src="/pao/hero-cafe.jpg"
         alt="Paola Barzallo en un retrato cálido de cafetería"
-        className="pao-hero-photo pointer-events-none absolute bottom-0 left-0 select-none"
+        className="pao-hero-photo pointer-events-none select-none"
       />
 
       <div
-        className="absolute inset-0 z-[1] bg-gradient-to-t from-pao-wine via-pao-wine/35 to-transparent lg:hidden"
+        className="absolute inset-0 z-[1] bg-gradient-to-b from-pao-wine via-pao-wine/55 to-transparent lg:hidden"
         aria-hidden="true"
       />
 
-      <div className="absolute inset-x-0 bottom-0 z-[2] h-7 bg-pao-peach" aria-hidden="true" />
-
       <div className="relative z-10 w-full px-6 lg:px-0">
         <div className="pao-hero-content flex flex-col items-start gap-6">
-          <div className="relative w-full">
+          <div className="pao-hero-wordmark relative w-full">
             <h1 className="pao-hero-title font-pao-display text-pao-butter">
               Pao
               <br />
