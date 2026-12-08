@@ -18,11 +18,14 @@ export interface PricingService {
 }
 
 export interface InvestmentComputation {
-  recurring: number;
-  project: number;
-  installment: number;
-  first3: number;
-  from4: number;
+  oneTime: number;
+  monthlyRecurring: number;
+  regularRecurring: number;
+  bundleActive: boolean;
+  savingsMonth: number;
+  savingsYear: number;
+  initialPayment: number;
+  deliveryPayment: number;
   firstYear: number;
   nextYear: number;
 }

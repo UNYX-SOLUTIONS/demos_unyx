@@ -9,10 +9,13 @@ export const PENDING_CONDITIONS = [
 
 export const COMMERCIAL_CONDITIONS = [
   "Todos los valores están expresados en USD y no incluyen IVA.",
-  "La optimización de Kommo es un proyecto único de $600 + IVA, diferido en tres cuotas de $200 + IVA.",
-  "Las cuotas no determinan la duración del proyecto.",
-  "El Departamento Tecnológico Externo tiene un valor de $250/mes + IVA.",
+  "La optimización de Kommo es una inversión única de $400 + IVA, no recurrente.",
+  "La optimización de Kommo se abona 50 % al inicio del trabajo ($200 + IVA) y 50 % contra entrega y finalización del trabajo ($200 + IVA).",
+  "El Departamento Tecnológico Externo tiene un valor de $300/mes + IVA.",
   "UNYX TRAVEL tiene un valor de $300/mes + IVA, sin costo de implementación.",
+  "Al contratar conjuntamente el Departamento Tecnológico Externo y UNYX TRAVEL, la inversión mensual es de $550 + IVA (precio regular $600 + IVA).",
+  "El precio preferencial del Plan Integral se aplica automáticamente mientras ambos servicios recurrentes estén seleccionados.",
+  "El Plan Integral no modifica el valor ni el pago del proyecto de Kommo.",
   "No se cobra por incorporar usuarios internos a UNYX TRAVEL.",
   "Las licencias de terceros mantienen sus propias condiciones.",
 ] as const;

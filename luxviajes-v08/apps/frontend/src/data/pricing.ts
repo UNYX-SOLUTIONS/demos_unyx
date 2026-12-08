@@ -8,9 +8,9 @@ export const SERVICES: PricingService[] = [
     shortName: "Kommo",
     description:
       "Procesos claros, prioridades y seguimiento comercial para que el CRM sostenga la operación.",
-    price: 600,
+    price: 400,
     cadence: "project",
-    priceLabel: "$600 + IVA",
+    priceLabel: "$400 + IVA",
     bullets: [
       "Tres procesos: comercial, viajes y visas.",
       "Reglas de recurrencia, tareas y recontacto.",
@@ -24,9 +24,9 @@ export const SERVICES: PricingService[] = [
     shortName: "Acompañamiento",
     description:
       "Un equipo especializado que asegura la continuidad tecnológica y brinda soporte operativo.",
-    price: 250,
+    price: 300,
     cadence: "monthly",
-    priceLabel: "$250/mes + IVA",
+    priceLabel: "$300/mes + IVA",
     bullets: [
       "Administración de CRM, n8n e integraciones.",
       "Soporte remoto y continuidad operativa.",
@@ -54,7 +54,10 @@ export const SERVICES: PricingService[] = [
 
 export const PRICING_NOTES = [
   "Valores en USD más IVA.",
-  "Las cuotas del proyecto no determinan su duración.",
+  "La optimización de Kommo es una inversión única, no recurrente.",
+  "El proyecto se abona 50 % al inicio y 50 % contra entrega.",
+  "El Plan Integral aplica cuando se contratan juntos el Departamento Tecnológico Externo y UNYX TRAVEL.",
+  "El descuento del Plan Integral no aplica al proyecto de Kommo.",
   "Las licencias de terceros, incluido Kommo, mantienen sus propias condiciones.",
   "UNYX TRAVEL no cobra por incorporar usuarios internos.",
 ] as const;

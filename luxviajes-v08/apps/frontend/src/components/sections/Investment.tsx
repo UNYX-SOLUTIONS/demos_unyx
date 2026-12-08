@@ -5,6 +5,7 @@ import {
   Info,
   ReceiptText,
   ShieldCheck,
+  Sparkles,
   UserRound,
 } from "lucide-react";
 
@@ -15,8 +16,10 @@ import { Container } from "@/components/ui/Container";
 import { IconBubble } from "@/components/ui/IconBubble";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import {
+  HIRING_BUNDLE_NOTE,
   HIRING_COMPARISON,
   HIRING_NOTE,
+  HIRING_PLAN,
   MOGU_DATA,
   MOGU_NOTES,
   MOGU_ROWS,
@@ -24,6 +27,7 @@ import {
 import { COMMERCIAL_CONDITIONS, PENDING_CONDITIONS, SCOPE_EXCLUSIONS } from "@/data/conditions";
 import { PRICING_NOTES, SERVICES } from "@/data/pricing";
 import type { InvestmentComputation, ServiceSelection } from "@/types";
+import { BUNDLE_PRICE, BUNDLE_REGULAR_PRICE } from "@/utils/investment";
 import { formatPercent, formatUsd } from "@/utils/format";
 import { cn } from "@/utils/cn";
 
@@ -124,7 +128,7 @@ function PricingCard({
           </span>
           <span className={cn("mt-0.5 block text-[9px]", dark ? "text-slate-500" : "text-muted-2")}>
             {service.cadence === "project"
-              ? "Proyecto único · 3 cuotas de $200 + IVA"
+              ? "Inversión única · 50 % inicio y 50 % contra entrega"
               : "Servicio recurrente mensual"}
           </span>
         </span>
@@ -138,6 +142,56 @@ function PricingCard({
         </span>
       </span>
     </button>
+  );
+}
+
+function PlanIntegralBanner({ active }: { active: boolean }) {
+  const savingsMonth = BUNDLE_REGULAR_PRICE - BUNDLE_PRICE;
+
+  return (
+    <div
+      className={cn(
+        "mt-3 flex flex-col gap-3 rounded-2xl border p-4 sm:flex-row sm:items-center sm:justify-between",
+        active ? "border-primary/40 bg-primary-soft/60" : "border-line bg-mist"
+      )}
+    >
+      <div className="flex items-start gap-2.5">
+        <IconBubble icon={Sparkles} tone={active ? "blue" : "slate"} size="sm" />
+        <div>
+          <div className="flex flex-wrap items-center gap-2">
+            <p className="text-[9px] font-bold uppercase tracking-[0.16em] text-primary">
+              Plan Integral Luxviajes
+            </p>
+            <Badge tone={active ? "positive" : "neutral"}>
+              {active ? "Activo en tu selección" : "Se activa con ambos servicios"}
+            </Badge>
+          </div>
+          <p className="mt-1 font-display text-lg font-semibold text-brand">
+            Más capacidades. Una mejor inversión.
+          </p>
+          <p className="mt-0.5 max-w-xl text-[10px] leading-relaxed text-muted">
+            Contrata conjuntamente el Departamento Tecnológico Externo y UNYX TRAVEL y accede a una
+            tarifa preferencial de {formatUsd(BUNDLE_PRICE)} mensuales.
+          </p>
+        </div>
+      </div>
+
+      <div className="shrink-0">
+        <div className="flex items-baseline gap-2">
+          <span className="font-mono text-sm text-muted-2 line-through">
+            {formatUsd(BUNDLE_REGULAR_PRICE)}/mes
+          </span>
+          <span className="font-display text-2xl font-bold text-brand">
+            {formatUsd(BUNDLE_PRICE)}
+            <span className="ml-0.5 font-sans text-xs font-medium text-muted">/mes + IVA</span>
+          </span>
+        </div>
+        <p className="mt-0.5 text-right text-[9px] font-semibold text-emerald-700">
+          Ahorro {formatUsd(savingsMonth)}/mes · {formatUsd(savingsMonth * 12)}/año ·{" "}
+          {formatPercent((savingsMonth / BUNDLE_REGULAR_PRICE) * 100, 1)}
+        </p>
+      </div>
+    </div>
   );
 }
 
@@ -293,6 +347,21 @@ function HiringComparison() {
         </p>
       </div>
 
+      <div className="mt-3 rounded-xl border border-blue-200 bg-primary-soft p-3">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <p className="text-[9px] font-bold uppercase tracking-wide text-blue-900">
+            Plan Integral Luxviajes
+          </p>
+          <span className="font-mono text-sm font-semibold text-blue-950">
+            {formatUsd(HIRING_PLAN.bundle)}/mes + IVA
+          </span>
+        </div>
+        <p className="mt-1 text-[9px] leading-relaxed text-blue-900/80">{HIRING_BUNDLE_NOTE}</p>
+        <p className="mt-1.5 font-mono text-[10px] font-semibold text-blue-900">
+          + {formatUsd(HIRING_PLAN.differenceVsSalary)}/mes respecto al salario base de referencia
+        </p>
+      </div>
+
       <p className="mt-3 text-[9px] leading-relaxed text-muted">{HIRING_NOTE}</p>
 
       <div className="mt-3 flex items-start gap-2 border-t border-line pt-3">
@@ -337,6 +406,8 @@ export function Investment({
           ))}
         </div>
 
+        <PlanIntegralBanner active={totals.bundleActive} />
+
         <div className="mt-5 overflow-hidden rounded-2xl border border-ink-3 bg-ink text-white">
           <div className="grid gap-6 p-5 sm:p-6 lg:grid-cols-[1.1fr_.9fr] lg:items-center">
             <div>
@@ -346,7 +417,7 @@ export function Investment({
                     Configuración actual
                   </p>
                   <h3 className="mt-1 font-display text-xl font-semibold">
-                    Dos momentos de inversión.
+                    Dos conceptos de inversión.
                   </h3>
                 </div>
                 <Badge tone="dark">USD · sin IVA</Badge>
@@ -355,34 +426,45 @@ export function Investment({
               <div className="mt-5 grid grid-cols-2 gap-2">
                 <div className="rounded-xl border border-accent/30 bg-sky-400/10 p-3.5">
                   <p className="text-[9px] font-semibold uppercase tracking-wide text-slate-400">
-                    Primeros 3 meses
+                    Inversión única
                   </p>
-                  <p className="mt-1.5 font-display text-3xl font-bold text-white sm:text-4xl" data-testid="investment-first3">
-                    {formatUsd(totals.first3)}
-                    <span className="ml-1 font-sans text-xs font-medium text-slate-400">/mes</span>
+                  <p className="mt-1.5 font-display text-3xl font-bold text-white sm:text-4xl" data-testid="investment-oneTime">
+                    {formatUsd(totals.oneTime)}
+                    <span className="ml-1 font-sans text-xs font-medium text-slate-400">+ IVA</span>
                   </p>
-                  <p className="mt-1 text-[9px] text-slate-500">+ IVA</p>
+                  <p className="mt-1 text-[9px] text-slate-500">
+                    No recurrente · 50 % inicio y 50 % contra entrega
+                  </p>
                 </div>
                 <div className="rounded-xl border border-white/10 bg-white/5 p-3.5">
                   <p className="text-[9px] font-semibold uppercase tracking-wide text-slate-400">
-                    Desde el 4.º mes
+                    Inversión mensual recurrente
                   </p>
-                  <p className="mt-1.5 font-display text-3xl font-bold text-white sm:text-4xl" data-testid="investment-from4">
-                    {formatUsd(totals.from4)}
+                  <p className="mt-1.5 font-display text-3xl font-bold text-white sm:text-4xl" data-testid="investment-monthly">
+                    {formatUsd(totals.monthlyRecurring)}
                     <span className="ml-1 font-sans text-xs font-medium text-slate-400">/mes</span>
                   </p>
-                  <p className="mt-1 text-[9px] text-slate-500">+ IVA</p>
+                  <p className="mt-1 flex flex-wrap items-center gap-1.5 text-[9px] text-slate-500">
+                    <span>+ IVA</span>
+                    {totals.bundleActive ? (
+                      <>
+                        <span aria-hidden="true">·</span>
+                        <span className="line-through">{formatUsd(totals.regularRecurring)}/mes</span>
+                        <span className="font-semibold text-emerald-300">Plan Integral</span>
+                      </>
+                    ) : null}
+                  </p>
                 </div>
               </div>
 
               <div className="mt-4 flex flex-wrap gap-x-4 gap-y-1 border-t border-white/10 pt-3 text-[9px] text-slate-400">
                 <span>
-                  Inversión puntual:{" "}
-                  <strong className="font-semibold text-white">{formatUsd(totals.project)}</strong>
+                  Anticipo (50 %):{" "}
+                  <strong className="font-semibold text-white">{formatUsd(totals.initialPayment)}</strong>
                 </span>
                 <span>
-                  Cuotas:{" "}
-                  <strong className="font-semibold text-white">3 × {formatUsd(totals.installment)}</strong>
+                  Contra entrega (50 %):{" "}
+                  <strong className="font-semibold text-white">{formatUsd(totals.deliveryPayment)}</strong>
                 </span>
                 <span>
                   Primer año:{" "}
@@ -392,6 +474,12 @@ export function Investment({
                   Recurrente anual:{" "}
                   <strong className="font-semibold text-white">{formatUsd(totals.nextYear)}</strong>
                 </span>
+                {totals.bundleActive ? (
+                  <span>
+                    Ahorro anual:{" "}
+                    <strong className="font-semibold text-emerald-300">{formatUsd(totals.savingsYear)}</strong>
+                  </span>
+                ) : null}
               </div>
             </div>
 
@@ -448,7 +536,7 @@ export function Investment({
         <div className="mt-3 grid gap-3 lg:grid-cols-2">
           <Accordion
             title="Condiciones comerciales"
-            description="IVA, cuotas, licencias y usuarios internos."
+            description="IVA, modalidad de pago, licencias y usuarios internos."
           >
             <ul className="space-y-2">
               {COMMERCIAL_CONDITIONS.map((condition) => (
@@ -488,8 +576,8 @@ export function Investment({
 
         <p className="mt-4 flex items-start gap-1.5 text-[9px] leading-relaxed text-muted-2">
           <ShieldCheck className="mt-0.5 h-3 w-3 shrink-0 text-primary" aria-hidden="true" />
-          Los valores anuales son información secundaria. Las cuotas del proyecto no determinan su
-          duración y las licencias de terceros mantienen sus condiciones.
+          Los valores anuales son información secundaria. La inversión única no es recurrente y las
+          licencias de terceros mantienen sus condiciones.
         </p>
       </Container>
     </section>

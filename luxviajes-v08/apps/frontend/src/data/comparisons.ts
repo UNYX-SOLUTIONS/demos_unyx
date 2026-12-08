@@ -50,11 +50,19 @@ export const MOGU_NOTES = [
 
 export const HIRING_COMPARISON: HiringComparison = {
   salary: 525,
-  team: 250,
-  differenceMonth: 275,
-  differenceYear: 3300,
-  reductionPct: 52.4,
+  team: 300,
+  differenceMonth: 225,
+  differenceYear: 2700,
+  reductionPct: 42.9,
 };
 
+export const HIRING_PLAN = {
+  bundle: 550,
+  differenceVsSalary: 25,
+} as const;
+
 export const HIRING_NOTE =
-  "El salario base no incluye costos laborales adicionales. La comparación no asume equivalencia de funciones ni reemplazo de puestos.";
+  "El salario base no incluye costos laborales adicionales ni IVA. La comparación no asume equivalencia de funciones ni reemplazo de puestos, y los alcances son diferentes.";
+
+export const HIRING_BUNDLE_NOTE =
+  "El Plan Integral, por apenas $25 adicionales respecto al salario base de referencia, incorpora un equipo tecnológico multidisciplinario y una plataforma de gestión turística en desarrollo.";

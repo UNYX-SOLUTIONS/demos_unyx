@@ -82,20 +82,44 @@ export function SummaryModal({
       <div className="mt-3 grid grid-cols-2 gap-2">
         <div className="rounded-xl border border-blue-200 bg-primary-soft p-3">
           <p className="text-[8px] font-semibold uppercase tracking-wide text-blue-900/70">
-            Primeros 3 meses
+            Inversión única
           </p>
-          <p className="mt-1 font-display text-2xl font-bold text-blue-950" data-testid="summary-first3">
-            {formatUsd(totals.first3)}
-            <span className="ml-1 font-sans text-[10px] font-medium text-blue-900/60">/mes + IVA</span>
+          <p className="mt-1 font-display text-2xl font-bold text-blue-950" data-testid="summary-oneTime">
+            {formatUsd(totals.oneTime)}
+            <span className="ml-1 font-sans text-[10px] font-medium text-blue-900/60">+ IVA</span>
+          </p>
+          <p className="mt-1 text-[8px] leading-relaxed text-blue-900/70">
+            Inversión única · no recurrente
           </p>
         </div>
         <div className="rounded-xl border border-line bg-mist p-3">
           <p className="text-[8px] font-semibold uppercase tracking-wide text-muted-2">
-            Desde el 4.º mes
+            Inversión mensual recurrente
           </p>
-          <p className="mt-1 font-display text-2xl font-bold text-brand" data-testid="summary-from4">
-            {formatUsd(totals.from4)}
+          <p className="mt-1 font-display text-2xl font-bold text-brand" data-testid="summary-monthly">
+            {formatUsd(totals.monthlyRecurring)}
             <span className="ml-1 font-sans text-[10px] font-medium text-muted">/mes + IVA</span>
+          </p>
+          {totals.bundleActive ? (
+            <p className="mt-1 flex flex-wrap items-center gap-1.5 text-[8px] text-muted">
+              <span className="line-through">{formatUsd(totals.regularRecurring)}/mes</span>
+              <span className="font-semibold text-emerald-700">Plan Integral</span>
+            </p>
+          ) : null}
+        </div>
+      </div>
+
+      <div className="mt-2 grid grid-cols-2 gap-2">
+        <div className="rounded-lg border border-line bg-white p-2.5">
+          <p className="text-[8px] uppercase tracking-wide text-muted-2">Anticipo (50 %)</p>
+          <p className="mt-0.5 font-mono text-xs font-semibold text-brand">
+            {formatUsd(totals.initialPayment)} + IVA
+          </p>
+        </div>
+        <div className="rounded-lg border border-line bg-white p-2.5">
+          <p className="text-[8px] uppercase tracking-wide text-muted-2">Pago contra entrega (50 %)</p>
+          <p className="mt-0.5 font-mono text-xs font-semibold text-brand">
+            {formatUsd(totals.deliveryPayment)} + IVA
           </p>
         </div>
       </div>
@@ -108,12 +132,23 @@ export function SummaryModal({
           </p>
         </div>
         <div className="rounded-lg border border-line bg-white p-2.5">
-          <p className="text-[8px] uppercase tracking-wide text-muted-2">Anual posterior</p>
+          <p className="text-[8px] uppercase tracking-wide text-muted-2">Recurrente anual</p>
           <p className="mt-0.5 font-mono text-xs font-semibold text-brand">
             {formatUsd(totals.nextYear)} + IVA
           </p>
         </div>
       </div>
+
+      {totals.bundleActive ? (
+        <div className="mt-2 flex items-center justify-between gap-2 rounded-lg border border-emerald-200 bg-positive-soft px-2.5 py-2">
+          <p className="text-[9px] font-semibold text-emerald-800">
+            Ahorro anual por contratación conjunta
+          </p>
+          <p className="font-mono text-xs font-semibold text-emerald-800">
+            {formatUsd(totals.savingsYear)}
+          </p>
+        </div>
+      ) : null}
 
       <div className="mt-3 rounded-xl border border-line bg-white p-3">
         <p className="text-[9px] font-bold uppercase tracking-[0.14em] text-muted-2">
@@ -131,9 +166,8 @@ export function SummaryModal({
 
       <p className="mt-3 flex items-start gap-1.5 rounded-lg bg-mist p-2.5 text-[9px] leading-relaxed text-muted-2">
         <Info className="mt-0.5 h-3 w-3 shrink-0" aria-hidden="true" />
-        Valores en USD + IVA. Las cuotas del proyecto no determinan su duración. Las licencias de
-        terceros mantienen sus propias condiciones. Este resumen no constituye aceptación
-        contractual.
+        Valores en USD + IVA. La inversión única no es recurrente. Las licencias de terceros
+        mantienen sus propias condiciones. Este resumen no constituye aceptación contractual.
       </p>
 
       <div className="mt-3 flex flex-wrap items-center gap-2">
