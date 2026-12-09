@@ -74,10 +74,13 @@ export default function DemoApp() {
         <FeaturedGuideSection />
         <AdvisorySection />
         <JournalSection />
-        <NewsletterSection />
       </main>
 
-      <DemoFooter />
+      <div id="contacto" className="pao-endcap">
+        <NewsletterSection />
+        <DemoFooter animate />
+      </div>
+
       <DemoBackLink />
     </div>
   );

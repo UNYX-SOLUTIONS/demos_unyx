@@ -3,7 +3,15 @@ import { Menu, ShoppingBag, User, X } from "lucide-react";
 
 import { demoNav } from "./demoData";
 
-export function DemoHeader() {
+type DemoHeaderProps = {
+  forceSolid?: boolean;
+  navHrefPrefix?: string;
+};
+
+export function DemoHeader({
+  forceSolid = false,
+  navHrefPrefix = "",
+}: DemoHeaderProps = {}) {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
 
@@ -21,7 +29,7 @@ export function DemoHeader() {
     };
   }, [open]);
 
-  const solid = scrolled || open;
+  const solid = forceSolid || scrolled || open;
 
   return (
     <header
@@ -33,15 +41,17 @@ export function DemoHeader() {
     >
       <div className="mx-auto flex h-20 w-full max-w-7xl items-center justify-between gap-6 px-6">
         <a
-          href="#inicio"
+          href={`${navHrefPrefix}#inicio`}
           className={`pao-header-wordmark font-pao-display text-2xl tracking-tight transition-colors ${
-            open ? "pao-header-wordmark--visible" : ""
+            open || forceSolid ? "pao-header-wordmark--visible" : ""
           } ${solid ? "text-pao-wine" : "text-pao-butter"} ${
-            open || scrolled ? "pointer-events-auto" : "pointer-events-none"
+            open || scrolled || forceSolid
+              ? "pointer-events-auto"
+              : "pointer-events-none"
           }`}
           aria-label="Pao Barzallo, ir al inicio"
-          aria-hidden={!open && !scrolled}
-          tabIndex={open || scrolled ? 0 : -1}
+          aria-hidden={!open && !scrolled && !forceSolid}
+          tabIndex={open || scrolled || forceSolid ? 0 : -1}
         >
           Pao Barzallo.
         </a>
@@ -53,7 +63,7 @@ export function DemoHeader() {
           {demoNav.map((item) => (
             <a
               key={item.href}
-              href={item.href}
+              href={`${navHrefPrefix}${item.href}`}
               className={`text-sm font-semibold transition-colors ${
                 solid
                   ? "text-pao-wine hover:text-pao-wine/60"
@@ -112,7 +122,7 @@ export function DemoHeader() {
             {demoNav.map((item) => (
               <a
                 key={item.href}
-                href={item.href}
+                href={`${navHrefPrefix}${item.href}`}
                 onClick={() => setOpen(false)}
                 className="rounded px-3 py-2.5 text-sm font-semibold transition-colors hover:bg-pao-butter/60"
               >

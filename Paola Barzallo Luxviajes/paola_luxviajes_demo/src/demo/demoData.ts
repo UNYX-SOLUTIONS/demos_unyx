@@ -1,3 +1,9 @@
+export const paoContact = {
+  instagram: "https://www.instagram.com/paobarzallomerino/",
+  tiktok: "https://www.tiktok.com/@paobarzallomerino",
+  email: "info@paobarzallo.com",
+};
+
 export const demoNav = [
   { href: "#inicio", label: "Inicio" },
   { href: "#sobre-mi", label: "Sobre mí" },

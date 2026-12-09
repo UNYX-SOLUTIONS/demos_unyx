@@ -12,32 +12,33 @@ export function DemoHero() {
         className="pao-hero-photo pointer-events-none select-none"
       />
 
-      <div
-        className="absolute inset-0 z-[1] bg-gradient-to-b from-pao-wine via-pao-wine/55 to-transparent lg:hidden"
-        aria-hidden="true"
-      />
-
       <div className="relative z-10 w-full px-6 lg:px-0">
         <div className="pao-hero-content flex flex-col items-start gap-6">
           <div className="pao-hero-wordmark relative w-full">
             <h1 className="pao-hero-title font-pao-display text-pao-butter">
-              Pao
-              <br />
-              Barzallo.
+              <span className="pao-title-line">
+                <span className="pao-title-mask">
+                  <span className="pao-title-reveal pao-title-reveal--first">Pao</span>
+                </span>
+              </span>
+              <span className="pao-title-line">
+                <span className="pao-title-mask">
+                  <span className="pao-title-reveal pao-title-reveal--second">Barzall</span>
+                </span><span className="pao-final-o"><span className="pao-title-mask"><span className="pao-title-reveal pao-title-reveal--second">o</span></span><span className="pao-hero-star"><span className="pao-hero-star-motion"><BrandStar className="h-14 w-9 text-pao-butter" /></span></span></span><span className="pao-title-mask"><span className="pao-title-reveal pao-title-reveal--second">.</span></span>
+              </span>
             </h1>
-            <BrandStar className="absolute -top-3 right-0 h-14 w-9 text-pao-butter" />
           </div>
 
-          <p className="max-w-md font-pao-body text-2xl font-normal text-pao-ivory">
+          <p className="pao-hero-description max-w-md font-pao-body text-2xl font-normal text-pao-ivory">
             Viajes, negocios y una vida llena de posibilidades.
           </p>
 
-          <div className="pt-1">
+          <div className="pao-hero-cta-entry pt-1">
             <a
               href="#identidad"
-              className="inline-flex items-center justify-center gap-2 rounded-sm bg-pao-butter px-8 py-4 font-pao-body text-base font-semibold text-pao-wine transition-colors hover:bg-pao-ivory"
+              className="pao-hero-cta inline-flex items-center justify-center gap-2 rounded-sm bg-pao-butter px-8 py-4 font-pao-body text-base font-semibold text-pao-wine hover:bg-pao-ivory"
             >
-              Descubre mi mundo ↗
+              <span>Descubre mi mundo <span className="pao-hero-cta-arrow">↗</span></span>
             </a>
           </div>
         </div>
