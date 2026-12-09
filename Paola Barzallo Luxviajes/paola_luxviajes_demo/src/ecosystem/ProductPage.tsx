@@ -1,6 +1,8 @@
 import { useState } from "react";
 import { Check } from "lucide-react";
 
+import { PaoImage } from "@/components/PaoImage";
+
 import { findProduct, formatPrice, products, shopFaqs } from "./data";
 import { usePaoEcosystem } from "./store";
 import {
@@ -79,10 +81,13 @@ export function ProductPage({ slug }: ProductPageProps) {
         <div className="mt-8 grid grid-cols-12 gap-8 lg:gap-12">
           <div className="col-span-12 lg:col-span-7">
             <div className="bg-pao-surface p-2 shadow-[0_20px_50px_-24px_rgba(57,12,14,0.35)]">
-              <img
-                src={selectedImage}
+              <PaoImage
+                src={selectedImage ?? product.image}
                 alt={product.name}
                 className="aspect-[4/3] w-full object-cover"
+                sizes="(min-width: 1024px) 54vw, 100vw"
+                loading="eager"
+                fetchPriority="high"
               />
             </div>
             <div className="mt-4 grid grid-cols-3 gap-3">
@@ -99,10 +104,11 @@ export function ProductPage({ slug }: ProductPageProps) {
                       : "border-transparent opacity-65 hover:opacity-100"
                   }`}
                 >
-                  <img
+                  <PaoImage
                     src={image}
                     alt=""
                     className="aspect-[4/3] w-full object-cover"
+                    sizes="(min-width: 1024px) 16vw, 30vw"
                     loading="lazy"
                   />
                 </button>
@@ -231,11 +237,12 @@ export function ProductPage({ slug }: ProductPageProps) {
             <div className="col-span-12 md:col-span-4 md:justify-self-end">
               <div className="grid grid-cols-2 gap-2">
                 {gallery.slice(1).map((image, index) => (
-                  <img
+                  <PaoImage
                     key={image}
                     src={image}
                     alt={`Vista previa de la guía ${index + 1}`}
                     className="aspect-square w-full object-cover"
+                    sizes="(min-width: 1024px) 12vw, 25vw"
                     loading="lazy"
                   />
                 ))}

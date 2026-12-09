@@ -1,3 +1,5 @@
+import { PaoImage } from "@/components/PaoImage";
+
 import { BrandStar } from "./BrandStar";
 
 export function DemoHero() {
@@ -6,10 +8,14 @@ export function DemoHero() {
       id="inicio"
       className="relative flex min-h-[100svh] w-full flex-col justify-start overflow-hidden bg-pao-wine pb-8 pt-24 lg:justify-center"
     >
-      <img
+      <PaoImage
         src="/pao/hero-cafe.jpg"
         alt="Paola Barzallo en un retrato cálido de cafetería"
         className="pao-hero-photo pointer-events-none select-none"
+        sizes="100vw"
+        loading="eager"
+        fetchPriority="high"
+        fade={false}
       />
 
       <div className="relative z-10 w-full px-6 lg:px-0">

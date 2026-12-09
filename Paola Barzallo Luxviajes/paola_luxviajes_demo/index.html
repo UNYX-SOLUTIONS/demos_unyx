@@ -15,6 +15,22 @@
       href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Hanken+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap"
       rel="stylesheet" />
     <title>Paola by Luxviajes · Propuesta comercial | UNYX Solutions</title>
+    <script>
+      if (window.location.pathname.replace(/\/+$/, "") === "/demo") {
+        var heroPreload = document.createElement("link");
+        heroPreload.rel = "preload";
+        heroPreload.as = "image";
+        heroPreload.type = "image/webp";
+        heroPreload.setAttribute("fetchpriority", "high");
+        heroPreload.setAttribute(
+          "imagesrcset",
+          "/pao/optimized/hero-cafe-640.webp 640w, /pao/optimized/hero-cafe-960.webp 960w, /pao/optimized/hero-cafe-1280.webp 1280w, /pao/optimized/hero-cafe-1600.webp 1600w, /pao/optimized/hero-cafe-1920.webp 1920w"
+        );
+        heroPreload.setAttribute("imagesizes", "100vw");
+        heroPreload.href = "/pao/optimized/hero-cafe-1280.webp";
+        document.head.appendChild(heroPreload);
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>

@@ -1,3 +1,5 @@
+import { PaoImage } from "@/components/PaoImage";
+
 import { useSectionReveal } from "./useSectionReveal";
 
 export function FeaturedGuideSection() {
@@ -77,10 +79,11 @@ export function FeaturedGuideSection() {
           <div className="pao-featured-photo relative bg-pao-ivory p-[7px] shadow-[0_18px_42px_-12px_rgba(57,12,14,0.16),0_4px_12px_-2px_rgba(57,12,14,0.06)]">
             <div className="pao-washi-top" aria-hidden="true" />
             <div className="aspect-[4/3] w-full overflow-hidden bg-pao-ivory">
-              <img
+              <PaoImage
                 src="/pao/featured-newyork-guide.jpg"
                 alt="Tablet mostrando la portada digital de New York Travel Guide por Pao Barzallo"
                 className="h-full w-full object-cover"
+                sizes="(min-width: 1024px) 46vw, 100vw"
                 loading="lazy"
               />
             </div>

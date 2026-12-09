@@ -1,6 +1,8 @@
 import { useState } from "react";
 import { Check } from "lucide-react";
 
+import { PaoImage } from "@/components/PaoImage";
+
 import { advisoryFaqs, findAdvisory, formatPrice } from "./data";
 import { BookingModal } from "./BookingModal";
 import {
@@ -46,10 +48,13 @@ export function AdvisoryDetailPage({ slug }: { slug: string }) {
           <div className="mt-8 grid grid-cols-12 items-start gap-8 lg:gap-12">
             <div className="col-span-12 lg:col-span-6">
               <div className="bg-pao-surface p-2 shadow-[0_20px_50px_-24px_rgba(57,12,14,0.35)]">
-                <img
+                <PaoImage
                   src={advisory.image}
                   alt={advisory.name}
                   className="aspect-[4/5] w-full object-cover"
+                  sizes="(min-width: 1024px) 46vw, 100vw"
+                  loading="eager"
+                  fetchPriority="high"
                 />
               </div>
               <div className="mt-4 flex flex-wrap gap-2">

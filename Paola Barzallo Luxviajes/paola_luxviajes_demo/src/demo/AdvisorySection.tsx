@@ -1,3 +1,5 @@
+import { PaoImage } from "@/components/PaoImage";
+
 import { BrandStar } from "./BrandStar";
 import { useSectionReveal } from "./useSectionReveal";
 
@@ -65,10 +67,11 @@ export function AdvisorySection() {
             <div className="pao-advisory-photo bg-pao-ivory p-[6px] shadow-[0_20px_44px_-12px_rgba(0,0,0,0.38),0_4px_12px_-2px_rgba(0,0,0,0.22)]">
               <div className="aspect-[16/10] w-full overflow-hidden bg-pao-ink">
                 <div className="pao-advisory-photo-zoom h-full w-full">
-                  <img
+                  <PaoImage
                     src="/pao/advisory-laptop.jpg"
                     alt="Paola Barzallo trabajando con su laptop y libreta en una terraza de café"
                     className="h-full w-full scale-110 object-cover"
+                    sizes="(min-width: 1024px) 54vw, 100vw"
                     loading="lazy"
                   />
                 </div>

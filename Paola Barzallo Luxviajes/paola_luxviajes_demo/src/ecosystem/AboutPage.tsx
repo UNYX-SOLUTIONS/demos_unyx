@@ -1,3 +1,5 @@
+import { PaoImage } from "@/components/PaoImage";
+
 import { ArrowLink, PrimaryLink, SectionLabel } from "./ui";
 
 const facets = [
@@ -55,10 +57,13 @@ export function AboutPage() {
           <div className="col-span-12 lg:col-span-5">
             <div className="relative mx-auto max-w-md lg:ml-auto">
               <div className="bg-pao-surface p-2 shadow-[0_20px_50px_-24px_rgba(57,12,14,0.35)]">
-                <img
+                <PaoImage
                   src="/pao/about-newyork.jpg"
                   alt="Paola Barzallo frente a The Vessel en Nueva York"
                   className="aspect-[4/5] w-full object-cover"
+                  sizes="(min-width: 1024px) 38vw, 100vw"
+                  loading="eager"
+                  fetchPriority="high"
                 />
               </div>
               <span
@@ -79,10 +84,12 @@ export function AboutPage() {
         <div className="mx-auto grid w-full max-w-7xl grid-cols-12 items-start gap-10">
           <div className="col-span-12 lg:col-span-5">
             <div className="relative">
-              <img
+              <PaoImage
                 src="/pao/about-dunes.jpg"
                 alt="Paola Barzallo sentada en las dunas del desierto"
                 className="aspect-[3/4] w-full max-w-md object-cover"
+                sizes="(min-width: 1024px) 32vw, 100vw"
+                loading="lazy"
               />
               <div className="absolute -bottom-6 -right-3 hidden max-w-[13rem] bg-pao-butter p-5 sm:block lg:-right-8">
                 <span className="font-pao-display text-xl leading-tight text-pao-wine">
@@ -137,10 +144,11 @@ export function AboutPage() {
             {facets.map((facet, index) => (
               <article key={facet.title} className={facet.offset}>
                 <div className="overflow-hidden bg-pao-surface-low">
-                  <img
+                  <PaoImage
                     src={facet.image}
                     alt={facet.alt}
                     className={`${facet.aspect} w-full object-cover`}
+                    sizes="(min-width: 768px) 30vw, 100vw"
                     loading="lazy"
                   />
                 </div>

@@ -2,6 +2,8 @@ import { useEffect, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import { X } from "lucide-react";
 
+import { PaoImage } from "@/components/PaoImage";
+
 import { formatPrice, type Advisory, type Product } from "./data";
 
 export function SectionLabel({
@@ -147,10 +149,11 @@ export function ProductCard({ product }: { product: Product }) {
   const content = (
     <>
       <div className="relative overflow-hidden rounded-sm bg-pao-surface-low">
-        <img
+        <PaoImage
           src={product.image}
           alt={product.name}
           className="pao-eco-card-image aspect-[4/3] w-full object-cover"
+          sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 100vw"
           loading="lazy"
         />
         <span className="absolute right-3 top-3">
@@ -218,10 +221,11 @@ export function AdvisoryCard({ advisory }: { advisory: Advisory }) {
         className="group flex flex-1 flex-col"
       >
         <div className="overflow-hidden rounded-sm bg-pao-surface-low">
-          <img
+          <PaoImage
             src={advisory.image}
             alt={advisory.name}
             className="pao-eco-card-image aspect-[4/3] w-full object-cover"
+            sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 100vw"
             loading="lazy"
           />
         </div>

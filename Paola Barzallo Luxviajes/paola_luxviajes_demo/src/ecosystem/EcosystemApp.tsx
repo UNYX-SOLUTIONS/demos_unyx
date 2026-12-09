@@ -1,23 +1,105 @@
-import { useEffect } from "react";
+import {
+  lazy,
+  Suspense,
+  useEffect,
+  useRef,
+  useState,
+  type MouseEvent as ReactMouseEvent,
+} from "react";
 
+import { EcosystemPageSkeleton } from "@/components/EcosystemPageSkeleton";
 import { DemoFooter } from "@/demo/DemoFooter";
 import { DemoHeader } from "@/demo/DemoHeader";
 
-import { AboutPage } from "./AboutPage";
-import { AccountAdvisoriesPage } from "./AccountAdvisoriesPage";
-import { AccountGuidesPage } from "./AccountGuidesPage";
-import { AccountOrdersPage } from "./AccountOrdersPage";
-import { AccountOverviewPage } from "./AccountOverviewPage";
-import { AccountProfilePage } from "./AccountProfilePage";
-import { AdvisoryDetailPage } from "./AdvisoryDetailPage";
-import { AdvisoryPage } from "./AdvisoryPage";
-import { CheckoutPage } from "./CheckoutPage";
-import { ConfirmationPage } from "./ConfirmationPage";
-import { ProductPage } from "./ProductPage";
-import { ShopPage } from "./ShopPage";
 import { EmptyState } from "./ui";
 
 import "@/styles/demo.css";
+
+const AboutPage = lazy(() =>
+  import("./AboutPage").then((module) => ({ default: module.AboutPage }))
+);
+const ShopPage = lazy(() =>
+  import("./ShopPage").then((module) => ({ default: module.ShopPage }))
+);
+const ProductPage = lazy(() =>
+  import("./ProductPage").then((module) => ({ default: module.ProductPage }))
+);
+const AdvisoryPage = lazy(() =>
+  import("./AdvisoryPage").then((module) => ({ default: module.AdvisoryPage }))
+);
+const AdvisoryDetailPage = lazy(() =>
+  import("./AdvisoryDetailPage").then((module) => ({
+    default: module.AdvisoryDetailPage,
+  }))
+);
+const CheckoutPage = lazy(() =>
+  import("./CheckoutPage").then((module) => ({ default: module.CheckoutPage }))
+);
+const ConfirmationPage = lazy(() =>
+  import("./ConfirmationPage").then((module) => ({
+    default: module.ConfirmationPage,
+  }))
+);
+const AccountOverviewPage = lazy(() =>
+  import("./AccountOverviewPage").then((module) => ({
+    default: module.AccountOverviewPage,
+  }))
+);
+const AccountGuidesPage = lazy(() =>
+  import("./AccountGuidesPage").then((module) => ({
+    default: module.AccountGuidesPage,
+  }))
+);
+const AccountAdvisoriesPage = lazy(() =>
+  import("./AccountAdvisoriesPage").then((module) => ({
+    default: module.AccountAdvisoriesPage,
+  }))
+);
+const AccountProfilePage = lazy(() =>
+  import("./AccountProfilePage").then((module) => ({
+    default: module.AccountProfilePage,
+  }))
+);
+const AccountOrdersPage = lazy(() =>
+  import("./AccountOrdersPage").then((module) => ({
+    default: module.AccountOrdersPage,
+  }))
+);
+
+const routeLoaders: Record<string, () => Promise<unknown>> = {
+  about: () => import("./AboutPage"),
+  shop: () => import("./ShopPage"),
+  product: () => import("./ProductPage"),
+  advisory: () => import("./AdvisoryPage"),
+  advisoryDetail: () => import("./AdvisoryDetailPage"),
+  checkout: () => import("./CheckoutPage"),
+  confirmation: () => import("./ConfirmationPage"),
+  account: () => import("./AccountOverviewPage"),
+  accountGuides: () => import("./AccountGuidesPage"),
+  accountAdvisories: () => import("./AccountAdvisoriesPage"),
+  accountProfile: () => import("./AccountProfilePage"),
+  accountOrders: () => import("./AccountOrdersPage"),
+};
+
+function isInternalEcosystemPath(path: string) {
+  return /^\/(sobre-mi|shop|asesorias|checkout|mi-cuenta)(\/|$)/.test(path);
+}
+
+function getRouteLoader(path: string) {
+  if (path === "/sobre-mi") return routeLoaders.about;
+  if (path === "/shop") return routeLoaders.shop;
+  if (path.startsWith("/shop/")) return routeLoaders.product;
+  if (path === "/asesorias") return routeLoaders.advisory;
+  if (path.startsWith("/asesorias/")) return routeLoaders.advisoryDetail;
+  if (path === "/checkout") return routeLoaders.checkout;
+  if (path === "/checkout/confirmacion") return routeLoaders.confirmation;
+  if (path === "/mi-cuenta") return routeLoaders.account;
+  if (path === "/mi-cuenta/guias") return routeLoaders.accountGuides;
+  if (path === "/mi-cuenta/asesorias") return routeLoaders.accountAdvisories;
+  if (path === "/mi-cuenta/perfil") return routeLoaders.accountProfile;
+  if (path === "/mi-cuenta/pedidos") return routeLoaders.accountOrders;
+  return undefined;
+}
 
 type EcosystemAppProps = {
   pathname: string;
@@ -25,9 +107,14 @@ type EcosystemAppProps = {
 };
 
 export function EcosystemApp({ pathname, search }: EcosystemAppProps) {
-  const cleanPath = pathname.replace(/\/+$/, "") || "/";
+  const prefetched = useRef(new Set<string>());
+  const [currentLocation, setCurrentLocation] = useState(() => ({
+    pathname: pathname.replace(/\/+$/, "") || "/",
+    search,
+  }));
+  const cleanPath = currentLocation.pathname;
   const parts = cleanPath.split("/").filter(Boolean);
-  const params = new URLSearchParams(search);
+  const params = new URLSearchParams(currentLocation.search);
   let page = <NotFoundPage />;
   let title = "Pao Barzallo";
 
@@ -94,11 +181,89 @@ export function EcosystemApp({ pathname, search }: EcosystemAppProps) {
     window.scrollTo({ top: 0, left: 0, behavior: "auto" });
   }, [cleanPath, title]);
 
+  useEffect(() => {
+    const onPopState = () => {
+      setCurrentLocation({
+        pathname: window.location.pathname.replace(/\/+$/, "") || "/",
+        search: window.location.search,
+      });
+    };
+
+    window.addEventListener("popstate", onPopState);
+    return () => window.removeEventListener("popstate", onPopState);
+  }, []);
+
+  const handleInternalNavigation = (
+    event: ReactMouseEvent<HTMLDivElement>
+  ) => {
+    if (
+      event.defaultPrevented ||
+      event.button !== 0 ||
+      event.metaKey ||
+      event.ctrlKey ||
+      event.shiftKey ||
+      event.altKey
+    ) {
+      return;
+    }
+
+    const target = event.target;
+    if (!(target instanceof Element)) return;
+
+    const anchor = target.closest("a");
+    if (!anchor || anchor.target === "_blank" || anchor.hasAttribute("download")) {
+      return;
+    }
+
+    const url = new URL(anchor.href, window.location.href);
+    if (!isInternalEcosystemPath(url.pathname)) return;
+    if (url.hash && url.pathname === window.location.pathname) return;
+    if (
+      url.pathname.replace(/\/+$/, "") === cleanPath &&
+      url.search === currentLocation.search
+    ) {
+      return;
+    }
+
+    event.preventDefault();
+    const nextPath = url.pathname.replace(/\/+$/, "") || "/";
+    window.history.pushState(null, "", `${nextPath}${url.search}${url.hash}`);
+    setCurrentLocation({ pathname: nextPath, search: url.search });
+    window.scrollTo({ top: 0, left: 0, behavior: "auto" });
+  };
+
+  const prefetchRoute = (target: EventTarget | null) => {
+    if (!(target instanceof Element)) return;
+
+    const anchor = target.closest("a");
+    if (!anchor || anchor.target === "_blank" || anchor.hasAttribute("download")) {
+      return;
+    }
+
+    const url = new URL(anchor.href, window.location.href);
+    if (url.origin !== window.location.origin) return;
+    if (url.hash && url.pathname === window.location.pathname) return;
+
+    const path = url.pathname.replace(/\/+$/, "") || "/";
+    const loader = getRouteLoader(path);
+    if (!loader || prefetched.current.has(path)) return;
+
+    prefetched.current.add(path);
+    void loader().catch(() => prefetched.current.delete(path));
+  };
+
   return (
-    <div className="pao-demo min-h-screen bg-pao-ivory font-pao-body text-pao-ink antialiased">
+    <div
+      className="pao-demo min-h-screen bg-pao-ivory font-pao-body text-pao-ink antialiased"
+      onClickCapture={handleInternalNavigation}
+      onPointerOver={(event) => prefetchRoute(event.target)}
+      onFocusCapture={(event) => prefetchRoute(event.target)}
+    >
       <DemoHeader forceSolid navHrefPrefix="/demo" />
       <main className="pao-internal-main">
-        <div className="pao-eco-page">{page}</div>
+        <div className="pao-eco-page">
+          <Suspense fallback={<EcosystemPageSkeleton />}>{page}</Suspense>
+        </div>
       </main>
       <div className="pao-internal-footer">
         <DemoFooter navHrefPrefix="/demo" />

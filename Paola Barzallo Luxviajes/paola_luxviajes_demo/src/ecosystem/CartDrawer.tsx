@@ -1,6 +1,8 @@
 import { useEffect } from "react";
 import { X } from "lucide-react";
 
+import { PaoImage } from "@/components/PaoImage";
+
 import { formatPrice } from "./data";
 import { usePaoEcosystem } from "./store";
 
@@ -103,10 +105,12 @@ export function CartDrawer() {
                   >
                     <div className="flex gap-4">
                       {item.image && (
-                        <img
+                        <PaoImage
                           src={item.image}
                           alt=""
                           className="h-24 w-20 shrink-0 rounded-sm object-cover"
+                          sizes="80px"
+                          loading="lazy"
                         />
                       )}
                       <div className="min-w-0 flex-1">

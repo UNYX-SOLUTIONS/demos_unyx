@@ -1,3 +1,5 @@
+import { PaoImage } from "@/components/PaoImage";
+
 import { useSectionReveal } from "./useSectionReveal";
 
 export function AboutSection() {
@@ -14,20 +16,22 @@ export function AboutSection() {
       <div className="pao-about-grid mx-auto grid w-full max-w-7xl grid-cols-12 items-center gap-6 px-6">
         <div className="pao-about-media relative col-span-12 pb-8 pr-8 lg:col-span-6">
           <div className="pao-about-photo aspect-[3/4] w-full overflow-hidden bg-pao-surface-low">
-            <img
+            <PaoImage
               src="/pao/about-newyork.jpg"
               alt="Paola Barzallo frente a The Vessel en Nueva York"
               className="h-full w-full scale-105 object-cover object-center"
               style={{ filter: "saturate(0.84) sepia(0.08)" }}
+              sizes="(min-width: 1024px) 42vw, 100vw"
               loading="lazy"
             />
           </div>
 
           <div className="pao-about-secondary absolute bottom-0 right-0 h-56 w-44 overflow-hidden border-4 border-pao-ivory bg-pao-surface sm:h-72 sm:w-56 md:-right-7 md:h-80 md:w-64">
-            <img
+            <PaoImage
               src="/pao/about-dunes.jpg"
               alt="Paola Barzallo sentada en las dunas del desierto al atardecer"
               className="h-full w-full object-cover object-center"
+              sizes="(min-width: 1024px) 20vw, 38vw"
               loading="lazy"
             />
           </div>

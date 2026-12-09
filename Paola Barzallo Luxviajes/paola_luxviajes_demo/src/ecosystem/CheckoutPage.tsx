@@ -1,5 +1,7 @@
 import { useState } from "react";
 
+import { PaoImage } from "@/components/PaoImage";
+
 import { formatPrice } from "./data";
 import { usePaoEcosystem } from "./store";
 import {
@@ -313,10 +315,12 @@ export function CheckoutPage() {
                   {cart.map((item) => (
                     <li key={`${item.kind}-${item.id}`} className="flex gap-4 py-4 first:pt-0 last:pb-0">
                       {item.image && (
-                        <img
+                        <PaoImage
                           src={item.image}
                           alt=""
                           className="h-16 w-14 shrink-0 object-cover"
+                          sizes="56px"
+                          loading="lazy"
                         />
                       )}
                       <div className="min-w-0 flex-1">

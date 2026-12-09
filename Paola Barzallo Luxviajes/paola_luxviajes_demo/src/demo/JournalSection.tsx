@@ -2,6 +2,8 @@ import { useEffect, useRef, useState } from "react";
 import { ArrowLeft, ArrowRight, Pause, Play } from "lucide-react";
 
 import { journalPosts, paoContact } from "./demoData";
+import { PaoImage } from "@/components/PaoImage";
+
 import { useSectionReveal } from "./useSectionReveal";
 
 const AUTOPLAY_DELAY = 6000;
@@ -297,10 +299,11 @@ export function JournalSection() {
                   <div
                     className={`pao-journal-media ${post.aspect} w-full overflow-hidden rounded-sm bg-pao-surface-low`}
                   >
-                    <img
+                    <PaoImage
                       src={post.src}
                       alt={post.alt}
                       className="pao-journal-image h-full w-full object-cover"
+                      sizes="(min-width: 1024px) 23vw, (min-width: 768px) 30vw, 82vw"
                       loading="lazy"
                     />
                   </div>

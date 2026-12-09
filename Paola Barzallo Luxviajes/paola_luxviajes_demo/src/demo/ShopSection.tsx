@@ -1,3 +1,5 @@
+import { PaoImage } from "@/components/PaoImage";
+
 import { useSectionReveal } from "./useSectionReveal";
 
 export function ShopSection() {
@@ -44,10 +46,11 @@ export function ShopSection() {
             className="pao-shop-main group col-span-12 flex flex-col overflow-hidden rounded-sm bg-pao-ivory transition-colors hover:bg-pao-butter lg:col-span-7"
           >
             <div className="pao-shop-main-media relative aspect-[4/5] w-full overflow-hidden bg-pao-surface-low">
-              <img
+              <PaoImage
                 src="/pao/shop-travel-guides.jpg"
                 alt="Travel Guides — Guías digitales de viaje"
                 className="pao-shop-image h-full w-full object-cover"
+                sizes="(min-width: 1024px) 45vw, (min-width: 768px) 65vw, 100vw"
                 loading="lazy"
               />
               <span className="pao-shop-badge absolute right-4 top-4 rounded-sm bg-pao-wine px-4 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-pao-butter">
@@ -73,10 +76,11 @@ export function ShopSection() {
           <div className="pao-shop-side col-span-12 flex flex-col justify-between gap-8 lg:col-span-5">
             <article className="pao-shop-card group flex flex-1 flex-col overflow-hidden rounded-sm bg-pao-wine text-white">
               <div className="pao-shop-card-media relative aspect-[4/3] w-full overflow-hidden bg-pao-surface-low">
-                <img
+                <PaoImage
                   src="/pao/shop-travel-essentials.jpg"
                   alt="Travel Essentials — Bolsos y accesorios de viaje"
                   className="pao-shop-image h-full w-full object-cover"
+                  sizes="(min-width: 1024px) 24vw, (min-width: 768px) 33vw, 50vw"
                   loading="lazy"
                 />
                 <span className="pao-shop-badge absolute right-4 top-4 rounded-sm bg-pao-wine px-4 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-pao-butter">
@@ -95,10 +99,11 @@ export function ShopSection() {
 
             <article className="pao-shop-card group flex flex-1 flex-col overflow-hidden rounded-sm bg-pao-butter text-pao-wine">
               <div className="pao-shop-card-media relative aspect-[4/3] w-full overflow-hidden bg-pao-surface-low">
-                <img
+                <PaoImage
                   src="/pao/shop-everyday-lifestyle.jpg"
                   alt="Everyday Lifestyle — Termos y productos de uso cotidiano"
                   className="pao-shop-image h-full w-full object-cover"
+                  sizes="(min-width: 1024px) 24vw, (min-width: 768px) 33vw, 50vw"
                   loading="lazy"
                 />
                 <span className="pao-shop-badge absolute right-4 top-4 rounded-sm bg-pao-wine px-4 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-pao-butter">

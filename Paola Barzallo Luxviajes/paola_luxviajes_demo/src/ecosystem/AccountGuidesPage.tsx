@@ -1,6 +1,8 @@
 import { useState } from "react";
 import { Download } from "lucide-react";
 
+import { PaoImage } from "@/components/PaoImage";
+
 import { demoGuides } from "./data";
 import { AccountLayout } from "./AccountLayout";
 import { ArrowLink, EmptyState, PrimaryButton, StatusBadge } from "./ui";
@@ -38,10 +40,12 @@ export function AccountGuidesPage() {
         <div className="mt-8 grid grid-cols-1 gap-8 sm:grid-cols-2">
           {demoGuides.map((guide) => (
             <article key={guide.slug} className="flex flex-col">
-              <img
+              <PaoImage
                 src={guide.image}
                 alt={guide.name}
                 className="aspect-[4/3] w-full object-cover"
+                sizes="(min-width: 640px) 46vw, 100vw"
+                loading="lazy"
               />
               <div className="mt-4 flex flex-1 flex-col">
                 <div className="flex items-start justify-between gap-3">

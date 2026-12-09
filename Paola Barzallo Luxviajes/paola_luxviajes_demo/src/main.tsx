@@ -2,6 +2,7 @@ import React from "react";
 import ReactDOM from "react-dom/client";
 
 import App from "@/App";
+import { BrandLoader } from "@/components/BrandLoader";
 import DemoApp from "@/demo/DemoApp";
 import { DemoLegalPage } from "@/demo/DemoLegalPage";
 import { paoLegal } from "@/demo/legalData";
@@ -9,6 +10,7 @@ import { EcosystemApp } from "@/ecosystem/EcosystemApp";
 import { PaoEcosystemProvider } from "@/ecosystem/PaoEcosystemProvider";
 
 import "@/styles/index.css";
+import "@/styles/performance.css";
 
 const pathname = window.location.pathname.replace(/\/+$/, "") || "/";
 const isEcosystem = /^\/(sobre-mi|shop|asesorias|checkout|mi-cuenta)(\/|$)/.test(
@@ -35,5 +37,6 @@ if (pathname === "/demo") {
 ReactDOM.createRoot(document.getElementById("root")!).render(
   <React.StrictMode>
     <PaoEcosystemProvider>{page}</PaoEcosystemProvider>
+    <BrandLoader />
   </React.StrictMode>
 );

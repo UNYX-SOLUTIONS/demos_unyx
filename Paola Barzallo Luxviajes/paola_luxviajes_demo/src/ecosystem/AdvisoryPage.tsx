@@ -1,3 +1,5 @@
+import { PaoImage } from "@/components/PaoImage";
+
 import { advisories, advisoryFaqs } from "./data";
 import {
   AdvisoryCard,
@@ -52,10 +54,13 @@ export function AdvisoryPage() {
           <div className="col-span-12 lg:col-span-5">
             <div className="relative mx-auto max-w-md p-2 lg:ml-auto">
               <div className="border border-pao-butter/30 p-2">
-                <img
+                <PaoImage
                   src="/pao/advisory-laptop.jpg"
                   alt="Paola Barzallo trabajando con su laptop"
                   className="aspect-[4/5] w-full object-cover"
+                  sizes="(min-width: 1024px) 38vw, 100vw"
+                  loading="eager"
+                  fetchPriority="high"
                 />
               </div>
               <span

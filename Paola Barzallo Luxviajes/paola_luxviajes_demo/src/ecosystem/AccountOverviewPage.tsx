@@ -1,3 +1,5 @@
+import { PaoImage } from "@/components/PaoImage";
+
 import {
   demoGuides,
   demoOrders,
@@ -35,10 +37,12 @@ export function AccountOverviewPage() {
             </p>
           ) : (
             <div className="mt-4 flex gap-4">
-              <img
+              <PaoImage
                 src={demoGuides[0].image}
                 alt=""
                 className="h-24 w-20 object-cover"
+                sizes="80px"
+                loading="lazy"
               />
               <div>
                 <p className="font-pao-display text-xl leading-tight text-pao-wine">
