@@ -65,7 +65,7 @@ export function FeaturedGuideSection() {
 
           <div className="pao-featured-cta-entry pt-1">
             <a
-              href="#shop"
+              href="/shop/new-york-travel-guide"
               className="pao-featured-cta inline-flex items-center justify-center gap-2 rounded-sm bg-pao-wine px-6 py-4 font-pao-body text-sm font-semibold text-white transition-colors hover:bg-pao-wine/90"
             >
               <span>Explora la guía <span className="pao-featured-cta-arrow">↗</span></span>

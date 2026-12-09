@@ -53,7 +53,7 @@ export function AdvisorySection() {
 
             <div className="pao-advisory-cta-entry pt-1">
               <a
-                href="#contacto"
+                href="/asesorias"
                 className="pao-advisory-cta inline-flex items-center justify-center gap-2 rounded-sm bg-pao-butter px-6 py-4 font-pao-body text-sm font-semibold text-pao-wine transition-colors hover:bg-pao-butter/90"
               >
                 <span>Explora mis asesorías <span className="pao-advisory-cta-arrow">↗</span></span>

@@ -90,7 +90,7 @@ export function AboutSection() {
 
           <div className="pt-1">
             <a
-              href="#asesorias"
+              href="/sobre-mi"
               className="pao-about-link inline-flex items-center gap-2 border-b border-pao-wine pb-1 text-sm font-semibold text-pao-wine"
             >
               <span>Conoce un poquito más de mí <span className="pao-about-link-arrow">↗</span></span>

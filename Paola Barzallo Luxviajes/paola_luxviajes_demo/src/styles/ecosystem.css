@@ -1,0 +1,295 @@
+.pao-internal-main {
+  padding-top: var(--pao-header-height, 80px);
+}
+
+.pao-demo .pao-internal-footer > footer {
+  padding-block: var(--pao-section-space, clamp(2.5rem, 5.5svh, 6rem));
+  padding-bottom: clamp(4rem, 8svh, 7rem);
+}
+
+.pao-demo .pao-internal-footer > footer > div {
+  gap: var(--pao-layout-gap, clamp(1rem, 2.6svh, 2rem));
+}
+
+.pao-demo .pao-internal-footer .pao-wordmark {
+  font-size: clamp(2.5rem, min(13.5vw, 16svh), 12rem);
+}
+
+.pao-eco-button {
+  display: inline-flex;
+  min-height: 2.9rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  padding: 0.8rem 1.25rem;
+  font-family: var(--font-pao-body);
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  transition:
+    background-color 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    color 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.pao-eco-button:hover {
+  transform: translateY(-1px);
+}
+
+.pao-eco-button--wine {
+  border-color: var(--color-pao-wine);
+  background-color: var(--color-pao-wine);
+  color: #fff;
+}
+
+.pao-eco-button--wine:hover {
+  background-color: color-mix(in srgb, var(--color-pao-wine) 88%, #fff);
+}
+
+.pao-eco-button--butter {
+  border-color: var(--color-pao-butter);
+  background-color: var(--color-pao-butter);
+  color: var(--color-pao-wine);
+}
+
+.pao-eco-button--butter:hover {
+  background-color: var(--color-pao-ivory);
+}
+
+.pao-eco-button--outline {
+  border-color: color-mix(in srgb, var(--color-pao-wine) 28%, transparent);
+  background-color: transparent;
+  color: var(--color-pao-wine);
+}
+
+.pao-eco-button--outline:hover {
+  border-color: var(--color-pao-wine);
+  background-color: color-mix(in srgb, var(--color-pao-butter) 45%, transparent);
+}
+
+.pao-eco-arrow-link {
+  position: relative;
+  transition: color 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.pao-eco-arrow-link::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: -1px;
+  left: 0;
+  height: 1px;
+  background-color: currentColor;
+  transform: scaleX(1);
+  transform-origin: left;
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.pao-eco-arrow {
+  display: inline-block;
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.pao-eco-arrow-link:hover .pao-eco-arrow {
+  transform: translate(3px, -3px);
+}
+
+.pao-eco-arrow-link:hover::after {
+  transform: scaleX(0.72);
+}
+
+.pao-status {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.55rem;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  padding: 0.28rem 0.55rem;
+  font-family: var(--font-pao-body);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.pao-status--positive {
+  border-color: color-mix(in srgb, #5d6b45 24%, transparent);
+  background-color: color-mix(in srgb, #e9eddb 82%, #fff);
+  color: #4d5a37;
+}
+
+.pao-status--pending {
+  border-color: color-mix(in srgb, var(--color-pao-wine) 16%, transparent);
+  background-color: color-mix(in srgb, var(--color-pao-butter) 55%, #fff);
+  color: var(--color-pao-wine);
+}
+
+.pao-status--muted {
+  border-color: color-mix(in srgb, var(--color-pao-muted) 16%, transparent);
+  background-color: color-mix(in srgb, var(--color-pao-surface-low) 85%, #fff);
+  color: var(--color-pao-muted);
+}
+
+.pao-status--danger {
+  border-color: color-mix(in srgb, #9e3a32 22%, transparent);
+  background-color: color-mix(in srgb, #f5e2df 82%, #fff);
+  color: #8b2d27;
+}
+
+.pao-eco-product-card,
+.pao-eco-advisory-card {
+  color: inherit;
+  text-decoration: none;
+}
+
+.pao-eco-product-card {
+  transition: opacity 220ms ease-out;
+}
+
+.pao-eco-card-image {
+  transition: transform 650ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .pao-eco-product-card:hover .pao-eco-card-image,
+  .pao-eco-advisory-card:hover .pao-eco-card-image {
+    transform: scale(1.035);
+  }
+}
+
+.pao-eco-page {
+  animation: pao-eco-page-in 500ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.pao-eco-page :focus-visible {
+  outline-color: var(--color-pao-wine);
+}
+
+@keyframes pao-eco-page-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.pao-cart-drawer {
+  animation: pao-cart-in 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.pao-modal-panel {
+  animation: pao-modal-in 300ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes pao-cart-in {
+  from {
+    transform: translateX(105%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes pao-modal-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.pao-calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0.3rem;
+}
+
+.pao-calendar-day {
+  display: inline-flex;
+  aspect-ratio: 1;
+  min-height: 2.2rem;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  font-family: var(--font-pao-body);
+  font-size: 0.78rem;
+  color: var(--color-pao-wine);
+  transition:
+    background-color 180ms ease-out,
+    border-color 180ms ease-out,
+    color 180ms ease-out;
+}
+
+.pao-calendar-day:hover:not(:disabled) {
+  border-color: color-mix(in srgb, var(--color-pao-wine) 28%, transparent);
+  background-color: color-mix(in srgb, var(--color-pao-butter) 38%, transparent);
+}
+
+.pao-calendar-day--selected {
+  border-color: var(--color-pao-wine);
+  background-color: var(--color-pao-wine);
+  color: #fff;
+}
+
+.pao-calendar-day--unavailable {
+  color: color-mix(in srgb, var(--color-pao-muted) 45%, transparent);
+  text-decoration: line-through;
+}
+
+.pao-time-slot {
+  min-height: 2.6rem;
+  border: 1px solid color-mix(in srgb, var(--color-pao-wine) 18%, transparent);
+  border-radius: 2px;
+  padding: 0.6rem 0.4rem;
+  font-family: var(--font-pao-body);
+  font-size: 0.78rem;
+  color: var(--color-pao-wine);
+  transition:
+    background-color 180ms ease-out,
+    color 180ms ease-out,
+    border-color 180ms ease-out;
+}
+
+.pao-time-slot:hover:not(:disabled) {
+  border-color: var(--color-pao-wine);
+  background-color: color-mix(in srgb, var(--color-pao-butter) 45%, transparent);
+}
+
+.pao-time-slot--selected {
+  border-color: var(--color-pao-wine);
+  background-color: var(--color-pao-wine);
+  color: #fff;
+}
+
+.pao-time-slot:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+  text-decoration: line-through;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pao-eco-page,
+  .pao-cart-drawer,
+  .pao-modal-panel {
+    animation: none !important;
+  }
+
+  .pao-eco-button,
+  .pao-eco-card-image,
+  .pao-eco-arrow,
+  .pao-eco-arrow-link::after {
+    transition: none !important;
+  }
+}

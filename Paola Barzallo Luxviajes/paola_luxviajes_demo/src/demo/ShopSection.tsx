@@ -30,7 +30,7 @@ export function ShopSection() {
               Guías, recursos y esenciales para descubrir el mundo a tu manera
             </p>
             <a
-              href="#producto-destacado"
+              href="/shop"
               className="pao-shop-head-link pao-shop-link inline-flex items-center gap-2 border-b border-pao-wine pb-1 text-sm font-semibold text-pao-wine"
             >
               <span>Explora la tienda <span className="pao-shop-link-arrow">↗</span></span>
@@ -40,7 +40,7 @@ export function ShopSection() {
 
         <div className="pao-shop-grid grid grid-cols-12 items-stretch gap-8">
           <a
-            href="#producto-destacado"
+            href="/shop?categoria=guias"
             className="pao-shop-main group col-span-12 flex flex-col overflow-hidden rounded-sm bg-pao-ivory transition-colors hover:bg-pao-butter lg:col-span-7"
           >
             <div className="pao-shop-main-media relative aspect-[4/5] w-full overflow-hidden bg-pao-surface-low">

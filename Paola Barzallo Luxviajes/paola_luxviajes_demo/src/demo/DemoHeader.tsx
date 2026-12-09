@@ -1,6 +1,8 @@
 import { useEffect, useState } from "react";
 import { Menu, ShoppingBag, User, X } from "lucide-react";
 
+import { usePaoEcosystem } from "@/ecosystem/store";
+
 import { demoNav } from "./demoData";
 
 type DemoHeaderProps = {
@@ -14,6 +16,7 @@ export function DemoHeader({
 }: DemoHeaderProps = {}) {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+  const { user, openAuth, openCart } = usePaoEcosystem();
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 48);
@@ -78,7 +81,14 @@ export function DemoHeader({
         <div className="flex items-center gap-1">
           <button
             type="button"
-            aria-label="Mi cuenta"
+            aria-label={user ? "Ir a mi cuenta" : "Iniciar sesión"}
+            onClick={() => {
+              if (user) {
+                window.location.assign("/mi-cuenta");
+              } else {
+                openAuth("login");
+              }
+            }}
             className={`inline-flex h-10 w-10 items-center justify-center rounded transition-colors ${
               solid ? "hover:text-pao-wine/60" : "hover:text-pao-butter"
             }`}
@@ -87,7 +97,8 @@ export function DemoHeader({
           </button>
           <button
             type="button"
-            aria-label="Bolsa de compras"
+            aria-label="Abrir mi bolsa"
+            onClick={openCart}
             className={`inline-flex h-10 w-10 items-center justify-center rounded transition-colors ${
               solid ? "hover:text-pao-wine/60" : "hover:text-pao-butter"
             }`}
