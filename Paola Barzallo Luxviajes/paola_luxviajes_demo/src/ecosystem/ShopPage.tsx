@@ -23,7 +23,7 @@ export function ShopPage({ category = "todos" }: ShopPageProps) {
   return (
     <div className="px-6 py-14 sm:py-20 lg:py-24">
       <div className="mx-auto w-full max-w-7xl">
-        <div className="flex flex-col justify-between gap-8 border-b border-pao-wine/15 pb-8 md:flex-row md:items-end">
+        <div className="pao-reveal-group flex flex-col justify-between gap-8 border-b border-pao-wine/15 pb-8 md:flex-row md:items-end">
           <PageIntro
             label="The Pao Shop"
             title="Para tu próxima aventura."
@@ -34,7 +34,7 @@ export function ShopPage({ category = "todos" }: ShopPageProps) {
           </ArrowLink>
         </div>
 
-        <div className="mt-6 flex gap-2 overflow-x-auto pb-2">
+        <div className="pao-reveal mt-6 flex gap-2 overflow-x-auto pb-2">
           {shopCategories.map((entry) => {
             const active = entry.id === current;
             return (
@@ -56,7 +56,7 @@ export function ShopPage({ category = "todos" }: ShopPageProps) {
           })}
         </div>
 
-        <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
+        <div className="pao-reveal mt-5 flex flex-wrap items-center justify-between gap-3">
           <p className="font-pao-body text-xs text-pao-muted">
             {visibleProducts.length}{" "}
             {visibleProducts.length === 1 ? "producto" : "productos"} en esta
@@ -67,24 +67,29 @@ export function ShopPage({ category = "todos" }: ShopPageProps) {
           </p>
         </div>
 
-        {visibleProducts.length > 0 ? (
-          <div className="mt-8 grid grid-cols-1 gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
-            {visibleProducts.map((product) => (
-              <ProductCard key={product.slug} product={product} />
-            ))}
+        <div className="mt-8">
+          <div
+            key={current}
+            className="pao-shop-results grid grid-cols-1 gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3"
+          >
+            {visibleProducts.length > 0 ? (
+              visibleProducts.map((product) => (
+                <ProductCard key={product.slug} product={product} />
+              ))
+            ) : (
+              <div className="sm:col-span-2 lg:col-span-3">
+                <EmptyState
+                  title="Estamos preparando nuevos recursos para ti."
+                  description="Esta categoría todavía no tiene productos disponibles. Mientras tanto, puedes explorar las guías de viaje o conocer las asesorías personalizadas."
+                  href="/shop?categoria=guias"
+                  label="Explorar guías"
+                />
+              </div>
+            )}
           </div>
-        ) : (
-          <div className="mt-10">
-            <EmptyState
-              title="Estamos preparando nuevos recursos para ti."
-              description="Esta categoría todavía no tiene productos disponibles. Mientras tanto, puedes explorar las guías de viaje o conocer las asesorías personalizadas."
-              href="/shop?categoria=guias"
-              label="Explorar guías"
-            />
-          </div>
-        )}
+        </div>
 
-        <div className="mt-16 grid grid-cols-12 items-end gap-8 border-t border-pao-wine/15 pt-8">
+        <div className="pao-reveal-group mt-16 grid grid-cols-12 items-end gap-8 border-t border-pao-wine/15 pt-8">
           <div className="col-span-12 md:col-span-8">
             <span className="text-xs font-semibold uppercase tracking-[0.2em] text-pao-wine">
               Nota de la tienda

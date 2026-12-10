@@ -12,6 +12,7 @@ import { DemoFooter } from "@/demo/DemoFooter";
 import { DemoHeader } from "@/demo/DemoHeader";
 
 import { EmptyState } from "./ui";
+import { useEcosystemReveal } from "./useEcosystemReveal";
 
 import "@/styles/demo.css";
 
@@ -108,6 +109,8 @@ type EcosystemAppProps = {
 
 export function EcosystemApp({ pathname, search }: EcosystemAppProps) {
   const prefetched = useRef(new Set<string>());
+  const pageRef = useRef<HTMLDivElement>(null);
+  useEcosystemReveal(pageRef);
   const [currentLocation, setCurrentLocation] = useState(() => ({
     pathname: pathname.replace(/\/+$/, "") || "/",
     search,
@@ -227,9 +230,12 @@ export function EcosystemApp({ pathname, search }: EcosystemAppProps) {
 
     event.preventDefault();
     const nextPath = url.pathname.replace(/\/+$/, "") || "/";
+    const pathChanged = nextPath !== cleanPath;
     window.history.pushState(null, "", `${nextPath}${url.search}${url.hash}`);
     setCurrentLocation({ pathname: nextPath, search: url.search });
-    window.scrollTo({ top: 0, left: 0, behavior: "auto" });
+    if (pathChanged) {
+      window.scrollTo({ top: 0, left: 0, behavior: "auto" });
+    }
   };
 
   const prefetchRoute = (target: EventTarget | null) => {
@@ -261,7 +267,7 @@ export function EcosystemApp({ pathname, search }: EcosystemAppProps) {
     >
       <DemoHeader forceSolid navHrefPrefix="/demo" />
       <main className="pao-internal-main">
-        <div className="pao-eco-page">
+        <div ref={pageRef} className="pao-eco-page">
           <Suspense fallback={<EcosystemPageSkeleton />}>{page}</Suspense>
         </div>
       </main>

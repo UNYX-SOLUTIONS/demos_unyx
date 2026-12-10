@@ -304,7 +304,9 @@ export function JournalSection() {
                       alt={post.alt}
                       className="pao-journal-image h-full w-full object-cover"
                       sizes="(min-width: 1024px) 23vw, (min-width: 768px) 30vw, 82vw"
-                      loading="lazy"
+                      loading={
+                        index <= activeIndex + visibleCount ? "eager" : "lazy"
+                      }
                     />
                   </div>
                   <figcaption className="pao-journal-caption flex items-center justify-between border-t border-pao-wine/15 pt-2 text-pao-wine">

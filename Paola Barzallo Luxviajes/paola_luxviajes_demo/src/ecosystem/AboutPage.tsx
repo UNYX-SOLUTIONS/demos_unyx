@@ -34,7 +34,7 @@ export function AboutPage() {
     <div>
       <section className="px-6 py-14 sm:py-20 lg:py-24">
         <div className="mx-auto grid w-full max-w-7xl grid-cols-12 items-center gap-10">
-          <div className="col-span-12 lg:col-span-7">
+          <div className="pao-reveal-group col-span-12 lg:col-span-7">
             <SectionLabel>Mi historia</SectionLabel>
             <h1 className="mt-5 max-w-4xl font-pao-display text-5xl leading-[0.98] text-pao-wine sm:text-6xl lg:text-[5.2rem]">
               Una vida llena de posibilidades.
@@ -55,7 +55,7 @@ export function AboutPage() {
           </div>
 
           <div className="col-span-12 lg:col-span-5">
-            <div className="relative mx-auto max-w-md lg:ml-auto">
+            <div className="pao-reveal pao-reveal--right relative mx-auto max-w-md lg:ml-auto">
               <div className="bg-pao-surface p-2 shadow-[0_20px_50px_-24px_rgba(57,12,14,0.35)]">
                 <PaoImage
                   src="/pao/about-newyork.jpg"
@@ -83,7 +83,7 @@ export function AboutPage() {
       <section className="border-y border-pao-wine/15 bg-pao-surface-low px-6 py-14 sm:py-18 lg:py-20">
         <div className="mx-auto grid w-full max-w-7xl grid-cols-12 items-start gap-10">
           <div className="col-span-12 lg:col-span-5">
-            <div className="relative">
+            <div className="pao-reveal pao-reveal--left relative">
               <PaoImage
                 src="/pao/about-dunes.jpg"
                 alt="Paola Barzallo sentada en las dunas del desierto"
@@ -98,7 +98,7 @@ export function AboutPage() {
               </div>
             </div>
           </div>
-          <div className="col-span-12 lg:col-span-6 lg:col-start-7">
+          <div className="pao-reveal-group col-span-12 lg:col-span-6 lg:col-start-7">
             <SectionLabel>Un camino que se construye</SectionLabel>
             <h2 className="mt-4 font-pao-display text-4xl leading-tight text-pao-wine sm:text-5xl">
               La persona detrás de las historias.
@@ -133,14 +133,14 @@ export function AboutPage() {
 
       <section className="px-6 py-14 sm:py-20 lg:py-24">
         <div className="mx-auto w-full max-w-7xl">
-          <div className="max-w-2xl">
+          <div className="pao-reveal max-w-2xl">
             <SectionLabel>Las distintas facetas de Pao</SectionLabel>
             <h2 className="mt-4 font-pao-display text-4xl leading-tight text-pao-wine sm:text-5xl">
               Tres maneras de mirar el mismo camino.
             </h2>
           </div>
 
-          <div className="mt-10 grid grid-cols-1 gap-10 md:grid-cols-3">
+          <div className="pao-reveal-group mt-10 grid grid-cols-1 gap-10 md:grid-cols-3">
             {facets.map((facet, index) => (
               <article key={facet.title} className={facet.offset}>
                 <div className="overflow-hidden bg-pao-surface-low">
@@ -172,7 +172,7 @@ export function AboutPage() {
       </section>
 
       <section className="bg-pao-wine px-6 py-14 text-pao-ivory sm:py-20">
-        <div className="mx-auto grid w-full max-w-7xl grid-cols-12 gap-10">
+        <div className="pao-reveal-group mx-auto grid w-full max-w-7xl grid-cols-12 gap-10">
           <div className="col-span-12 lg:col-span-5">
             <SectionLabel tone="butter">Trayectoria</SectionLabel>
             <h2 className="mt-4 font-pao-display text-4xl leading-tight text-pao-butter sm:text-5xl">
@@ -184,7 +184,7 @@ export function AboutPage() {
             </p>
           </div>
           <div className="col-span-12 lg:col-span-6 lg:col-start-7">
-            <ul className="divide-y divide-pao-ivory/15 border-y border-pao-ivory/15">
+            <ul className="pao-reveal-group divide-y divide-pao-ivory/15 border-y border-pao-ivory/15">
               {[
                 ["Ingeniería en Gestión Empresarial", "Base estratégica y de gestión."],
                 ["Magíster en Marketing y Negocios", "Mirada de marca, mercado y crecimiento."],
@@ -211,7 +211,7 @@ export function AboutPage() {
       </section>
 
       <section className="bg-pao-butter px-6 py-14 text-pao-wine sm:py-20">
-        <div className="mx-auto flex w-full max-w-7xl flex-col items-start justify-between gap-8 md:flex-row md:items-end">
+        <div className="pao-reveal-group mx-auto flex w-full max-w-7xl flex-col items-start justify-between gap-8 md:flex-row md:items-end">
           <div className="max-w-2xl">
             <SectionLabel>Sigamos conversando</SectionLabel>
             <h2 className="mt-4 font-pao-display text-4xl leading-tight sm:text-5xl">

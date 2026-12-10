@@ -144,7 +144,7 @@ export function AuthModal() {
       <button
         type="button"
         aria-label="Cerrar"
-        className="absolute inset-0 bg-pao-wine/55 backdrop-blur-[2px]"
+        className="pao-eco-overlay absolute inset-0 bg-pao-wine/55 backdrop-blur-[2px]"
         onClick={closeAuth}
       />
 

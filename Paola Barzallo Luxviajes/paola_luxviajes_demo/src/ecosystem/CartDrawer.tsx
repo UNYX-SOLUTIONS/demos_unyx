@@ -44,7 +44,7 @@ export function CartDrawer() {
       <button
         type="button"
         aria-label="Cerrar bolsa"
-        className="absolute inset-0 bg-pao-wine/45 backdrop-blur-[1px]"
+        className="pao-eco-overlay absolute inset-0 bg-pao-wine/45 backdrop-blur-[1px]"
         onClick={closeCart}
       />
 

@@ -32,7 +32,7 @@ export function AdvisoryPage() {
     <div>
       <section className="bg-pao-wine px-6 py-14 text-pao-ivory sm:py-20 lg:py-24">
         <div className="mx-auto grid w-full max-w-7xl grid-cols-12 items-center gap-10">
-          <div className="col-span-12 lg:col-span-7">
+          <div className="pao-reveal-group col-span-12 lg:col-span-7">
             <SectionLabel tone="butter">Asesorías personalizadas</SectionLabel>
             <h1 className="mt-5 max-w-4xl font-pao-display text-5xl leading-[0.98] text-pao-butter sm:text-6xl lg:text-[5.2rem]">
               Construyamos nuevas posibilidades.
@@ -52,7 +52,7 @@ export function AdvisoryPage() {
             </div>
           </div>
           <div className="col-span-12 lg:col-span-5">
-            <div className="relative mx-auto max-w-md p-2 lg:ml-auto">
+            <div className="pao-reveal pao-reveal--right relative mx-auto max-w-md p-2 lg:ml-auto">
               <div className="border border-pao-butter/30 p-2">
                 <PaoImage
                   src="/pao/advisory-laptop.jpg"
@@ -79,7 +79,7 @@ export function AdvisoryPage() {
         className="scroll-mt-24 px-6 py-14 sm:py-20 lg:py-24"
       >
         <div className="mx-auto w-full max-w-7xl">
-          <div className="flex flex-col justify-between gap-6 border-b border-pao-wine/15 pb-8 md:flex-row md:items-end">
+          <div className="pao-reveal-group flex flex-col justify-between gap-6 border-b border-pao-wine/15 pb-8 md:flex-row md:items-end">
             <div className="max-w-2xl">
               <SectionLabel>Formas de acompañarte</SectionLabel>
               <h2 className="mt-4 font-pao-display text-4xl leading-tight text-pao-wine sm:text-5xl">
@@ -92,7 +92,7 @@ export function AdvisoryPage() {
             </p>
           </div>
 
-          <div className="mt-10 grid grid-cols-1 gap-x-8 gap-y-12 md:grid-cols-3">
+          <div className="pao-reveal-group mt-10 grid grid-cols-1 gap-x-8 gap-y-12 md:grid-cols-3">
             {advisories.map((advisory) => (
               <AdvisoryCard key={advisory.slug} advisory={advisory} />
             ))}
@@ -102,7 +102,7 @@ export function AdvisoryPage() {
 
       <section className="border-y border-pao-wine/15 bg-pao-surface-low px-6 py-14 sm:py-20">
         <div className="mx-auto w-full max-w-7xl">
-          <div className="grid grid-cols-12 items-end gap-6">
+          <div className="pao-reveal-group grid grid-cols-12 items-end gap-6">
             <div className="col-span-12 md:col-span-7">
               <SectionLabel>Cómo funciona</SectionLabel>
               <h2 className="mt-4 font-pao-display text-4xl leading-tight text-pao-wine sm:text-5xl">
@@ -115,7 +115,7 @@ export function AdvisoryPage() {
             </p>
           </div>
 
-          <ol className="mt-10 grid grid-cols-1 gap-0 border-t border-pao-wine/15 sm:grid-cols-2 lg:grid-cols-4">
+          <ol className="pao-reveal-group mt-10 grid grid-cols-1 gap-0 border-t border-pao-wine/15 sm:grid-cols-2 lg:grid-cols-4">
             {steps.map((step, index) => (
               <li
                 key={step.title}
@@ -137,7 +137,7 @@ export function AdvisoryPage() {
       </section>
 
       <section className="px-6 py-14 sm:py-20">
-        <div className="mx-auto grid w-full max-w-7xl grid-cols-12 gap-10">
+        <div className="pao-reveal-group mx-auto grid w-full max-w-7xl grid-cols-12 gap-10">
           <div className="col-span-12 lg:col-span-4">
             <SectionLabel>Preguntas frecuentes</SectionLabel>
             <h2 className="mt-4 font-pao-display text-4xl leading-tight text-pao-wine">
@@ -155,7 +155,7 @@ export function AdvisoryPage() {
             </p>
           </div>
           <div className="col-span-12 lg:col-span-7 lg:col-start-6">
-            <div className="divide-y divide-pao-wine/15 border-y border-pao-wine/15">
+            <div className="pao-reveal-group divide-y divide-pao-wine/15 border-y border-pao-wine/15">
               {advisoryFaqs.map((faq) => (
                 <details key={faq.question} className="group py-4">
                   <summary className="flex cursor-pointer items-center justify-between gap-4 font-pao-body text-sm font-semibold text-pao-wine">
@@ -170,7 +170,7 @@ export function AdvisoryPage() {
                 </details>
               ))}
             </div>
-            <div className="mt-8 flex flex-wrap gap-x-6 gap-y-3">
+            <div className="pao-reveal mt-8 flex flex-wrap gap-x-6 gap-y-3">
               <ArrowLink href="/demo#contacto">Hablemos</ArrowLink>
               <ArrowLink href="/shop">Descubre la tienda</ArrowLink>
             </div>

@@ -68,7 +68,7 @@ export function ProductPage({ slug }: ProductPageProps) {
   return (
     <div className="px-6 py-10 sm:py-14 lg:py-16">
       <div className="mx-auto w-full max-w-7xl">
-        <div className="flex flex-wrap items-center gap-2 font-pao-body text-xs text-pao-muted">
+        <div className="pao-reveal flex flex-wrap items-center gap-2 font-pao-body text-xs text-pao-muted">
           <a href="/shop" className="transition-colors hover:text-pao-wine">
             Shop
           </a>
@@ -78,7 +78,7 @@ export function ProductPage({ slug }: ProductPageProps) {
           <span className="text-pao-wine">{product.name}</span>
         </div>
 
-        <div className="mt-8 grid grid-cols-12 gap-8 lg:gap-12">
+        <div className="pao-reveal-group mt-8 grid grid-cols-12 gap-8 lg:gap-12">
           <div className="col-span-12 lg:col-span-7">
             <div className="bg-pao-surface p-2 shadow-[0_20px_50px_-24px_rgba(57,12,14,0.35)]">
               <PaoImage
@@ -191,7 +191,7 @@ export function ProductPage({ slug }: ProductPageProps) {
           </div>
         </div>
 
-        <div className="mt-16 grid grid-cols-12 gap-10 border-t border-pao-wine/15 pt-10">
+        <div className="pao-reveal-group mt-16 grid grid-cols-12 gap-10 border-t border-pao-wine/15 pt-10">
           <div className="col-span-12 md:col-span-4">
             <SectionLabel>Destinos</SectionLabel>
             <div className="mt-4 flex flex-wrap gap-2">
@@ -227,7 +227,7 @@ export function ProductPage({ slug }: ProductPageProps) {
         </div>
 
         <div className="mt-14 bg-pao-butter px-6 py-10 sm:px-10">
-          <div className="grid grid-cols-12 items-center gap-6">
+          <div className="pao-reveal-group grid grid-cols-12 items-center gap-6">
             <div className="col-span-12 md:col-span-8">
               <SectionLabel>Una mirada previa</SectionLabel>
               <h2 className="mt-3 max-w-2xl font-pao-display text-3xl leading-tight text-pao-wine sm:text-4xl">
@@ -251,7 +251,7 @@ export function ProductPage({ slug }: ProductPageProps) {
           </div>
         </div>
 
-        <div className="mt-14 grid grid-cols-12 gap-10">
+        <div className="pao-reveal-group mt-14 grid grid-cols-12 gap-10">
           <div className="col-span-12 lg:col-span-5">
             <SectionLabel>Preguntas frecuentes</SectionLabel>
             <div className="mt-6 divide-y divide-pao-wine/15 border-y border-pao-wine/15">
@@ -280,7 +280,7 @@ export function ProductPage({ slug }: ProductPageProps) {
           </div>
         </div>
 
-        <p className="mt-12 border-t border-pao-wine/15 pt-5 font-pao-body text-xs leading-5 text-pao-muted/75">
+        <p className="pao-reveal mt-12 border-t border-pao-wine/15 pt-5 font-pao-body text-xs leading-5 text-pao-muted/75">
           Demostración de producto. El precio y la disponibilidad son
           provisionales. La experiencia de compra no procesa pagos reales en este
           prototipo.

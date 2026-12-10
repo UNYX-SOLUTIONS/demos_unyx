@@ -11,6 +11,10 @@ export const paoImageWidths: Record<string, number[]> = {
   "journal-02-embarque": [400, 640, 760],
   "journal-03-matcha": [400, 640, 820],
   "journal-04-west-village": [400, 640, 760],
+  "journal-05-italia": [400, 600],
+  "journal-06-nubes": [400, 640, 760],
+  "journal-07-ideas": [400, 640, 760],
+  "journal-08-ecuador": [400, 640],
 };
 
 export const paoImageDimensions: Record<string, [number, number]> = {
@@ -26,6 +30,10 @@ export const paoImageDimensions: Record<string, [number, number]> = {
   "journal-02-embarque": [760, 760],
   "journal-03-matcha": [820, 612],
   "journal-04-west-village": [760, 1018],
+  "journal-05-italia": [600, 800],
+  "journal-06-nubes": [760, 760],
+  "journal-07-ideas": [760, 570],
+  "journal-08-ecuador": [640, 854],
 };
 
 export function getPaoImageKey(src: string) {

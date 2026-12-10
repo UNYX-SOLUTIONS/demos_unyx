@@ -29,7 +29,7 @@ export function AccountLayout({
   return (
     <div className="px-6 py-10 sm:py-14">
       <div className="mx-auto w-full max-w-7xl">
-        <header className="border-b border-pao-wine/15 pb-8">
+        <header className="pao-reveal-group border-b border-pao-wine/15 pb-8">
           <SectionLabel>Mi cuenta</SectionLabel>
           <h1 className="mt-3 font-pao-display text-4xl leading-tight text-pao-wine sm:text-5xl">
             ¡Hola, {accountUser.firstName}!
@@ -40,7 +40,7 @@ export function AccountLayout({
         </header>
 
         <div className="mt-8 grid grid-cols-12 gap-8 lg:gap-12">
-          <aside className="col-span-12 lg:col-span-3">
+          <aside className="pao-reveal col-span-12 lg:col-span-3">
             <nav
               aria-label="Navegación de mi cuenta"
               className="flex gap-2 overflow-x-auto border-b border-pao-wine/15 pb-3 lg:flex-col lg:border-b-0 lg:pb-0"
@@ -74,7 +74,7 @@ export function AccountLayout({
             </p>
           </aside>
 
-          <div className="col-span-12 lg:col-span-8 lg:col-start-5">
+          <div className="pao-reveal-group col-span-12 lg:col-span-8 lg:col-start-5">
             {title && (
               <div className="border-b border-pao-wine/15 pb-5">
                 <h2 className="font-pao-display text-2xl text-pao-wine sm:text-3xl">

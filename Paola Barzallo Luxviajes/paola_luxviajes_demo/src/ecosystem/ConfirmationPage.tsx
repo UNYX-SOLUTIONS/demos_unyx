@@ -21,7 +21,7 @@ export function ConfirmationPage({ type = "digital" }: { type?: string }) {
   return (
     <div className="px-6 py-14 sm:py-20">
       <div className="mx-auto w-full max-w-5xl">
-        <div className="border-b border-pao-wine/15 pb-8">
+        <div className="pao-reveal-group border-b border-pao-wine/15 pb-8">
           <div className="flex h-10 w-10 items-center justify-center rounded-full border border-pao-wine/25 text-pao-wine">
             <Check className="h-4 w-4" />
           </div>
@@ -41,7 +41,7 @@ export function ConfirmationPage({ type = "digital" }: { type?: string }) {
           </p>
         </div>
 
-        <div className="mt-8 grid grid-cols-12 gap-8">
+        <div className="pao-reveal-group mt-8 grid grid-cols-12 gap-8">
           <div className="col-span-12 lg:col-span-7">
             {showDigital && (
               <section className="rounded-sm border border-pao-wine/15 bg-pao-surface-low/55 p-6">
@@ -185,7 +185,7 @@ export function ConfirmationPage({ type = "digital" }: { type?: string }) {
           </aside>
         </div>
 
-        <p className="mt-10 border-t border-pao-wine/15 pt-4 font-pao-body text-xs leading-5 text-pao-muted/75">
+        <p className="pao-reveal mt-10 border-t border-pao-wine/15 pt-4 font-pao-body text-xs leading-5 text-pao-muted/75">
           Demostración de confirmación. Los datos de pedido, pago y reserva son
           provisionales y no corresponden a una operación real.
         </p>

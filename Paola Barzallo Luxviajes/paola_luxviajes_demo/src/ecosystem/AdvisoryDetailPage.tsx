@@ -37,7 +37,7 @@ export function AdvisoryDetailPage({ slug }: { slug: string }) {
     <>
       <div className="px-6 py-10 sm:py-14">
         <div className="mx-auto w-full max-w-7xl">
-          <div className="flex flex-wrap items-center gap-2 font-pao-body text-xs text-pao-muted">
+          <div className="pao-reveal flex flex-wrap items-center gap-2 font-pao-body text-xs text-pao-muted">
             <a href="/asesorias" className="transition-colors hover:text-pao-wine">
               Asesorías
             </a>
@@ -45,7 +45,7 @@ export function AdvisoryDetailPage({ slug }: { slug: string }) {
             <span className="text-pao-wine">{advisory.name}</span>
           </div>
 
-          <div className="mt-8 grid grid-cols-12 items-start gap-8 lg:gap-12">
+          <div className="pao-reveal-group mt-8 grid grid-cols-12 items-start gap-8 lg:gap-12">
             <div className="col-span-12 lg:col-span-6">
               <div className="bg-pao-surface p-2 shadow-[0_20px_50px_-24px_rgba(57,12,14,0.35)]">
                 <PaoImage
@@ -130,7 +130,7 @@ export function AdvisoryDetailPage({ slug }: { slug: string }) {
       </div>
 
       <section className="border-y border-pao-wine/15 bg-pao-surface-low px-6 py-14 sm:py-18">
-        <div className="mx-auto grid w-full max-w-7xl grid-cols-12 gap-10">
+        <div className="pao-reveal-group mx-auto grid w-full max-w-7xl grid-cols-12 gap-10">
           <div className="col-span-12 lg:col-span-6">
             <SectionLabel>A quién acompaña</SectionLabel>
             <h2 className="mt-3 font-pao-display text-3xl leading-tight text-pao-wine sm:text-4xl">
@@ -173,7 +173,7 @@ export function AdvisoryDetailPage({ slug }: { slug: string }) {
       </section>
 
       <section className="px-6 py-14 sm:py-20">
-        <div className="mx-auto grid w-full max-w-7xl grid-cols-12 gap-10">
+        <div className="pao-reveal-group mx-auto grid w-full max-w-7xl grid-cols-12 gap-10">
           <div className="col-span-12 lg:col-span-4">
             <SectionLabel>Cómo funciona</SectionLabel>
             <h2 className="mt-3 font-pao-display text-4xl leading-tight text-pao-wine">
@@ -185,7 +185,7 @@ export function AdvisoryDetailPage({ slug }: { slug: string }) {
             </p>
           </div>
           <div className="col-span-12 lg:col-span-7 lg:col-start-6">
-            <ol className="divide-y divide-pao-wine/15 border-y border-pao-wine/15">
+            <ol className="pao-reveal-group divide-y divide-pao-wine/15 border-y border-pao-wine/15">
               {[
                 ["Elige tu modalidad", "Virtual o presencial, según disponibilidad."],
                 ["Selecciona fecha y hora", "Consulta el calendario en zona horaria de Ecuador."],
@@ -212,7 +212,7 @@ export function AdvisoryDetailPage({ slug }: { slug: string }) {
       </section>
 
       <section className="bg-pao-wine px-6 py-14 text-pao-ivory sm:py-18">
-        <div className="mx-auto grid w-full max-w-7xl grid-cols-12 items-center gap-8">
+        <div className="pao-reveal-group mx-auto grid w-full max-w-7xl grid-cols-12 items-center gap-8">
           <div className="col-span-12 md:col-span-8">
             <SectionLabel tone="butter">Un detalle importante</SectionLabel>
             <p className="mt-4 max-w-3xl font-pao-display text-3xl leading-tight text-pao-butter sm:text-4xl">
@@ -229,7 +229,7 @@ export function AdvisoryDetailPage({ slug }: { slug: string }) {
       </section>
 
       <section className="px-6 py-14 sm:py-20">
-        <div className="mx-auto grid w-full max-w-7xl grid-cols-12 gap-10">
+        <div className="pao-reveal-group mx-auto grid w-full max-w-7xl grid-cols-12 gap-10">
           <div className="col-span-12 lg:col-span-4">
             <SectionLabel>Preguntas frecuentes</SectionLabel>
             <h2 className="mt-3 font-pao-display text-4xl leading-tight text-pao-wine">
@@ -240,7 +240,7 @@ export function AdvisoryDetailPage({ slug }: { slug: string }) {
             </ArrowLink>
           </div>
           <div className="col-span-12 lg:col-span-7 lg:col-start-6">
-            <div className="divide-y divide-pao-wine/15 border-y border-pao-wine/15">
+            <div className="pao-reveal-group divide-y divide-pao-wine/15 border-y border-pao-wine/15">
               {advisoryFaqs.map((faq) => (
                 <details key={faq.question} className="group py-4">
                   <summary className="flex cursor-pointer items-center justify-between gap-4 font-pao-body text-sm font-semibold text-pao-wine">

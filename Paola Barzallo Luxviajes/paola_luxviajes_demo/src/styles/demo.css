@@ -1,4 +1,4 @@
-﻿/* Estilos exclusivos de la demo de Pao Barzallo.
+/* Estilos exclusivos de la demo de Pao Barzallo.
    Todo va prefijado con .pao-demo para no afectar la propuesta comercial. */
 
 .pao-demo ::selection {
@@ -338,7 +338,7 @@
 }
 
 /* --------------------------------------------------------------------------
-   Capa responsive por ancho + altura + orientaciÃ³n.
+   Capa responsive por ancho + altura + orientación.
    Conserva la estructura y los textos; ajusta proporciones y ritmo vertical.
    -------------------------------------------------------------------------- */
 
@@ -448,7 +448,7 @@
   padding-bottom: clamp(1.25rem, 3svh, 2rem);
 }
 
-/* Hero: conserva 100svh y la foto, ajusta solo el ritmo y la escala del tÃ­tulo. */
+/* Hero: conserva 100svh y la foto, ajusta solo el ritmo y la escala del título. */
 .pao-demo #inicio {
   min-height: 100dvh;
   padding-top: calc(var(--pao-header-height) + clamp(1.25rem, 5svh, 3rem));
@@ -479,7 +479,7 @@
   }
 }
 
-/* Sobre mÃ­: el ancho del bloque se deriva de la altura disponible. */
+/* Sobre mí: el ancho del bloque se deriva de la altura disponible. */
 .pao-demo .pao-about-photo {
   aspect-ratio: 913 / 1235;
 }
@@ -531,7 +531,7 @@
   }
 }
 
-/* Shop: en 7/5 la fila responde a la altura; en mÃ³vil las imÃ¡genes se limitan. */
+/* Shop: en 7/5 la fila responde a la altura; en móvil las imágenes se limitan. */
 .pao-demo .pao-shop-main-media,
 .pao-demo .pao-shop-card-media {
   min-width: 0;
@@ -679,7 +679,7 @@
   }
 }
 
-/* Footer: la firma editorial tambiÃ©n se adapta a la altura. */
+/* Footer: la firma editorial también se adapta a la altura. */
 .pao-demo #contacto .pao-wordmark {
   font-size: clamp(2.5rem, min(13.5vw, 16svh), 12rem);
 }
@@ -1383,6 +1383,22 @@
   animation: pao-shop-card-in 850ms var(--pao-ease-out) 800ms both;
 }
 
+.pao-journal-section.pao-is-revealed .pao-journal-item:nth-child(5) {
+  animation: pao-shop-card-in 850ms var(--pao-ease-out) 950ms both;
+}
+
+.pao-journal-section.pao-is-revealed .pao-journal-item:nth-child(6) {
+  animation: pao-shop-card-in 850ms var(--pao-ease-out) 1100ms both;
+}
+
+.pao-journal-section.pao-is-revealed .pao-journal-item:nth-child(7) {
+  animation: pao-shop-card-in 850ms var(--pao-ease-out) 1250ms both;
+}
+
+.pao-journal-section.pao-is-revealed .pao-journal-item:nth-child(8) {
+  animation: pao-shop-card-in 850ms var(--pao-ease-out) 1400ms both;
+}
+
 .pao-journal-section.pao-is-revealed
   .pao-journal-item:nth-child(1)
   .pao-journal-caption {
@@ -1405,6 +1421,30 @@
   .pao-journal-item:nth-child(4)
   .pao-journal-caption {
   animation: pao-fade-up 500ms var(--pao-ease-out) 1000ms both;
+}
+
+.pao-journal-section.pao-is-revealed
+  .pao-journal-item:nth-child(5)
+  .pao-journal-caption {
+  animation: pao-fade-up 500ms var(--pao-ease-out) 1150ms both;
+}
+
+.pao-journal-section.pao-is-revealed
+  .pao-journal-item:nth-child(6)
+  .pao-journal-caption {
+  animation: pao-fade-up 500ms var(--pao-ease-out) 1300ms both;
+}
+
+.pao-journal-section.pao-is-revealed
+  .pao-journal-item:nth-child(7)
+  .pao-journal-caption {
+  animation: pao-fade-up 500ms var(--pao-ease-out) 1450ms both;
+}
+
+.pao-journal-section.pao-is-revealed
+  .pao-journal-item:nth-child(8)
+  .pao-journal-caption {
+  animation: pao-fade-up 500ms var(--pao-ease-out) 1600ms both;
 }
 
 .pao-journal-section.pao-is-revealed .pao-journal-progress {

@@ -197,7 +197,7 @@ export function ProductCard({ product }: { product: Product }) {
 
   if (!product.available) {
     return (
-      <article className="pao-eco-product-card flex flex-col opacity-80">
+      <article className="pao-eco-product-card pao-eco-product-card--unavailable flex flex-col">
         {content}
       </article>
     );
@@ -391,7 +391,7 @@ export function EcoModal({
         type="button"
         aria-label="Cerrar"
         onClick={onClose}
-        className="absolute inset-0 bg-pao-wine/50 backdrop-blur-[2px]"
+        className="pao-eco-overlay absolute inset-0 bg-pao-wine/50 backdrop-blur-[2px]"
       />
       <div
         className={`pao-modal-panel relative flex max-h-[100dvh] w-full flex-col overflow-hidden rounded-t-sm bg-pao-ivory text-pao-ink shadow-[0_24px_80px_-30px_rgba(57,12,14,0.5)] sm:max-h-[calc(100dvh-3rem)] sm:rounded-sm ${

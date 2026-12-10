@@ -108,7 +108,7 @@ export function CheckoutPage() {
   return (
     <div className="px-6 py-10 sm:py-14">
       <div className="mx-auto w-full max-w-7xl">
-        <div className="flex flex-wrap items-end justify-between gap-4 border-b border-pao-wine/15 pb-6">
+        <div className="pao-reveal-group flex flex-wrap items-end justify-between gap-4 border-b border-pao-wine/15 pb-6">
           <div>
             <SectionLabel>Compra segura</SectionLabel>
             <h1 className="mt-3 font-pao-display text-4xl leading-tight text-pao-wine sm:text-5xl">
@@ -130,7 +130,7 @@ export function CheckoutPage() {
                 event.preventDefault();
                 pay();
               }}
-              className="space-y-8"
+              className="pao-reveal-group space-y-8"
               noValidate
             >
               <section>
@@ -305,13 +305,13 @@ export function CheckoutPage() {
             </form>
           </div>
 
-          <aside className="col-span-12 lg:col-span-5">
+          <aside className="pao-reveal pao-reveal--right col-span-12 lg:col-span-5">
             <div className="lg:sticky lg:top-28">
               <div className="border border-pao-wine/15 bg-pao-surface-low/55 p-5 sm:p-6">
                 <h2 className="font-pao-display text-2xl text-pao-wine">
                   Resumen del pedido
                 </h2>
-                <ul className="mt-5 divide-y divide-pao-wine/15">
+                <ul className="pao-reveal-group mt-5 divide-y divide-pao-wine/15">
                   {cart.map((item) => (
                     <li key={`${item.kind}-${item.id}`} className="flex gap-4 py-4 first:pt-0 last:pb-0">
                       {item.image && (
