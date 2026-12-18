@@ -107,6 +107,27 @@ type EcosystemAppProps = {
   search: string;
 };
 
+function scrollToHashTarget(hash: string) {
+  let id: string;
+  try {
+    id = decodeURIComponent(hash.replace(/^#/, ""));
+  } catch {
+    id = hash.replace(/^#/, "");
+  }
+  if (!id) return false;
+
+  const target = document.getElementById(id);
+  if (!target) return false;
+
+  const header = document.querySelector("header");
+  const headerHeight = header?.getBoundingClientRect().height ?? 0;
+  const top =
+    target.getBoundingClientRect().top + window.scrollY - headerHeight - 16;
+
+  window.scrollTo({ top: Math.max(0, top), left: 0, behavior: "instant" });
+  return true;
+}
+
 export function EcosystemApp({ pathname, search }: EcosystemAppProps) {
   const prefetched = useRef(new Set<string>());
   const pageRef = useRef<HTMLDivElement>(null);
@@ -114,6 +135,7 @@ export function EcosystemApp({ pathname, search }: EcosystemAppProps) {
   const [currentLocation, setCurrentLocation] = useState(() => ({
     pathname: pathname.replace(/\/+$/, "") || "/",
     search,
+    hash: window.location.hash,
   }));
   const cleanPath = currentLocation.pathname;
   const parts = cleanPath.split("/").filter(Boolean);
@@ -181,14 +203,45 @@ export function EcosystemApp({ pathname, search }: EcosystemAppProps) {
 
   useEffect(() => {
     document.title = `${title} · Pao Barzallo`;
-    window.scrollTo({ top: 0, left: 0, behavior: "auto" });
-  }, [cleanPath, title]);
+
+    if (!currentLocation.hash) {
+      window.scrollTo({ top: 0, left: 0, behavior: "auto" });
+      return;
+    }
+
+    const hash = currentLocation.hash;
+    let cancelled = false;
+    let frame = 0;
+    const deadline = window.setTimeout(() => {
+      cancelled = true;
+      if (frame) window.cancelAnimationFrame(frame);
+    }, 4000);
+
+    const tryScroll = () => {
+      if (cancelled) return;
+      if (scrollToHashTarget(hash)) {
+        cancelled = true;
+        window.clearTimeout(deadline);
+        return;
+      }
+      frame = window.requestAnimationFrame(tryScroll);
+    };
+
+    frame = window.requestAnimationFrame(tryScroll);
+
+    return () => {
+      cancelled = true;
+      window.clearTimeout(deadline);
+      if (frame) window.cancelAnimationFrame(frame);
+    };
+  }, [cleanPath, currentLocation.hash, title]);
 
   useEffect(() => {
     const onPopState = () => {
       setCurrentLocation({
         pathname: window.location.pathname.replace(/\/+$/, "") || "/",
         search: window.location.search,
+        hash: window.location.hash,
       });
     };
 
@@ -230,12 +283,12 @@ export function EcosystemApp({ pathname, search }: EcosystemAppProps) {
 
     event.preventDefault();
     const nextPath = url.pathname.replace(/\/+$/, "") || "/";
-    const pathChanged = nextPath !== cleanPath;
     window.history.pushState(null, "", `${nextPath}${url.search}${url.hash}`);
-    setCurrentLocation({ pathname: nextPath, search: url.search });
-    if (pathChanged) {
-      window.scrollTo({ top: 0, left: 0, behavior: "auto" });
-    }
+    setCurrentLocation({
+      pathname: nextPath,
+      search: url.search,
+      hash: url.hash,
+    });
   };
 
   const prefetchRoute = (target: EventTarget | null) => {

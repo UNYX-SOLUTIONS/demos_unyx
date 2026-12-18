@@ -36,15 +36,15 @@ export function DemoHero() {
           </div>
 
           <p className="pao-hero-description max-w-md font-pao-body text-2xl font-normal text-pao-ivory">
-            Viajes, negocios y una vida llena de posibilidades.
+            La experiencia te acompaña en esta nueva aventura.
           </p>
 
           <div className="pao-hero-cta-entry pt-1">
             <a
-              href="#sobre-mi"
+              href="#asesorias"
               className="pao-hero-cta inline-flex items-center justify-center gap-2 rounded-sm bg-pao-butter px-8 py-4 font-pao-body text-base font-semibold text-pao-wine hover:bg-pao-ivory"
             >
-              <span>Descubre mi mundo <span className="pao-hero-cta-arrow">↗</span></span>
+              <span>Agenda ya <span className="pao-hero-cta-arrow">↗</span></span>
             </a>
           </div>
         </div>

@@ -6,9 +6,7 @@ import { DemoBackLink } from "./DemoBackLink";
 import { DemoFooter } from "./DemoFooter";
 import { DemoHeader } from "./DemoHeader";
 import { DemoHero } from "./DemoHero";
-import { FeaturedGuideSection } from "./FeaturedGuideSection";
 import { IdentityStrip } from "./IdentityStrip";
-import { JournalSection } from "./JournalSection";
 import { NewsletterSection } from "./NewsletterSection";
 import { ShopSection } from "./ShopSection";
 
@@ -70,10 +68,8 @@ export default function DemoApp() {
         <DemoHero />
         <IdentityStrip />
         <AboutSection />
-        <ShopSection />
-        <FeaturedGuideSection />
         <AdvisorySection />
-        <JournalSection />
+        <ShopSection />
       </main>
 
       <div id="contacto" className="pao-endcap">

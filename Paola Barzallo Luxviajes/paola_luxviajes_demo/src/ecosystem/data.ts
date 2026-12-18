@@ -28,6 +28,7 @@ export type Advisory = {
   slug: string;
   name: string;
   shortDescription: string;
+  cardDescription: string;
   description: string;
   modalities: string[];
   duration: string;
@@ -193,9 +194,10 @@ export const advisories: Advisory[] = [
     name: "Impulsa tu negocio",
     shortDescription:
       "Una sesión para ordenar ideas, encontrar tu siguiente paso y dar forma a una estrategia realista.",
+    cardDescription: "Ordena ideas y traza una estrategia real.",
     description:
       "Un espacio de conversación y trabajo para revisar tu negocio, tus objetivos y las oportunidades que tienes delante. Partimos de tu contexto y construimos un siguiente paso claro.",
-    modalities: ["Virtual", "Presencial"],
+    modalities: ["Virtual"],
     duration: "60 min",
     price: 85,
     image: "/pao/advisory-laptop.jpg",
@@ -223,6 +225,7 @@ export const advisories: Advisory[] = [
     name: "Estrategia de marca personal",
     shortDescription:
       "Dale forma a tu historia, tu voz y la manera en que quieres presentarte al mundo.",
+    cardDescription: "Potencia tu historia y tu presencia.",
     description:
       "Una asesoría para explorar tu marca personal desde la autenticidad: qué quieres comunicar, a quién y cómo hacerlo con coherencia.",
     modalities: ["Virtual"],
@@ -253,6 +256,7 @@ export const advisories: Advisory[] = [
     name: "Planifica tu próximo viaje",
     shortDescription:
       "Una ayuda cercana para convertir una idea de viaje en un plan que se adapte a ti.",
+    cardDescription: "Diseña un viaje a tu estilo.",
     description:
       "Revisamos juntas el destino, el tiempo disponible y lo que te gustaría vivir para construir una ruta con ritmo propio.",
     modalities: ["Virtual"],

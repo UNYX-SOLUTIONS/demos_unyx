@@ -16,7 +16,22 @@ import {
 
 export function AdvisoryDetailPage({ slug }: { slug: string }) {
   const advisory = findAdvisory(slug);
-  const [bookingOpen, setBookingOpen] = useState(false);
+  const [bookingOpen, setBookingOpen] = useState(
+    () => new URLSearchParams(window.location.search).get("reservar") === "1"
+  );
+
+  const closeBooking = () => {
+    setBookingOpen(false);
+    const url = new URL(window.location.href);
+    if (url.searchParams.has("reservar")) {
+      url.searchParams.delete("reservar");
+      window.history.replaceState(
+        null,
+        "",
+        `${url.pathname}${url.search}${url.hash}`
+      );
+    }
+  };
 
   if (!advisory) {
     return (
@@ -262,7 +277,7 @@ export function AdvisoryDetailPage({ slug }: { slug: string }) {
       <BookingModal
         advisory={advisory}
         open={bookingOpen}
-        onClose={() => setBookingOpen(false)}
+        onClose={closeBooking}
       />
     </>
   );
