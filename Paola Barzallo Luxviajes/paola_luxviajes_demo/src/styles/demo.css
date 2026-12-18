@@ -2,7 +2,7 @@
    Todo va prefijado con .pao-demo para no afectar la propuesta comercial. */
 
 .pao-demo ::selection {
-  background-color: var(--color-pao-butter, #F5E8B8);
+  background-color: var(--color-pao-butter, #F5ECC7);
   color: #390c0e;
 }
 
