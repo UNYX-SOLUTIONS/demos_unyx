@@ -33,6 +33,11 @@ const AdvisoryDetailPage = lazy(() =>
     default: module.AdvisoryDetailPage,
   }))
 );
+const VisaAdvisoriesPage = lazy(() =>
+  import("./VisaAdvisoriesPage").then((module) => ({
+    default: module.VisaAdvisoriesPage,
+  }))
+);
 const CheckoutPage = lazy(() =>
   import("./CheckoutPage").then((module) => ({ default: module.CheckoutPage }))
 );
@@ -73,6 +78,7 @@ const routeLoaders: Record<string, () => Promise<unknown>> = {
   product: () => import("./ProductPage"),
   advisory: () => import("./AdvisoryPage"),
   advisoryDetail: () => import("./AdvisoryDetailPage"),
+  visaAdvisories: () => import("./VisaAdvisoriesPage"),
   checkout: () => import("./CheckoutPage"),
   confirmation: () => import("./ConfirmationPage"),
   account: () => import("./AccountOverviewPage"),
@@ -91,6 +97,7 @@ function getRouteLoader(path: string) {
   if (path === "/shop") return routeLoaders.shop;
   if (path.startsWith("/shop/")) return routeLoaders.product;
   if (path === "/asesorias") return routeLoaders.advisory;
+  if (path === "/asesorias/visas") return routeLoaders.visaAdvisories;
   if (path.startsWith("/asesorias/")) return routeLoaders.advisoryDetail;
   if (path === "/checkout") return routeLoaders.checkout;
   if (path === "/checkout/confirmacion") return routeLoaders.confirmation;
@@ -155,6 +162,13 @@ export function EcosystemApp({ pathname, search }: EcosystemAppProps) {
   } else if (parts.length === 1 && parts[0] === "asesorias") {
     page = <AdvisoryPage />;
     title = "Asesorías";
+  } else if (
+    parts.length === 2 &&
+    parts[0] === "asesorias" &&
+    parts[1] === "visas"
+  ) {
+    page = <VisaAdvisoriesPage />;
+    title = "Asesorías de visas";
   } else if (parts.length === 2 && parts[0] === "asesorias") {
     page = <AdvisoryDetailPage slug={parts[1]} />;
     title = "Detalle de asesoría";

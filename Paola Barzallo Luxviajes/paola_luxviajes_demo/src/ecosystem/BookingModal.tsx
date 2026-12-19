@@ -66,6 +66,12 @@ export function BookingModal({ advisory, open, onClose }: BookingModalProps) {
   const next = () => setStep((current) => Math.min(3, current + 1));
   const back = () => setStep((current) => Math.max(1, current - 1));
 
+  const durationLabel = advisory.duration ?? "Duración por confirmar";
+  const priceLabel =
+    advisory.price !== null
+      ? formatPrice(advisory.price, advisory.currency)
+      : advisory.priceLabel ?? "Precio por confirmar";
+
   const finish = () => {
     if (!modality || !dateKey || !time) return;
 
@@ -73,7 +79,9 @@ export function BookingModal({ advisory, open, onClose }: BookingModalProps) {
       id: `${advisory.slug}-${dateKey}-${time}`,
       kind: "advisory",
       title: advisory.name,
-      subtitle: `${modality} · Sesión de ${advisory.duration}`,
+      subtitle: `${modality} · ${
+        advisory.duration ? `Sesión de ${advisory.duration}` : durationLabel
+      }`,
       price: advisory.price,
       image: advisory.image,
       meta: {
@@ -82,6 +90,9 @@ export function BookingModal({ advisory, open, onClose }: BookingModalProps) {
         time,
         duration: advisory.duration,
         advisorySlug: advisory.slug,
+        advisoryId: advisory.id,
+        destination: advisory.destination,
+        currency: advisory.currency,
       },
     });
     onClose();
@@ -178,13 +189,15 @@ export function BookingModal({ advisory, open, onClose }: BookingModalProps) {
                 {advisory.name}
               </p>
               <p className="mt-2 font-pao-body text-sm text-pao-muted">
-                {advisory.duration} · {advisory.modalities.join(" / ")}
+                {durationLabel} · {advisory.modalities.join(" / ")}
               </p>
               <p className="mt-4 font-pao-body text-lg font-semibold text-pao-wine">
-                {formatPrice(advisory.price)}
+                {priceLabel}
               </p>
               <p className="mt-2 font-pao-body text-[11px] leading-5 text-pao-muted/75">
-                Precio demostrativo. Se confirma antes del pago.
+                {advisory.price !== null
+                  ? "Precio demostrativo. Se confirma antes del pago."
+                  : "Precio por confirmar. El pago se habilitará cuando esté configurado."}
               </p>
             </aside>
           </div>
@@ -409,14 +422,14 @@ export function BookingModal({ advisory, open, onClose }: BookingModalProps) {
                 <dt className="text-[10px] uppercase tracking-[0.12em] text-pao-muted">
                   Duración
                 </dt>
-                <dd className="mt-1 text-pao-wine">{advisory.duration}</dd>
+                <dd className="mt-1 text-pao-wine">{durationLabel}</dd>
               </div>
               <div className="border-t border-pao-wine/15 pt-3">
                 <dt className="text-[10px] uppercase tracking-[0.12em] text-pao-muted">
                   Precio
                 </dt>
                 <dd className="mt-1 font-semibold text-pao-wine">
-                  {formatPrice(advisory.price)}
+                  {priceLabel}
                 </dd>
               </div>
             </dl>
@@ -430,7 +443,11 @@ export function BookingModal({ advisory, open, onClose }: BookingModalProps) {
             >
               Volver
             </button>
-            <PrimaryButton onClick={finish}>Continuar al pago</PrimaryButton>
+            <PrimaryButton onClick={finish}>
+              {advisory.price !== null
+                ? "Continuar al pago"
+                : "Continuar con la reserva"}
+            </PrimaryButton>
           </div>
         </div>
       )}

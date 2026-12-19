@@ -61,7 +61,10 @@ export function PaoEcosystemProvider({ children }: PaoEcosystemProviderProps) {
       const exists = current.some(
         (entry) => entry.id === item.id && entry.kind === item.kind
       );
-      return exists ? current : [...current, item];
+      if (exists) return current;
+      const next = [...current, item];
+      window.sessionStorage.setItem(CART_KEY, JSON.stringify(next));
+      return next;
     });
   };
 
@@ -104,7 +107,7 @@ export function PaoEcosystemProvider({ children }: PaoEcosystemProviderProps) {
       authOpen,
       authMode,
       cartCount: cart.length,
-      cartSubtotal: cart.reduce((total, item) => total + item.price, 0),
+      cartSubtotal: cart.reduce((total, item) => total + (item.price ?? 0), 0),
       addToCart,
       removeCartItem,
       updateCartItem,

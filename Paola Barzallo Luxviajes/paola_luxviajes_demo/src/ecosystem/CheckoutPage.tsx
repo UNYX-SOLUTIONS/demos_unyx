@@ -76,6 +76,7 @@ export function CheckoutPage() {
 
   const hasAdvisory = cart.some((item) => item.kind === "advisory");
   const hasProduct = cart.some((item) => item.kind === "product");
+  const hasPendingPrice = cart.some((item) => item.price === null);
   const confirmationType = hasAdvisory && hasProduct ? "mixta" : hasAdvisory ? "asesoria" : "digital";
 
   if (cart.length === 0) {
@@ -83,7 +84,7 @@ export function CheckoutPage() {
       <div className="px-6 py-20">
         <div className="mx-auto max-w-3xl">
           <EmptyState
-            title="Tu bolsa está esperando una aventura."
+            title="Tu carrito está esperando una aventura."
             description="Agrega una guía o una asesoría para ver el resumen de tu pedido y continuar al pago."
             href="/shop"
             label="Explorar la tienda"
@@ -94,6 +95,12 @@ export function CheckoutPage() {
   }
 
   const pay = () => {
+    if (hasPendingPrice) {
+      setError(
+        "El precio de esta asesoría está por confirmar. El pago se habilitará cuando esté configurado."
+      );
+      return;
+    }
     if (!accepted) {
       setError("Acepta los términos y la política de privacidad para continuar.");
       return;
@@ -255,12 +262,26 @@ export function CheckoutPage() {
                   </p>
                 )}
 
+                {hasPendingPrice && (
+                  <p
+                    role="status"
+                    className="mt-4 font-pao-body text-xs leading-5 text-pao-muted"
+                  >
+                    El precio de esta asesoría está por confirmar. No se
+                    habilitará ningún cobro hasta que se configure.
+                  </p>
+                )}
+
                 <PrimaryButton
                   type="submit"
                   className="mt-5 w-full"
-                  disabled={processing}
+                  disabled={processing || hasPendingPrice}
                 >
-                  {processing ? "Procesando..." : "Continuar al pago seguro"}
+                  {hasPendingPrice
+                    ? "Precio por confirmar"
+                    : processing
+                      ? "Procesando..."
+                      : "Continuar al pago seguro"}
                 </PrimaryButton>
 
                 <p className="mt-3 font-pao-body text-[11px] leading-5 text-pao-muted/75">
@@ -337,7 +358,9 @@ export function CheckoutPage() {
                         )}
                       </div>
                       <span className="font-pao-body text-sm font-semibold text-pao-wine">
-                        {formatPrice(item.price)}
+                        {item.price !== null
+                          ? formatPrice(item.price, item.meta?.currency)
+                          : "Precio por confirmar"}
                       </span>
                     </li>
                   ))}
@@ -345,7 +368,11 @@ export function CheckoutPage() {
                 <div className="mt-5 space-y-2 border-t border-pao-wine/15 pt-4 font-pao-body text-sm">
                   <div className="flex justify-between text-pao-muted">
                     <span>Subtotal</span>
-                    <span>{formatPrice(cartSubtotal)}</span>
+                    <span>
+                      {hasPendingPrice
+                        ? "Por confirmar"
+                        : formatPrice(cartSubtotal)}
+                    </span>
                   </div>
                   <div className="flex justify-between text-pao-muted">
                     <span>Impuestos</span>
@@ -353,7 +380,11 @@ export function CheckoutPage() {
                   </div>
                   <div className="flex justify-between border-t border-pao-wine/15 pt-3 text-base font-semibold text-pao-wine">
                     <span>Total</span>
-                    <span>{formatPrice(cartSubtotal)}</span>
+                    <span>
+                      {hasPendingPrice
+                        ? "Por confirmar"
+                        : formatPrice(cartSubtotal)}
+                    </span>
                   </div>
                 </div>
                 <p className="mt-4 font-pao-body text-[11px] leading-5 text-pao-muted/75">

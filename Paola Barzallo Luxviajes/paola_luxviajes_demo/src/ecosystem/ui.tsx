@@ -214,10 +214,13 @@ export function ProductCard({ product }: { product: Product }) {
 }
 
 export function AdvisoryCard({ advisory }: { advisory: Advisory }) {
+  const href = advisory.ctaHref ?? `/asesorias/${advisory.slug}`;
+  const meta = advisory.cardMeta ?? advisory.duration;
+
   return (
     <article className="pao-eco-advisory-card flex flex-col">
       <a
-        href={`/asesorias/${advisory.slug}`}
+        href={href}
         className="group flex flex-1 flex-col"
       >
         <div className="overflow-hidden rounded-sm bg-pao-surface-low">
@@ -247,12 +250,17 @@ export function AdvisoryCard({ advisory }: { advisory: Advisory }) {
               <span className="font-pao-body text-sm font-semibold text-pao-wine">
                 {advisory.modalities.join(" · ")}
               </span>
-              <span className="ml-2 font-pao-body text-xs text-pao-muted">
-                {advisory.duration}
-              </span>
+              {meta && (
+                <span className="ml-2 font-pao-body text-xs text-pao-muted">
+                  {meta}
+                </span>
+              )}
             </div>
             <span className="font-pao-body text-sm font-semibold text-pao-wine">
-              {formatPrice(advisory.price)} · Conoce más ↗
+              {advisory.price !== null
+                ? formatPrice(advisory.price, advisory.currency)
+                : advisory.priceLabel ?? "Precio por confirmar"}{" "}
+              · {advisory.ctaLabel ?? "Conoce más"} ↗
             </span>
           </div>
         </div>

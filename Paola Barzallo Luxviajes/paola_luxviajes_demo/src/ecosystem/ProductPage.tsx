@@ -1,18 +1,18 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Check } from "lucide-react";
 
 import { PaoImage } from "@/components/PaoImage";
 
-import { findProduct, formatPrice, products, shopFaqs } from "./data";
+import { findProduct, formatPrice, shopFaqs } from "./data";
 import { usePaoEcosystem } from "./store";
 import {
   ArrowLink,
   EmptyState,
   PrimaryButton,
-  ProductCard,
   SectionLabel,
   StatusBadge,
 } from "./ui";
+import { VisaRecommendations } from "./VisaRecommendations";
 
 type ProductPageProps = {
   slug: string;
@@ -22,6 +22,10 @@ export function ProductPage({ slug }: ProductPageProps) {
   const product = findProduct(slug);
   const { addToCart, openCart, user } = usePaoEcosystem();
   const [selectedImage, setSelectedImage] = useState(product?.gallery?.[0] ?? product?.image);
+
+  useEffect(() => {
+    setSelectedImage(product?.gallery?.[0] ?? product?.image);
+  }, [slug]);
 
   if (!product || !product.available || product.price === null) {
     return (
@@ -40,9 +44,6 @@ export function ProductPage({ slug }: ProductPageProps) {
 
   const gallery = product.gallery ?? [product.image];
   const price = product.price ?? 0;
-  const related = products.filter(
-    (item) => item.slug !== product.slug && item.upcoming
-  );
 
   const addProduct = () => {
     addToCart({
@@ -159,7 +160,7 @@ export function ProductPage({ slug }: ProductPageProps) {
 
             <div className="mt-6 space-y-3">
               <PrimaryButton className="w-full" onClick={handleAdd}>
-                Agregar a mi bolsa
+                Agregar al carrito
               </PrimaryButton>
               <PrimaryButton
                 className="w-full"
@@ -231,7 +232,7 @@ export function ProductPage({ slug }: ProductPageProps) {
             <div className="col-span-12 md:col-span-8">
               <SectionLabel>Una mirada previa</SectionLabel>
               <h2 className="mt-3 max-w-2xl font-pao-display text-3xl leading-tight text-pao-wine sm:text-4xl">
-                Un recorrido para volver a Nueva York con otros ojos.
+                {product.previewHeading ?? product.description}
               </h2>
             </div>
             <div className="col-span-12 md:col-span-4 md:justify-self-end">
@@ -271,12 +272,7 @@ export function ProductPage({ slug }: ProductPageProps) {
             </div>
           </div>
           <div className="col-span-12 lg:col-span-6 lg:col-start-7">
-            <SectionLabel>También te puede interesar</SectionLabel>
-            <div className="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-2">
-              {related.map((item) => (
-                <ProductCard key={item.slug} product={item} />
-              ))}
-            </div>
+            <VisaRecommendations guideSlug={product.slug} />
           </div>
         </div>
 

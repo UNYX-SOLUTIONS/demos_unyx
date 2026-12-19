@@ -39,7 +39,7 @@ export const shopGuides: ShopGuide[] = [
     imagePosition: "50% 50%",
     status: "available",
     statusLabel: "Disponible",
-    href: null,
+    href: "/shop/eurotrip-travel-guide",
     theme: "wine",
   },
   {
@@ -52,7 +52,7 @@ export const shopGuides: ShopGuide[] = [
     imagePosition: "50% 55%",
     status: "available",
     statusLabel: "Disponible",
-    href: null,
+    href: "/shop/panama-travel-guide",
     theme: "butter",
   },
 ];

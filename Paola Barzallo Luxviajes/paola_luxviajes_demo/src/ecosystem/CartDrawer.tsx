@@ -34,6 +34,8 @@ export function CartDrawer() {
 
   if (!cartOpen) return null;
 
+  const hasPendingPrice = cart.some((item) => item.price === null);
+
   return (
     <div
       className="pao-demo fixed inset-0 z-[110]"
@@ -43,7 +45,7 @@ export function CartDrawer() {
     >
       <button
         type="button"
-        aria-label="Cerrar bolsa"
+        aria-label="Cerrar carrito"
         className="pao-eco-overlay absolute inset-0 bg-pao-wine/45 backdrop-blur-[1px]"
         onClick={closeCart}
       />
@@ -58,7 +60,7 @@ export function CartDrawer() {
               id="pao-cart-title"
               className="mt-1 font-pao-display text-3xl text-pao-wine"
             >
-              Mi bolsa
+              Mi carrito
             </h2>
             <p className="mt-1 font-pao-body text-xs text-pao-muted">
               {cartCount} {cartCount === 1 ? "artículo" : "artículos"}
@@ -67,7 +69,7 @@ export function CartDrawer() {
           <button
             type="button"
             onClick={closeCart}
-            aria-label="Cerrar bolsa"
+            aria-label="Cerrar carrito"
             className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-pao-wine/20 text-pao-wine transition-colors hover:bg-pao-butter"
           >
             <X className="h-4 w-4" />
@@ -83,8 +85,8 @@ export function CartDrawer() {
               Tu próxima aventura comienza aquí.
             </h3>
             <p className="mt-3 max-w-xs font-pao-body text-sm leading-6 text-pao-muted">
-              Aún no hay productos en tu bolsa. Explora las guías y descubre el
-              siguiente recurso para tu camino.
+              Aún no hay productos en tu carrito. Explora las guías y descubre
+              el siguiente recurso para tu camino.
             </p>
             <a
               href="/shop"
@@ -133,7 +135,9 @@ export function CartDrawer() {
                         )}
                         <div className="mt-3 flex items-center justify-between gap-3">
                           <span className="font-pao-body text-sm font-semibold text-pao-wine">
-                            {formatPrice(item.price)}
+                            {item.price !== null
+                              ? formatPrice(item.price, item.meta?.currency)
+                              : "Precio por confirmar"}
                           </span>
                           <div className="flex items-center gap-3">
                             {item.kind === "advisory" && item.meta?.advisorySlug && (
@@ -165,7 +169,11 @@ export function CartDrawer() {
               <div className="space-y-2 font-pao-body text-sm">
                 <div className="flex items-center justify-between text-pao-muted">
                   <span>Subtotal</span>
-                  <span>{formatPrice(cartSubtotal)}</span>
+                  <span>
+                    {hasPendingPrice
+                      ? "Por confirmar"
+                      : formatPrice(cartSubtotal)}
+                  </span>
                 </div>
                 <div className="flex items-center justify-between text-pao-muted">
                   <span>Impuestos</span>
@@ -173,7 +181,11 @@ export function CartDrawer() {
                 </div>
                 <div className="flex items-center justify-between border-t border-pao-wine/15 pt-3 font-semibold text-pao-wine">
                   <span>Total</span>
-                  <span>{formatPrice(cartSubtotal)}</span>
+                  <span>
+                    {hasPendingPrice
+                      ? "Por confirmar"
+                      : formatPrice(cartSubtotal)}
+                  </span>
                 </div>
               </div>
               <a

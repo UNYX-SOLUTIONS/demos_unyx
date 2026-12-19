@@ -43,11 +43,11 @@ export function ShopSection() {
             </p>
             <a
               href="/shop"
-              className="pao-shop-head-link pao-shop-link inline-flex items-center gap-2 border-b border-pao-wine pb-1 text-sm font-semibold text-pao-wine"
+              className="pao-shop-head-link pao-hero-cta inline-flex items-center justify-center gap-2 self-start rounded-sm bg-pao-butter px-8 py-4 font-pao-body text-base font-semibold text-pao-wine hover:bg-pao-ivory lg:self-end"
             >
               <span>
                 Descubre más{" "}
-                <span className="pao-shop-link-arrow">↗</span>
+                <span className="pao-hero-cta-arrow">↗</span>
               </span>
             </a>
           </div>
@@ -96,8 +96,9 @@ export function ShopSection() {
               const isWine = guide.theme === "wine";
 
               return (
-                <article
+                <a
                   key={guide.id}
+                  href={guide.href ?? "/shop"}
                   className={`pao-shop-card group flex flex-1 flex-col overflow-hidden rounded-sm ${
                     isWine
                       ? "bg-pao-wine text-pao-ivory"
@@ -133,7 +134,7 @@ export function ShopSection() {
                       {guide.description}
                     </p>
                   </div>
-                </article>
+                </a>
               );
             })}
           </div>

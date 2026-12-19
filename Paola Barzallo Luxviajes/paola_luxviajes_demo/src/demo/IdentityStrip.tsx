@@ -7,7 +7,7 @@ export function IdentityStrip() {
     <section
       id="identidad"
       aria-label="Franja de identidad"
-      className="w-full overflow-hidden bg-pao-peach py-6 text-pao-wine"
+      className="w-full overflow-hidden bg-pao-butter py-6 text-pao-wine"
     >
       <div className="pao-no-scrollbar mx-auto flex w-full max-w-7xl items-center justify-start gap-6 overflow-x-auto whitespace-nowrap px-6 md:justify-between">
         {identityWords.map((word, index) => (

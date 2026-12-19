@@ -21,25 +21,53 @@ export type Product = {
   includes?: string[];
   destinations?: string[];
   audience?: string[];
+  previewHeading?: string;
   demo: true;
 };
 
+export type AdvisoryCategory =
+  | "asesorias-personalizadas"
+  | "asesorias-de-visas";
+
 export type Advisory = {
+  id: string;
   slug: string;
   name: string;
+  category: AdvisoryCategory;
+  categoryLabel: string;
+  destination?: string;
   shortDescription: string;
   cardDescription: string;
   description: string;
+  modality?: string;
   modalities: string[];
-  duration: string;
-  price: number;
+  duration: string | null;
+  price: number | null;
+  currency: string;
+  priceLabel?: string;
+  cardMeta?: string;
   image: string;
+  availability: "available" | "unavailable";
+  active: boolean;
+  order: number;
+  ctaLabel?: string;
+  ctaHref?: string;
+  secondaryLabel?: string;
+  secondaryHref?: string;
   audience: string[];
   topics: string[];
   benefits: string[];
   conditions: string;
   demo: true;
 };
+
+export const advisoryCategories: {
+  id: AdvisoryCategory;
+  label: string;
+}[] = [
+  { id: "asesorias-personalizadas", label: "Asesorías personalizadas" },
+  { id: "asesorias-de-visas", label: "Asesorías de visas" },
+];
 
 export type DemoUser = {
   firstName: string;
@@ -101,13 +129,16 @@ export const demoUser: DemoUser = {
   newsletter: true,
 };
 
+export type ShopCategoryId = "todos" | "visas" | ProductCategory;
+
 export const shopCategories: {
-  id: "todos" | ProductCategory;
+  id: ShopCategoryId;
   label: string;
   status?: string;
 }[] = [
   { id: "todos", label: "Todos" },
   { id: "guias", label: "Travel Guides" },
+  { id: "visas", label: "Visas" },
   { id: "infoproductos", label: "Infoproductos" },
   {
     id: "travel-essentials",
@@ -152,6 +183,74 @@ export const products: Product[] = [
       "Personas que buscan recomendaciones cuidadas y reales.",
       "Quienes quieren una guía digital lista para llevar.",
     ],
+    previewHeading: "Un recorrido para volver a Nueva York con otros ojos.",
+    demo: true,
+  },
+  {
+    slug: "eurotrip-travel-guide",
+    name: "Eurotrip Travel Guide",
+    category: "guias",
+    categoryLabel: "Travel Guides",
+    description:
+      "Descubre ciudades icónicas, rincones inolvidables y experiencias únicas para recorrer Europa a tu propio ritmo.",
+    price: 24,
+    priceLabel: "$24.00 USD",
+    format: "PDF digital",
+    image: "/pao/featured-eurotrip-guide.jpg",
+    gallery: [
+      "/pao/featured-eurotrip-guide.jpg",
+      "/pao/eurotrip-guide-preview.jpg",
+      "/pao/shop-guide-eurotrip.jpg",
+    ],
+    available: true,
+    upcoming: false,
+    badge: "Disponible",
+    includes: [
+      "Guía editorial de Europa en formato PDF.",
+      "Rutas por ciudades icónicas y consejos para desplazarte entre destinos.",
+      "Recomendaciones de gastronomía, cultura y experiencias.",
+    ],
+    destinations: ["París", "Roma", "Ámsterdam"],
+    audience: [
+      "Viajeras que quieren recorrer Europa a su propio ritmo.",
+      "Personas que buscan rutas cuidadas y recomendaciones reales.",
+      "Quienes prefieren una guía digital lista para llevar.",
+    ],
+    previewHeading: "Un viaje para descubrir Europa a tu propio ritmo.",
+    demo: true,
+  },
+  {
+    slug: "panama-travel-guide",
+    name: "Panamá Travel Guide",
+    category: "guias",
+    categoryLabel: "Travel Guides",
+    description:
+      "Descubre la combinación perfecta entre historia, naturaleza, cultura y modernidad, explorando Panamá a tu propio ritmo.",
+    price: 24,
+    priceLabel: "$24.00 USD",
+    format: "PDF digital",
+    image: "/pao/featured-panama-guide.jpg",
+    gallery: [
+      "/pao/featured-panama-guide.jpg",
+      "/pao/panama-guide-preview.jpg",
+      "/pao/shop-guide-panama.jpg",
+    ],
+    available: true,
+    upcoming: false,
+    badge: "Disponible",
+    includes: [
+      "Guía editorial de Panamá en formato PDF.",
+      "Rutas por el Casco Antiguo, el Canal de Panamá y rincones naturales.",
+      "Recomendaciones de gastronomía, cultura y experiencias tropicales.",
+    ],
+    destinations: ["Casco Antiguo", "Canal de Panamá", "Bocas del Toro"],
+    audience: [
+      "Viajeras que quieren explorar Panamá a su propio ritmo.",
+      "Personas interesadas en historia, naturaleza y cultura.",
+      "Quienes prefieren una guía digital lista para llevar.",
+    ],
+    previewHeading:
+      "Un viaje entre historia, naturaleza y el encanto del trópico.",
     demo: true,
   },
   {
@@ -190,8 +289,11 @@ export const products: Product[] = [
 
 export const advisories: Advisory[] = [
   {
+    id: "adv-impulsa-tu-negocio",
     slug: "impulsa-tu-negocio",
     name: "Impulsa tu negocio",
+    category: "asesorias-personalizadas",
+    categoryLabel: "Asesorías personalizadas",
     shortDescription:
       "Una sesión para ordenar ideas, encontrar tu siguiente paso y dar forma a una estrategia realista.",
     cardDescription: "Ordena ideas y traza una estrategia real.",
@@ -200,7 +302,11 @@ export const advisories: Advisory[] = [
     modalities: ["Virtual"],
     duration: "60 min",
     price: 85,
+    currency: "USD",
     image: "/pao/advisory-laptop.jpg",
+    availability: "available",
+    active: true,
+    order: 1,
     audience: [
       "Emprendedoras que están comenzando.",
       "Negocios pequeños que necesitan ordenar su estrategia.",
@@ -221,8 +327,11 @@ export const advisories: Advisory[] = [
     demo: true,
   },
   {
+    id: "adv-estrategia-de-marca-personal",
     slug: "estrategia-de-marca-personal",
     name: "Estrategia de marca personal",
+    category: "asesorias-personalizadas",
+    categoryLabel: "Asesorías personalizadas",
     shortDescription:
       "Dale forma a tu historia, tu voz y la manera en que quieres presentarte al mundo.",
     cardDescription: "Potencia tu historia y tu presencia.",
@@ -231,7 +340,11 @@ export const advisories: Advisory[] = [
     modalities: ["Virtual"],
     duration: "45 min",
     price: 65,
+    currency: "USD",
     image: "/pao/about-newyork.jpg",
+    availability: "available",
+    active: true,
+    order: 2,
     audience: [
       "Profesionales que quieren comunicar su experiencia.",
       "Creadoras de contenido que buscan una dirección.",
@@ -252,8 +365,46 @@ export const advisories: Advisory[] = [
     demo: true,
   },
   {
+    id: "cat-asesorias-de-visas",
+    slug: "visas",
+    name: "Asesorías de visas",
+    category: "asesorias-de-visas",
+    categoryLabel: "Asesorías de visas",
+    destination: "Estados Unidos · Schengen · Canadá · México",
+    shortDescription: "Orientación personalizada para tu proceso de visa.",
+    cardDescription: "Orientación personalizada para tu proceso de visa.",
+    description:
+      "Orientación personalizada para tu proceso de visa. Elige tu destino y agenda una sesión virtual con Paola.",
+    modality: "Virtual",
+    modalities: ["Virtual"],
+    duration: null,
+    price: null,
+    currency: "USD",
+    priceLabel: "Elige tu destino",
+    cardMeta: "4 destinos",
+    image: "/pao/advisory-visas.jpg",
+    availability: "available",
+    active: true,
+    order: 3,
+    ctaLabel: "Ver opciones",
+    ctaHref: "/shop?categoria=visas",
+    secondaryLabel: "Conoce más",
+    secondaryHref: "/shop?categoria=visas",
+    audience: [],
+    topics: [],
+    benefits: [],
+    conditions: "La asesoría no garantiza la aprobación de la visa.",
+    demo: true,
+  },
+];
+
+export const archivedAdvisories: Advisory[] = [
+  {
+    id: "adv-planifica-tu-proximo-viaje",
     slug: "planifica-tu-proximo-viaje",
     name: "Planifica tu próximo viaje",
+    category: "asesorias-personalizadas",
+    categoryLabel: "Asesorías personalizadas",
     shortDescription:
       "Una ayuda cercana para convertir una idea de viaje en un plan que se adapte a ti.",
     cardDescription: "Diseña un viaje a tu estilo.",
@@ -262,7 +413,11 @@ export const advisories: Advisory[] = [
     modalities: ["Virtual"],
     duration: "60 min",
     price: 55,
+    currency: "USD",
     image: "/pao/about-dunes.jpg",
+    availability: "available",
+    active: false,
+    order: 99,
     audience: [
       "Viajeras que no quieren un plan genérico.",
       "Personas que necesitan ordenar sus ideas de viaje.",
@@ -282,6 +437,167 @@ export const advisories: Advisory[] = [
       "Precio demostrativo. No incluye reservas de vuelos, alojamiento ni servicios turísticos.",
     demo: true,
   },
+];
+
+export const visaAdvisories: Advisory[] = [
+  {
+    id: "visa-estados-unidos",
+    slug: "visa-estados-unidos",
+    name: "Visa Estados Unidos",
+    category: "asesorias-de-visas",
+    categoryLabel: "Asesorías de visas",
+    destination: "Estados Unidos",
+    shortDescription: "Prepárate para tu proceso de solicitud.",
+    cardDescription: "Prepárate para tu proceso de solicitud.",
+    description: "Prepárate para tu proceso de solicitud.",
+    modality: "Virtual",
+    modalities: ["Virtual"],
+    duration: null,
+    price: null,
+    currency: "USD",
+    priceLabel: "Precio por confirmar",
+    image: "/pao/visa-estados-unidos.jpg",
+    availability: "available",
+    active: true,
+    order: 1,
+    audience: [
+      "Viajeras que están preparando su solicitud de visa.",
+      "Personas que buscan orientación clara antes de iniciar el proceso.",
+    ],
+    topics: [
+      "Requisitos y pasos del proceso.",
+      "Preparación de tu solicitud.",
+      "Dudas frecuentes antes de aplicar.",
+    ],
+    benefits: [
+      "Orientación personalizada.",
+      "Acompañamiento cercano.",
+      "Claridad para tu siguiente paso.",
+    ],
+    conditions:
+      "La asesoría no garantiza la aprobación de la visa. Precio y duración por confirmar.",
+    demo: true,
+  },
+  {
+    id: "visa-schengen",
+    slug: "visa-schengen",
+    name: "Visa Schengen",
+    category: "asesorias-de-visas",
+    categoryLabel: "Asesorías de visas",
+    destination: "Schengen",
+    shortDescription: "Organiza tu solicitud para viajar a Europa.",
+    cardDescription: "Organiza tu solicitud para viajar a Europa.",
+    description: "Organiza tu solicitud para viajar a Europa.",
+    modality: "Virtual",
+    modalities: ["Virtual"],
+    duration: null,
+    price: null,
+    currency: "USD",
+    priceLabel: "Precio por confirmar",
+    image: "/pao/shop-guide-eurotrip.jpg",
+    availability: "available",
+    active: true,
+    order: 2,
+    audience: [
+      "Viajeras que están preparando su solicitud de visa Schengen.",
+      "Personas que buscan orientación clara antes de iniciar el proceso.",
+    ],
+    topics: [
+      "Requisitos y pasos del proceso.",
+      "Preparación de tu solicitud.",
+      "Dudas frecuentes antes de aplicar.",
+    ],
+    benefits: [
+      "Orientación personalizada.",
+      "Acompañamiento cercano.",
+      "Claridad para tu siguiente paso.",
+    ],
+    conditions:
+      "La asesoría no garantiza la aprobación de la visa. Precio y duración por confirmar.",
+    demo: true,
+  },
+  {
+    id: "visa-canada",
+    slug: "visa-canada",
+    name: "Visa Canadá",
+    category: "asesorias-de-visas",
+    categoryLabel: "Asesorías de visas",
+    destination: "Canadá",
+    shortDescription: "Orientación para preparar tu solicitud.",
+    cardDescription: "Orientación para preparar tu solicitud.",
+    description: "Orientación para preparar tu solicitud.",
+    modality: "Virtual",
+    modalities: ["Virtual"],
+    duration: null,
+    price: null,
+    currency: "USD",
+    priceLabel: "Precio por confirmar",
+    image: "/pao/visa-canada.jpg",
+    availability: "available",
+    active: true,
+    order: 3,
+    audience: [
+      "Viajeras que están preparando su solicitud de visa para Canadá.",
+      "Personas que buscan orientación clara antes de iniciar el proceso.",
+    ],
+    topics: [
+      "Requisitos y pasos del proceso.",
+      "Preparación de tu solicitud.",
+      "Dudas frecuentes antes de aplicar.",
+    ],
+    benefits: [
+      "Orientación personalizada.",
+      "Acompañamiento cercano.",
+      "Claridad para tu siguiente paso.",
+    ],
+    conditions:
+      "La asesoría no garantiza la aprobación de la visa. Precio y duración por confirmar.",
+    demo: true,
+  },
+  {
+    id: "visa-mexico",
+    slug: "visa-mexico",
+    name: "Visa México",
+    category: "asesorias-de-visas",
+    categoryLabel: "Asesorías de visas",
+    destination: "México",
+    shortDescription: "Conoce los pasos para tu proceso de visa.",
+    cardDescription: "Conoce los pasos para tu proceso de visa.",
+    description: "Conoce los pasos para tu proceso de visa.",
+    modality: "Virtual",
+    modalities: ["Virtual"],
+    duration: null,
+    price: null,
+    currency: "USD",
+    priceLabel: "Precio por confirmar",
+    image: "/pao/visa-mexico.jpg",
+    availability: "available",
+    active: true,
+    order: 4,
+    audience: [
+      "Viajeras que están preparando su solicitud de visa para México.",
+      "Personas que buscan orientación clara antes de iniciar el proceso.",
+    ],
+    topics: [
+      "Requisitos y pasos del proceso.",
+      "Preparación de tu solicitud.",
+      "Dudas frecuentes antes de aplicar.",
+    ],
+    benefits: [
+      "Orientación personalizada.",
+      "Acompañamiento cercano.",
+      "Claridad para tu siguiente paso.",
+    ],
+    conditions:
+      "La asesoría no garantiza la aprobación de la visa. Precio y duración por confirmar.",
+    demo: true,
+  },
+];
+
+export const allAdvisories: Advisory[] = [
+  ...advisories,
+  ...archivedAdvisories,
+  ...visaAdvisories,
 ];
 
 export const demoGuides: DemoGuide[] = [
@@ -487,9 +803,9 @@ export function findProduct(slug: string) {
 }
 
 export function findAdvisory(slug: string) {
-  return advisories.find((advisory) => advisory.slug === slug);
+  return allAdvisories.find((advisory) => advisory.slug === slug);
 }
 
-export function formatPrice(value: number) {
-  return `$${value.toFixed(2)} USD`;
+export function formatPrice(value: number, currency = "USD") {
+  return `$${value.toFixed(2)} ${currency}`;
 }

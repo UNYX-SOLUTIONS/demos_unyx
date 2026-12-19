@@ -102,7 +102,7 @@ export function AdvisoryDetailPage({ slug }: { slug: string }) {
                     Duración
                   </span>
                   <p className="mt-1 font-pao-body text-sm font-semibold text-pao-wine">
-                    {advisory.duration}
+                    {advisory.duration ?? "Por confirmar"}
                   </p>
                 </div>
                 <div>
@@ -115,10 +115,12 @@ export function AdvisoryDetailPage({ slug }: { slug: string }) {
                 </div>
                 <div>
                   <span className="text-[10px] font-semibold uppercase tracking-[0.14em] text-pao-muted">
-                    Precio demostrativo
+                    {advisory.price !== null ? "Precio demostrativo" : "Precio"}
                   </span>
                   <p className="mt-1 font-pao-body text-sm font-semibold text-pao-wine">
-                    {formatPrice(advisory.price)}
+                    {advisory.price !== null
+                      ? formatPrice(advisory.price, advisory.currency)
+                      : advisory.priceLabel ?? "Precio por confirmar"}
                   </p>
                 </div>
                 <div>

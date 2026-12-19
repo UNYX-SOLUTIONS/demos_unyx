@@ -1,10 +1,10 @@
-import { CalendarCheck2, ShoppingBag, SlidersHorizontal, Sparkles } from "lucide-react";
+import { CalendarCheck2, ShoppingCart, SlidersHorizontal, Sparkles } from "lucide-react";
 
 import { proposal } from "@/data/proposal";
 
 import { Eyebrow } from "./ui";
 
-const icons = [Sparkles, ShoppingBag, CalendarCheck2, SlidersHorizontal];
+const icons = [Sparkles, ShoppingCart, CalendarCheck2, SlidersHorizontal];
 
 export function Vision() {
   return (

@@ -9,14 +9,17 @@ export type CartItem = {
   kind: "product" | "advisory";
   title: string;
   subtitle: string;
-  price: number;
+  price: number | null;
   image?: string;
   meta?: {
     modality?: string;
     date?: string;
     time?: string;
-    duration?: string;
+    duration?: string | null;
     advisorySlug?: string;
+    advisoryId?: string;
+    destination?: string;
+    currency?: string;
   };
 };
 

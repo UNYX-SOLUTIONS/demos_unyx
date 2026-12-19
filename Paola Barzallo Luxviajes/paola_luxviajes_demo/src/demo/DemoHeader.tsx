@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Menu, ShoppingBag, User, X } from "lucide-react";
+import { Menu, ShoppingCart, User, X } from "lucide-react";
 
 import { usePaoEcosystem } from "@/ecosystem/store";
 
@@ -97,13 +97,13 @@ export function DemoHeader({
           </button>
           <button
             type="button"
-            aria-label="Abrir mi bolsa"
+            aria-label="Abrir mi carrito"
             onClick={openCart}
             className={`inline-flex h-10 w-10 items-center justify-center rounded transition-colors ${
               solid ? "hover:text-pao-wine/60" : "hover:text-pao-butter"
             }`}
           >
-            <ShoppingBag className="h-5 w-5" strokeWidth={1.5} aria-hidden="true" />
+            <ShoppingCart className="h-5 w-5" strokeWidth={1.5} aria-hidden="true" />
           </button>
           <button
             type="button"
